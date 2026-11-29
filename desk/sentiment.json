@@ -1838,5 +1838,61 @@
    }
   ],
   "created_at": "2026-11-26T22:44:41.935747+00:00"
+ },
+ {
+  "id": "2026-11-30-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Mon 30 Nov · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Wall Street finished last week with a strong bounce: the AI stocks that crashed the week before rebounded, and the S&P 500 had its best week in over a year. But the big-picture pressures haven't gone away: inflation is running hot, markets expect the Fed to RAISE rates in December, new tariffs are proposed and the yen is near the level where Japan has stepped in before. \"Risk-on\" means investors are happy to buy riskier things like stocks and the Aussie dollar; \"risk-off\" means they hide in safer things like bonds, gold and the yen. Today is mixed: price is risk-on, the macro backdrop is cautious.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 US stocks closed the holiday week higher; battered AI names led the rebound (Fox Business, Reuters).\n🔴 Markets price ~98% odds of a Fed rate HIKE on 10 Dec after hot core PCE inflation (3.3% y/y).\n🔴 Trump administration proposed new tariffs that would put rates back near pre-Supreme Court levels (NPR).\n⚪ OPEC+ kept output quotas flat; Brent settled ~$95 on Gulf tanker attacks.\n🟢 Gold +~1.9% Friday, silver surged.\n⚪ USD/JPY ~159.5, just under the 160 'intervention line'.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "PCE is the Fed's favourite inflation gauge; 'core' strips out food and energy. At 3.3% it is well above the Fed's 2% goal, so the Fed is expected to raise rates to cool demand. Higher rates make borrowing dearer for companies and households, which usually weighs on stock valuations, especially fast-growing tech. Tariffs (import taxes) can push prices higher still. Against that, the economy hasn't cracked, and stocks bounced, so the market is torn.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "The week before last, the Nasdaq fell about 10% as investors dumped AI stocks (Nvidia -23% that week). Last week they bounced hard. A bounce after a crash is normal; the question is whether buyers stick around. A Fed hike is a headwind for tech because future profits are worth less when rates rise. This week's jobs report (Sat 5 Dec, 12:30am Sydney) is the next big test. Call: neutral on both.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "USD/JPY near 159.5 means the yen is very weak (6J low). A weak yen helps Japanese exporters, supporting the Nikkei. But Japan's finance minister Katayama has warned about 'one-sided' moves near 160 and said Japan will coordinate with the US Treasury; Japan already spent a record ~$50bn in one day defending the yen this year. If Tokyo intervenes, 6J jumps and NKD usually drops. A BOJ hike on 18 Dec is also widely expected. Call: neutral on both.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: OPEC+ (the big oil producers' group) kept supply flat, and repeated attacks on tankers near the Strait of Hormuz keep a 'risk premium' in price. Lean bullish. Gold: up ~1.9% Friday to ~$3,637 on geopolitical worry; a Fed hike is a headwind, but buyers are showing up. Silver: jumped strongly Friday. Copper: firm, helping miners. Hogs: funds hold a record short, so watch for a squeeze.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "• Mon 12:30pm: China official factory PMI (Nov). PMI is a survey of purchasing managers; under 50 = shrinking. Expected ~49.4. A miss hurts 6A, copper and Asian stocks.\n• Tue 7:30am: CFTC positioning report (delayed by Thanksgiving).\n• Tue 12:45pm: China private-sector factory PMI.\n• Wed 2:00am: US ISM manufacturing + JOLTS job openings, an early read before Friday's jobs report.\nRed-folder results last week: US core PCE came in hot (3.3%); Tokyo core CPI missed.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 17 Nov 2026 (CFTC COT). 'pct' = where funds sit versus the last 3 years: near 100 = most long ever, near 0 = most short. A crowded side is fuel for a move against it.\n\n**NKD** · Neutral (32nd pct) · Wall St's bounce and a weak yen help, but no crowd to squeeze either way.\n**NQ** · Leaning long (85th pct) · Funds are already fairly long into a fragile AI bounce; a new AI wobble could force selling.\n**ES** · Crowded long (94th pct) · Funds are the least short they've been in 3 years; a hawkish Fed surprise pushes against them, so a drop could be sharp.\n**6J** · Neutral (70th pct) · Asset managers are long yen (88th pct); intervention near 160 would reward them fast.\n**CL** · Crowded short (10th pct) · Tanker attacks and flat OPEC+ supply push against the shorts; a squeeze higher is likely if headlines worsen.\n**GC** · Leaning short (20th pct) · Friday's jump pushes against funds who are light on gold; more geopolitical stress could force them to buy.\n**SI** · Crowded short (3rd pct) · Silver surged Friday against a very short crowd; squeeze risk higher stays elevated.\n**HE** · Crowded short (0th pct, record) · No news driving hogs, but a record short means any good news could spark a fast squeeze.\n**NG** · Crowded short (1st pct) · Winter weather is the swing factor; a cold snap could squeeze shorts hard.\n\n**Best setup to watch:** crude oil (CL), where a crowded short meets ongoing Gulf supply risk, so any escalation headline could spark a squeeze higher."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ **NKD** · conviction ●○○ · Weak yen and Wall St bounce help, BOJ hike and intervention risk hurt; funds neutral.\n⚪ **NQ** · conviction ●○○ · AI bounce vs a priced Fed hike; funds already leaning long.\n⚪ **ES** · conviction ●○○ · Best week in a year vs hot inflation and tariffs; funds crowded long.\n⚪ **6J** · conviction ●○○ · Intervention and BOJ hike risk support the yen, but the Fed hike keeps it weak.\n🟢 **GC** · conviction ●○○ · Gulf tension and light fund positioning support gold; the Fed is the headwind.\n🟢 **CL** · conviction ●○○ · Tanker attacks, flat OPEC+ supply and crowded fund shorts favour upside.\n\nUse this as a filter, not an entry: favour your own setups that agree with a conviction 2-3 call and be pickier with ones that fight it. Today everything is low conviction, so let your chart setups lead and size modestly ahead of Friday night's jobs report.",
+    "footer": {
+     "text": "Sources: Fox Business, Reuters/Investing.com, ABC, FXStreet, CME FedWatch via Gate, NPR, AP/KSAT, investingLive, Rio Times, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-11-29T23:28:24.389749+00:00"
  }
 ]
