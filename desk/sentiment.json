@@ -1894,5 +1894,77 @@
    }
   ],
   "created_at": "2026-11-29T23:28:24.389749+00:00"
+ },
+ {
+  "id": "2026-12-01-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Tue 1 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Wall Street bounced on Monday as AI and chip stocks were bought back, but it still closed the worst November for the S&P 500 and Nasdaq since 2008. At the same time the US dollar and short-term bond yields rose, because traders are certain the Fed will RAISE rates on 9 Dec. \"Risk-on\" means investors are buying riskier things like stocks; \"risk-off\" means they're hiding in cash or safe assets. Today is mixed: stocks risk-on, but a hawkish (rate-hiking) Fed and a strong dollar pull the other way.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 Nasdaq +1.45%, S&P +0.65%, Dow +0.1% on AI/data-centre buying (Alphabet +7%, Palo Alto +10%, memory chips up)\n🔴 S&P and Nasdaq had their worst November since 2008\n🔴 Dollar rose vs every major currency; 2-yr yield +5.6bp to 4.76%\n⚪ Ueda: BoJ will keep raising rates; Dec hike odds ~86%\n🔴 Gold -0.6% near a 15-month low\n⚪ Oil down for November on glut fears; OPEC+ delayed its 2027 quota decision",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "US inflation is still running hot (core PCE, the Fed's favourite inflation gauge, is 3.3%), so the Fed is expected to hike from 3.75-4.00% to 4.00-4.25% on 9 Dec. Higher rates make borrowing dearer and slow the economy, which is usually a headwind for stocks and gold and a tailwind for the dollar. Friday's jobs report (payrolls, expected ~80-90k) is the next big test: a strong number means more hikes are possible.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "The bounce was led by AI infrastructure (Bloom Energy +18%, CoreWeave +9%, Micron/WD) and Alphabet, while software (Salesforce, ServiceNow, Adobe) fell and Nvidia was flat. VIX (the 'fear gauge' for option prices) fell to ~21.7 but implied vol is still high (VXN 96th percentile of the year), so swings stay big. The 10-yr yield near 4.95% is the main brake on tech valuations.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei closed Monday at 60,071, up 6.4% in 5 days. US chip strength should help Tokyo's chip names (Advantest, Tokyo Electron) at the open. USD/JPY ~159.6: the yen is weak because US rates are far above Japan's. Watch 160: Finance Minister Katayama has warned of 'one-sided' moves there, and intervention (Japan buying yen) would make 6J jump and could knock the Nikkei.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude (WTI ~$82.4) had its first monthly drop since June as Middle East supply recovers and the IEA sees a surplus; tanker/Hormuz attacks still support it. OPEC+ (the big oil producers' club) deferred its 2027 quota decision. Gold ~$3,630-3,660 and silver ~$43 (-1.6%) slipped on the firm dollar and higher yields. Copper -0.9% to $5.55.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Tue 7:15pm: RBA Gov. Bullock speaks (Australia's central bank boss; moves 6A).\nTue 9:00pm: Eurozone flash CPI (first read of Europe's inflation; moves 6E).\nWed 2:00am: US ISM manufacturing + prices paid (factory health and price pressure; a hot prices number pushes yields up, stocks/gold down), JOLTS job openings, and Fed Vice Chair Bowman testifies.\nFri/Sat 12:30am: US payrolls (Tier 1).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "BoJ Gov. Ueda · will keep raising rates",
+      "value": "Speaking in Nagoya, Ueda said the BoJ will keep hiking and decides meeting by meeting (including 17-18 Dec), warning core inflation could top 3% by early 2027 and that a weak yen adds to inflation. Markets lifted Dec hike odds to ~86%. Positive for the yen (6J) over time, a mild headwind for the Nikkei; but the yen barely moved, showing US rates still dominate.",
+      "inline": false
+     },
+     {
+      "name": "Trump · Iran blockade 'working'",
+      "value": "Trump shared posts saying the US blockade and sanctions on Iran are working and that Iran's economy is strained. No new tariffs or trade threats in the last 24h. Talks with Netanyahu on Iran helped crude fade Monday; a deal would be negative for oil (CL), escalation positive.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 17 Nov 2026 (latest CFTC report in the feed). 'pct' = where funds' net position sits vs the last 3 years (90+ = very crowded long, 10 or less = very crowded short). A crowded side is fuel for a move the other way if news turns.\n\nNKD · Neutral (32nd pct) · US chip rally helps the open and funds have room to buy; no crowd to squeeze.\nNQ · Leaning long (85th pct) · AI bounce goes with the crowd; with the Fed hiking, a pullback could force some longs out.\nES · Crowded long (94th pct) · Monday's gain fed an already crowded side; a hot ISM/payrolls print risks a downside shake-out.\n6J · Neutral (70th pct) · BoJ hike talk favours the yen but US rates dominate; intervention near 160 is the squeeze risk for yen shorts.\nCL · Crowded short (10th pct) · Glut news goes with the crowd, but any Hormuz/tanker attack could spark a sharp short squeeze up.\nGC · Leaning short (20th pct) · Strong dollar and hikes push with the sellers; not crowded yet, so the slide can continue.\nSI · Crowded short (3rd pct) · Silver fell 1.6% with the crowd; with shorts this crowded, a bounce squeeze is a real risk.\nHE · Crowded short (0th pct) · Record-short funds; no fresh hog news, so a short-covering bounce is the bigger risk.\nNG · Crowded short (1st pct) · No fresh gas news here; extreme shorts mean squeeze risk on any cold-weather shift.\n\nBest setup to watch: crude (CL) — funds are crowded short into active Hormuz attack risk, so a bullish headline could trigger a fast squeeze."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "🟢 NKD · conviction ●○○ · US chip rally and weak yen help Japan's exporters; funds neutral, so room to buy.\n⚪ NQ · conviction ●○○ · AI bounce vs a certain Fed hike and funds leaning long (85th pct): mixed.\n⚪ ES · conviction ●○○ · Rebound, but high yields and funds crowded long (94th pct) cap it.\n⚪ 6J · conviction ●○○ · Rate gap weakens the yen, but BoJ hike odds and 160 intervention risk protect it.\n🔴 GC · conviction ●●○ · Strong dollar and Fed hikes keep gold near 15-month lows; funds lean short but aren't crowded.\n⚪ CL · conviction ●○○ · Glut fears vs Hormuz attacks, and funds crowded short (squeeze fuel).\n\nUse this as a filter, not an entry signal: favour your own setups that agree with a conviction 2-3 call, and be pickier with setups that fight it. Where it says neutral, let your chart lead and keep size modest around tonight's ISM.",
+    "footer": {
+     "text": "Sources: investingLive, Motley Fool, Rigzone/Bloomberg, Vista Partners, TradingNews, Truth Social, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-11-30T22:42:30.170151+00:00"
  }
 ]
