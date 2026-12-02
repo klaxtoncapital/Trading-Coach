@@ -1966,5 +1966,82 @@
    }
   ],
   "created_at": "2026-11-30T22:42:30.170151+00:00"
+ },
+ {
+  "id": "2026-12-02-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Wed 2 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "US stocks bounced after a rough November, led by chip and AI names, but the backdrop is hawkish: markets see a Fed rate HIKE on 9 Dec as near-certain, and the US dollar is near a 20-month high. Oil jumped ~5% on Middle East supply scares. 'Risk-on' means money flowing into riskier things (stocks, Aussie dollar); 'risk-off' means flowing to safety (bonds, gold, yen). Today is mixed: stocks risk-on, but rates, the dollar and oil are flashing caution.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 Nasdaq +1.3%, S&P +0.8%, Dow +0.2%: chip stocks rallied on Nvidia's conference news\n🟢 Report (Semafor): Trump 'seriously considering' a government stake in Nvidia\n🔴 Oil +~5%: Iran's IRGC claims 3 tankers hit mines near Hormuz (unverified)\n🔴 Fed hike on 9 Dec ~fully priced; dollar near 20-month high\n🔴 After hours: Marvell −5%, Credo −12%, MongoDB −10%\n⚪ Berkshire announced Warren Buffett died at 96 (after the close)",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "US factories (ISM PMI 55.4, above 50 = growing) and job openings (JOLTS ~7.7M, highest since May 2024) came in firm. A strong economy plus inflation worries means the Fed is RAISING rates to cool things down. Higher rates make borrowing dearer and usually weigh on stock valuations, and they make the dollar more attractive. Higher oil feeds inflation, which adds to that pressure.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "The rebound was led by semiconductors (chip makers), the heart of the AI trade. Strength is narrow: the Dow barely moved, and several chip names fell after hours. The 10-year Treasury yield (the interest rate on 10-year US government debt) sits near 4.95%; when it climbs, growth stocks like NQ tend to struggle. Hedge funds are already crowded long ES, so upside fuel there is limited.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "USD/JPY ~159.6 (yen weak). BoJ Governor Ueda said rates will be decided 'as appropriate… including the next meeting' (17–18 Dec), read as a strong hint at a hike to 1.5%. Japan's 10y yield touched 2.69%. Japan's finance ministry has warned before at 160; buying yen to prop it up is called 'intervention' and can make 6J jump in minutes. US chip strength helps Nikkei tech, but a yen spike would hurt exporters.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: Brent ~$94, WTI ~$86 after a ~5% jump on Hormuz mine claims and Houthi attacks on Saudi energy. Gold −0.7% (~$3,600) as a strong dollar and rate hikes reduce its appeal (gold pays no interest). Silver −0.5% (~$42.7). Copper firmer after a better China factory survey.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "• Thu 8:00am: Salesforce earnings, a big software name that can move NQ\n• No Fed speakers: they're in a 'blackout' (quiet period) until the 10 Dec decision\n• Sat 12:30am: US jobs report (NFP), the big one this week\n• Thu 10 Dec 6:00am: Fed decision\nForex Factory calendar didn't load this run; check it for smaller data (AU GDP, US ADP).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Trump · weighing a US stake in Nvidia (Semafor report)",
+      "value": "Reported, not confirmed by Trump himself. Government ownership could be seen as support for the AI champion (🟢 NVDA/NQ short-term) but also raises questions about political control of a private company. Nvidia rose ~3% Tuesday. Watch CEO Jensen Huang's Senate Banking testimony Thursday (US time).",
+      "inline": false
+     },
+     {
+      "name": "BoJ Gov. Ueda · next meeting is 'live'",
+      "value": "Said the BoJ will decide 'as appropriate at each meeting, including the next' and can't drop its guard on inflation. Analysts called it close to a pre-announcement of a hike. 🟢 yen (6J up) over time; 🔴 mild headwind for Nikkei, since higher Japanese rates and a stronger yen hurt exporters.",
+      "inline": false
+     },
+     {
+      "name": "RBA Gov. Bullock · inflation still too high",
+      "value": "Said policy is restrictive and inflation too high, hinting rates stay high or go higher. 🟢 Aussie dollar (6A), which rose ~0.6% even with a strong US dollar.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 2026-11-17 (CFTC COT; the newer report wasn't in the feed yet). 'Crowded' = funds near an extreme of their 3-year range, so if news turns against them they're forced to exit fast (a 'squeeze').\n\n• NKD · Neutral (32th pct) · No crowd either way; Nikkei will follow US chips and the yen, not positioning.\n• NQ · Leaning long (85th pct) · Chip news pushes with the crowd; not extreme, but bad after-hours chip results could shake longs.\n• ES · Crowded long (94th pct) · News is mixed; a crowded long plus a Fed hike means a dip could snowball if data disappoints.\n• 6J · Neutral (70th pct) · Rate gap pushes the yen lower, but intervention near 160 could squeeze yen shorts sharply.\n• CL · Crowded short (10th pct) · News (Hormuz mines) pushes AGAINST the crowd: classic short-squeeze fuel higher.\n• GC · Leaning short (20th pct) · Strong dollar pushes with the crowd, but little room left; a Mideast flare-up could squeeze it up.\n• SI · Crowded short (3rd pct) · Dollar strength sides with the crowd, yet positioning is so one-sided any bounce can snap higher.\n• HE · Crowded short (0th pct) · Record short in lean hogs; no fresh news found, but squeeze risk is high on any bullish surprise.\n• NG · Crowded short (1st pct) · No specific gas news found; extreme short means violent rallies are possible.\n\nBest setup to watch: crude (CL), where funds are crowded short and the Hormuz headlines push against them, so squeezes higher are the risk."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · neutral · conviction ●○○ · US chip rally helps Japan tech, but a likely BOJ hike on 18 Dec and yen-intervention risk near 160 pull the other way; funds neutral (32nd pct).\n🟢 NQ · bullish · conviction ●○○ · Nasdaq led (+1.3%) on Nvidia/AI chip strength; funds lean long (85th pct) but aren't crowded. Fed hike bets and weak after-hours chips keep it a lean.\n⚪ ES · neutral · conviction ●○○ · S&P rose 0.8% on chips and solid ISM/JOLTS, but a Fed hike is priced for 9 Dec and funds are crowded long (94th pct), which caps upside.\n⚪ 6J · neutral · conviction ●○○ · Rate gap keeps pushing the yen weaker (USD/JPY ~159.6), but Japan has warned near 160 and the BOJ looks set to hike; two-way risk is high.\n🔴 GC · bearish · conviction ●○○ · Gold fell ~0.7% as the dollar sits near a 20-month high on Fed hike bets; funds already lean short (20th pct), limiting downside fuel.\n🟢 CL · bullish · conviction ●●○ · Crude jumped ~5% on Iran's claim of tankers hitting mines near Hormuz and Houthi attacks on Saudi energy; funds crowded short (10th pct) add squeeze fuel.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2–3 call and be pickier with setups against it. Neutral means no macro edge, so let your chart decide and size small.",
+    "footer": {
+     "text": "Sources: Motley Fool, StockTitan, Newsquawk, Reuters/Business Recorder, The National, TradingNews, Admirals, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-02T00:08:57.121025+00:00"
  }
 ]
