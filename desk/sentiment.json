@@ -2043,5 +2043,61 @@
    }
   ],
   "created_at": "2026-12-02T00:08:57.121025+00:00"
+ },
+ {
+  "id": "2026-12-03-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Thu 3 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Overnight was a tug-of-war. US interest rates kept climbing (the 10-year Treasury yield, the rate the US government pays to borrow for 10 years, closed near 5.08%) because markets now expect the Fed to RAISE rates next week. That hurt tech, while 'safe' sectors like healthcare rose. 'Risk-on' means money chases growth (tech, small caps); 'risk-off' means it hides in safety (bonds, gold, the dollar). Today it's mixed: stocks split, while the dollar, gold and oil all rose, which leans cautious.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Nasdaq -0.45%, S&P flat (-0.04%): money rotated out of AI/tech.\n🟢 Dow +0.63% (longest win streak since May 2025), Russell 2000 +0.55%.\n🔴 10y yield ~5.08%; a 25bp Fed hike next week is ~90%+ priced.\n🔴 Dollar index ~104.7, a 21-month high; USD/JPY past 161.\n🔴 Salesforce beat profit but guided low, down ~10% after hours.\n⚪ Oil +1.2% and gold +1.6% on attacks on Strait of Hormuz shipping.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "US jobs data is firm (job openings at a 2.5-year high, ADP private payrolls +76k vs 75k expected), so the Fed thinks the economy can handle higher rates to fight inflation. Higher oil adds inflation pressure, which strengthens the hike case. Higher rates make borrowing dearer for companies and households, and make future profits (what tech valuations rest on) worth less today.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "NQ is under pressure from three things: 5% yields, Nvidia scrutiny (CEO Jensen Huang reportedly told a closed-door hearing some chips were diverted to China; he faces a public Senate hearing today US time) and Salesforce's weak guidance. The S&P held flat only because defensives offset tech. Volatility (VIX ~18, VXN ~27) is elevated, so expect bigger swings than usual.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei closed +0.46% at 60,633 on Wednesday. The yen is weak (6J down) because US rates are far higher than Japan's, so money flows to the dollar. A weak yen helps Japanese exporters (good for NKD), but past 160 Japan may 'intervene' (sell dollars to buy yen). Finance Minister Katayama said there's 'no change' in readiness for 'decisive action'. An intervention would spike 6J up fast and could knock NKD down.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude (WTI ~$87.5, Brent ~$95.9) rose again on Hormuz shipping attacks, after a ~$4 jump Tuesday; that strait carries a big share of world oil. Gold rose 1.6% to ~$3,686 even with a strong dollar, a sign of real safe-haven demand. No reliable silver/copper read found this morning.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Fri 12:30am: US weekly jobless claims (how many people newly filed for unemployment; low = strong jobs = more hike pressure).\nFri 2:00am: ISM services PMI (a survey of service businesses; above 50 = growing). A hot number pushes yields up and tech down.\nThu (US time, TBC): Nvidia CEO's public Senate hearing, a direct NQ mover.\nLooming: NFP jobs report Sat 12:30am, then FOMC Thu 10 Dec.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 2026-11-17 (CFTC COT). 'Crowded' means funds are heavily on one side; if news turns against them they rush to exit, which can cause a sharp 'squeeze' the other way.\n\nNKD · Neutral (32nd pct) · No crowd to squeeze; news (weak yen vs intervention risk) is two-sided.\nNQ · Leaning long (85th pct) · Today's news (yields, Nvidia, Salesforce) pushes against the longs, so further long-unwinding is possible.\nES · Crowded long (94th pct) · Rate-hike news works against a crowded long; a downside flush is more likely than an upside squeeze.\n6J · Neutral (70th pct) · News is yen-negative, but an intervention would squeeze yen shorts hard.\nCL · Crowded short (10th pct) · Hormuz attacks push against the shorts; an upside squeeze is likely if attacks continue.\nGC · Leaning short (20th pct) · Safe-haven buying pushes against shorts; room for gold to keep rising.\nSI · Crowded short (3rd pct) · Gold strength could drag silver up and force shorts to cover.\nHE · Crowded short (0th pct) · No hog-specific news; extreme shorts make a squeeze possible on any surprise.\nNG · Crowded short (1st pct) · No gas news found; very crowded, so watch for squeeze risk.\n\nBest setup today: crude (CL), where funds are crowded short just as Hormuz shipping attacks push prices up, the classic squeeze recipe."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · conviction ●○○ · Weak yen helps but intervention risk and US tech weakness cut against it; funds neutral.\n🔴 NQ · conviction ●●○ · 5% yields, Nvidia scrutiny and Salesforce hit tech; funds lean long, so selling has fuel.\n🔴 ES · conviction ●○○ · Flat index with rising yields; funds crowded long, leaving room to unwind.\n🔴 6J · conviction ●○○ · Fed hiking keeps the yen weak, but Japan intervention could flip it violently.\n🟢 GC · conviction ●●○ · Safe-haven buying on Hormuz attacks; funds lean short with room to buy.\n🟢 CL · conviction ●●○ · Hormuz shipping attacks lift crude; funds crowded short, so squeeze risk is up.\n\nUse this as a filter, not an entry signal: favour your own setups that agree with a conviction 2-3 call, and be pickier with ones that fight it. With NFP Saturday morning and the FOMC next week, keep size modest.",
+    "footer": {
+     "text": "Sources: Vista Partners, Reuters via Kitco, GSM Global, CFTC COT, Desk Brief. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-02T22:44:57.583364+00:00"
  }
 ]
