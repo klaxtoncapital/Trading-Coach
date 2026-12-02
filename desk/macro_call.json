@@ -1,101 +1,101 @@
 {
- "generated_at": "2026-12-01T09:45:00+11:00",
- "trading_day": "2026-12-01",
- "summary": "US stocks bounced Monday on an AI/chip rebound (Nasdaq +1.45%) to close the worst November since 2008, while the dollar and short-term yields rose as a 9 Dec Fed hike stays fully priced; gold, oil and the euro, pound and Aussie slipped, and USD/JPY holds near 159.6.",
- "events_next_24h": [
-  "Tue 19:15 AUD RBA Governor Bullock speaks",
-  "Tue 21:00 EUR Eurozone flash CPI (Nov)",
-  "Wed 02:00 USD ISM manufacturing PMI (Nov) + prices paid",
-  "Wed 02:00 USD JOLTS job openings (Oct)",
-  "Wed 02:00 USD Fed Vice Chair Bowman testifies"
- ],
- "tier1_next_14d": [
-  "US non-farm payrolls (Nov) · Sat 5 Dec 12:30am",
-  "FOMC rate decision · Thu 10 Dec 6:00am",
-  "US CPI (Nov) · Fri 11 Dec 12:30am"
- ],
- "markets": {
-  "ES": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "AI rebound lifted the S&P 0.65% Monday, but a near-certain Fed hike, 10y near 4.95% and funds crowded long (94th pct) cap the upside.",
-   "risk": "A clean break higher after Friday's payrolls, or a hot ISM prices print tonight hitting stocks."
+  "generated_at": "2026-12-02T11:08:17+11:00",
+  "trading_day": "2026-12-02",
+  "summary": "Wall St bounced (S&P +0.8%, Nasdaq +1.3%) on Nvidia-led chip strength and firm ISM/JOLTS, while a 9 Dec Fed hike is near-fully priced and the dollar sits near 20-month highs. Oil jumped ~5% on Hormuz tanker-mine claims; USD/JPY ~159.6 with BOJ hike odds rising.",
+  "events_next_24h": [
+    "Thu 8:00am USD Salesforce Q3 FY27 earnings",
+    "Thu (all day) USD Fed blackout until 10 Dec: no Fed speakers",
+    "Note: Forex Factory feed unreachable this run, smaller data times not listed"
+  ],
+  "tier1_next_14d": [
+    "US non-farm payrolls (Nov) · Sat 5 Dec 12:30am",
+    "FOMC rate decision · Thu 10 Dec 6:00am",
+    "US CPI (Nov) · Fri 11 Dec 12:30am"
+  ],
+  "markets": {
+    "ES": {
+      "bias": "neutral",
+      "conviction": 1,
+      "why": "S&P rose 0.8% on chips and solid ISM/JOLTS, but a Fed hike is priced for 9 Dec and funds are crowded long (94th pct), which caps upside.",
+      "risk": "A clean break higher with yields falling would tilt it bullish; a hawkish NFP Sat would tilt bearish."
+    },
+    "NQ": {
+      "bias": "bullish",
+      "conviction": 1,
+      "why": "Nasdaq led (+1.3%) on Nvidia/AI chip strength; funds lean long (85th pct) but aren't crowded. Fed hike bets and weak after-hours chips keep it a lean.",
+      "risk": "After-hours drops in Marvell, Credo, MongoDB spreading, or 10y yields pushing above 5%."
+    },
+    "YM": {
+      "bias": "neutral",
+      "conviction": 1,
+      "why": "Dow lagged with +0.2%; rate-hike bets and higher oil offset the tech-led bounce, so there is no clear edge.",
+      "risk": "A broad rotation into cyclicals or a sharp yield drop."
+    },
+    "RTY": {
+      "bias": "neutral",
+      "conviction": 1,
+      "why": "Small caps are the most rate-sensitive and a Fed hike plus ~4.95% 10y yields weigh, but risk appetite improved; no clean read found.",
+      "risk": "Yields falling hard after data would lift small caps."
+    },
+    "NKD": {
+      "bias": "neutral",
+      "conviction": 1,
+      "why": "US chip rally helps Japan tech, but a likely BOJ hike on 18 Dec and yen-intervention risk near 160 pull the other way; funds neutral (32nd pct).",
+      "risk": "A yen spike from intervention would hit Nikkei; a calm yen plus chip strength would lift it."
+    },
+    "6E": {
+      "bias": "bearish",
+      "conviction": 2,
+      "why": "Euro hit a 19-month low near 1.088 as softer euro-area inflation met a dollar firm on near-certain Fed hike bets and higher oil.",
+      "risk": "A soft US NFP or dovish Fed tone would weaken the dollar and lift the euro."
+    },
+    "6J": {
+      "bias": "neutral",
+      "conviction": 1,
+      "why": "Rate gap keeps pushing the yen weaker (USD/JPY ~159.6), but Japan has warned near 160 and the BOJ looks set to hike; two-way risk is high.",
+      "risk": "Japanese intervention would send 6J sharply higher; a break above 160 unchecked would send it lower."
+    },
+    "6B": {
+      "bias": "neutral",
+      "conviction": 1,
+      "why": "Pound held near 1.304 against a firm dollar; the BoE's Breeden said a December hike is possible but not assured, so no clear edge.",
+      "risk": "A firm BoE hike signal or a broad dollar selloff."
+    },
+    "6A": {
+      "bias": "bullish",
+      "conviction": 1,
+      "why": "Aussie rose ~0.6% despite a firm dollar, helped by hawkish RBA Governor Bullock, a China factory PMI beat and firmer copper.",
+      "risk": "Risk-off in Asia or a hot US NFP lifting the dollar broadly."
+    },
+    "ZN": {
+      "bias": "bearish",
+      "conviction": 1,
+      "why": "With a Fed hike priced for 9 Dec and more hikes priced into 2027, plus firm ISM/JOLTS and higher oil, Treasuries lean lower (yields near 4.95%).",
+      "risk": "A soft NFP or a flight to safety from a Middle East escalation would lift bonds."
+    },
+    "GC": {
+      "bias": "bearish",
+      "conviction": 1,
+      "why": "Gold fell ~0.7% as the dollar sits near a 20-month high on Fed hike bets; funds already lean short (20th pct), limiting downside fuel.",
+      "risk": "Middle East escalation or a dollar reversal could spark a short squeeze higher."
+    },
+    "CL": {
+      "bias": "bullish",
+      "conviction": 2,
+      "why": "Crude jumped ~5% on Iran's claim of tankers hitting mines near Hormuz and Houthi attacks on Saudi energy; funds crowded short (10th pct) add squeeze fuel.",
+      "risk": "The mine claim is unverified; de-escalation or OPEC+ supply news would unwind the spike fast."
+    }
   },
-  "NQ": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Nasdaq-100 bounced 1.3% on AI/chip buying, but a Fed hike is fully priced, vol is high (VXN 96th pct) and funds lean long (85th pct).",
-   "risk": "AI rally extending with yields easing would turn it bullish; yields above 5% would turn it bearish."
-  },
-  "YM": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Dow barely moved (+0.1%) Monday; the rebound was a tech story, while higher yields and a strong dollar weigh on cyclicals.",
-   "risk": "Strong ISM tonight lifting cyclicals, or a yield spike."
-  },
-  "RTY": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Small caps were flat Monday as 2-year yields rose 5bp; rate-sensitive stocks struggle while the Fed is hiking.",
-   "risk": "A drop in 2-year yields after ISM/JOLTS would favour small caps."
-  },
-  "NKD": {
-   "bias": "bullish",
-   "conviction": 1,
-   "why": "Nasdaq's AI rebound and a weak yen near 160 support Japan's chip and export names; Nikkei up 6.4% in 5 days, funds neutral (32nd pct).",
-   "risk": "Yen jumping on intervention or BoJ hike talk, or US tech reversing."
-  },
-  "6E": {
-   "bias": "bearish",
-   "conviction": 1,
-   "why": "EUR/USD fell 0.46% to about 1.088, near a 19-month low, as the Fed is set to hike and the dollar sits near a 20-month high.",
-   "risk": "A hot eurozone flash CPI tonight (9pm Sydney) or weak US ISM."
-  },
-  "6J": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Fed-BoJ rate gap keeps USD/JPY near 159.6, but BoJ December hike odds (~86%) and intervention threats near 160 limit yen downside.",
-   "risk": "A break above 160 without action (bearish yen) or intervention/hawkish BoJ (bullish yen)."
-  },
-  "6B": {
-   "bias": "bearish",
-   "conviction": 1,
-   "why": "GBP/USD slid 0.44% to about 1.304, near its low for the year, as the dollar rose against every major on Fed hike pricing.",
-   "risk": "Weak US data tonight cutting Fed hike pricing."
-  },
-  "6A": {
-   "bias": "bearish",
-   "conviction": 1,
-   "why": "AUD/USD fell 0.56% to about 0.661, second-weakest major, on a firm dollar and softer risk tone in metals; Bullock speaks tonight.",
-   "risk": "A hawkish Bullock speech tonight (7:15pm Sydney) or a weaker US dollar."
-  },
-  "ZN": {
-   "bias": "bearish",
-   "conviction": 1,
-   "why": "Treasury yields rose (2y +5.6bp, 10y ~4.95%) as a Fed hike on 9 Dec stays fully priced ahead of Friday's payrolls.",
-   "risk": "Soft ISM/JOLTS tonight or a weak payrolls print pulling yields down."
-  },
-  "GC": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "Gold slipped to about $3,630-3,660, near a 15-month low, on a firm dollar and Fed hikes; funds lean short (20th pct) but not crowded.",
-   "risk": "A dollar reversal or Middle East escalation driving safe-haven buying."
-  },
-  "CL": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Oil posted its first monthly drop since June on glut fears and Iran talks, but Hormuz attacks support it and funds are crowded short (10th pct).",
-   "risk": "Renewed Hormuz/tanker attacks (up) or an Iran deal and OPEC+ discord (down)."
-  }
- },
- "sources": [
-  "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
-  "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
-  "https://www.rigzone.com/news/oil_posts_first_monthly_drop_since_june-30-nov-2026-185202-article",
-  "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
-  "https://www.tradingnews.com/news/dollar-yen-holds-159-67-as-ueda-lifts-december-hike-odds-putting-160-90-usd-upside-against-tokyos-160-line",
-  "https://www.trumpstruth.org/feed",
-  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json",
-  "https://claude.ai/artifact/UqfJKoKWqabXyY2EqUBmsJ"
- ]
+  "sources": [
+    "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
+    "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---1st-december-2026",
+    "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+    "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
+    "https://www.tradingnews.com/news/dollar-yen-holds-159-67-as-ueda-lifts-december-hike-odds-putting-160-90-usd-upside-against-tokyos-160-line",
+    "https://kelo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/",
+    "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview",
+    "https://getleveraged.com/reviews/1-12-26/",
+    "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
+  ]
 }
