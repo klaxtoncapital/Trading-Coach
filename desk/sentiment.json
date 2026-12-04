@@ -2099,5 +2099,72 @@
    }
   ],
   "created_at": "2026-12-02T22:44:57.583364+00:00"
+ },
+ {
+  "id": "2026-12-04-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Fri 4 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "A quiet, wait-and-see night. US stocks finished almost flat: tech nudged up, the Dow slipped. \"Risk-on\" means investors are buying riskier things (stocks, crypto, the Aussie dollar); \"risk-off\" means they hide in safe things (bonds, gold, yen). Tonight is neither: everyone is waiting for the US jobs report (Sat 12:30am Sydney), which shapes how many more rate hikes the Fed (the US central bank) delivers after the one expected next week. Expect choppy, range-bound trade in Asia and a big move after 12:30am.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "⚪ S&P 500 closed +0.06% at ~7,405; Nasdaq edged up on chip stocks, Dow fell ~100 points.\n🟢 Cybersecurity stocks jumped while Nvidia CEO Jensen Huang testified to Congress.\n🔴 Bitcoin fell sharply on encryption fears; a sign of nervous speculative money.\n⚪ US 10-year yield steady near 5% ahead of jobs data.\n🟢 Yen firmed on Japan intervention risk.\n⚪ Oil slipped (Brent < $94); gold and silver rose.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The Fed is fighting inflation by RAISING rates; a December hike (decision Thu 10 Dec, 6am Sydney) is mostly priced in. The 10-year Treasury yield (what the US government pays to borrow for 10 years) near 5% is around its highest since the 2000s, which makes borrowing costly for companies and households. Strong jobs = more hikes feared = stocks and bonds down. Weak jobs = hikes may end = relief. Red-folder data out last night: US jobless claims and ISM services PMI (I couldn't confirm the numbers; see the data posts).",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Chips held up the Nasdaq and money rotated back into tech after a defensive few days, but gains were tiny. High yields hurt tech most because their value depends on profits far in the future, which a high interest rate discounts more. Funds are crowded long the S&P (94th pct), so a hot jobs number could spark selling. Bias: neutral into NFP.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei opened flat (+0.1%, ~61,660); Korea's KOSPI +1.8% on chips. USD/JPY sits near 161, a level where Japan has stepped in before (\"intervention\" = Japan's Ministry of Finance selling dollars to buy yen). BoJ Governor Ueda has signalled a likely rate hike on 18 Dec. Both point to 6J UP (stronger yen), which usually weighs on Nikkei exporters. But a hot US jobs print could push USD/JPY higher (6J down).",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: Brent slipped below $94, WTI ~$85-86; traders shrugged off Strait of Hormuz tanker risk (Iran war; ~40% less traffic through the strait last month). Funds are crowded short CL, so bad news can spark sharp spikes. Gold rose to ~$3,680-3,740 and silver above $46 on haven demand. Copper: no clear driver found. Hogs: funds at a record short (0th pct).",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Sat 12:30am · USD Non-farm payrolls (NFP) + unemployment rate: the monthly count of US jobs added. The biggest data of the month; it moves everything.\nSat 7:30am · CFTC COT report: weekly snapshot of what hedge funds hold (no price impact, updates our positioning view).\nNext week: FOMC Thu 10 Dec 6am, US CPI Fri 11 Dec 12:30am.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Trump · threat to double Canadian auto tariffs to 50% from 1 Jan",
+      "value": "A tariff is a tax on imports. Doubling it on Canadian cars raises costs for US carmakers that build across the border and can push up US prices (more inflation = more pressure on the Fed). Mildly negative for the Canadian dollar and auto stocks; small for ES/NQ unless it spreads. Separately, the administration has proposed new tariffs of up to 35% on 14 trading partners, and importers filed a $31bn lawsuit seeking refunds of expired tariffs.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 17 Nov (the newer COT report hasn't reached our file yet).\nNKD · Neutral (32nd pct) · Flat Nikkei and a firmer yen give no push either way; no squeeze setup.\nNQ · Leaning long (85th pct) · Yields near 5% push against the crowd; a hot NFP could shake out longs.\nES · Crowded long (94th pct) · News is neutral now, but hot jobs data would push against a very crowded long: downside squeeze risk.\n6J · Neutral (70th pct) · Intervention talk and a likely BoJ hike favour the yen; no crowd to squeeze.\nCL · Crowded short (10th pct) · Oil slipping goes with the crowd, but any Hormuz attack could force a sharp short squeeze up.\nGC · Leaning short (20th pct) · Rising gold goes against the crowd; room for more buying if shorts cover.\nSI · Crowded short (3rd pct) · Silver above $46 is squeezing shorts; the squeeze could run further.\nHE · Crowded short (0th pct) · A record short; any good demand news could spark a fast bounce.\nNG · Crowded short (1st pct) · Very crowded; winter cold snaps are the classic squeeze trigger.\nBest setup today: silver (SI), where funds are near record short while price is rising, so a squeeze is already pushing with the news."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · conviction ●○○ · Flat open, yen firming trims exporters; funds neutral. Wait for NFP.\n⚪ NQ · conviction ●○○ · Chips steady but 5% yields weigh; funds lean long (85th pct). NFP decides.\n⚪ ES · conviction ●○○ · Flat close; crowded long (94th pct) is a risk if jobs data runs hot.\n⚪ 6J · conviction ●○○ · Intervention risk and BoJ hike talk favour the yen, but a hot NFP can lift USD/JPY.\n⚪ GC · conviction ●○○ · Haven buying and funds leaning short help, but a jobs-driven dollar jump would hurt.\n⚪ CL · conviction ●○○ · Oil drifting lower on calm Hormuz, but funds crowded short means spikes on any attack.\n\nEverything is neutral today because the US jobs report lands at 12:30am Sydney and can flip every market. Use this as a filter: with no conviction 2-3 calls, be pickier and smaller on all setups today, especially holding into 12:30am. This is not an entry signal.",
+    "footer": {
+     "text": "Sources: 24/7 Wall St, Motley Fool, CNBC, FXStreet, Longbridge, Invezz, USAGOLD, Benzinga, Bloomberg, Morningstar/Dow Jones, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-04T00:56:57.973837+00:00"
  }
 ]
