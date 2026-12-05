@@ -2166,5 +2166,114 @@
    }
   ],
   "created_at": "2026-12-04T00:56:57.973837+00:00"
+ },
+ {
+  "id": "2026-12-01-cot-breakdown",
+  "embeds": [
+   {
+    "title": "🏦 Hedge fund positioning · week to 1 Dec 2026",
+    "color": 2311531,
+    "description": "**What is this?** Every Friday (3:30pm ET, Saturday morning Sydney) the US regulator, the CFTC, publishes the **Commitments of Traders (COT) report**: who holds what in futures, as of the Tuesday before. This one shows positions on **Tue 1 Dec**.\n\n**Key terms**\n• **Funds**: speculators chasing price moves. Called **managed money** in commodities and **leveraged funds** (hedge funds) in index and currency futures.\n• **Commercials**: businesses hedging real exposure (oil producers, miners, farmers). They tend to sell into rallies and buy into drops, so they are often on the other side of the funds.\n• **Net long / net short**: longs minus shorts. Net long +10,000 means 10,000 more contracts betting up than down.\n• **Open interest**: the total number of contracts open in a market.\n• **Percentile (3y)**: where today's net position sits in the last 3 years. 95th = more bullish than 95% of weeks; 5th = more bearish than 95% of weeks.\n• **Crowded trade**: everyone is on one side (≥90th or ≤10th). There are few new buyers (or sellers) left to push it further.\n• **Squeeze**: when a crowded side is forced to exit, its exits drive price hard the other way. Example: crowded shorts buying back all at once.\n\n**How to read the dots:** 🟢 positioning is fuel for upside, 🔴 fuel for downside, ⚪ no edge. Positioning tells you *where* pain would be; your chart tells you *when*.\n\n**This week's 3 takeaways**\n1. **The extremes are in commodities.** Funds are near 3-year lows in oil, natural gas, gold, silver and hogs, and commercials sit at the opposite extreme in all five. That is the classic COT reversal setup. Gold is the cleanest: price rose while funds sold.\n2. **ES is still crowded long against its own range** (91st pct). But funds sold for the first time in five weeks while the S&P went flat for the week. Watch for long liquidation. NQ funds have added shorts for three straight weeks.\n3. **Japan is set up for a surprise.** Nikkei funds flipped to crowded short (10th pct). Yen speculators added 17.8k shorts (bets on a weaker yen) going into the 18 Dec BOJ meeting, where a hike is in play. A hike could squeeze those yen shorts.",
+    "fields": [
+     {
+      "name": "🎯 Biggest opportunities",
+      "value": "1. **Gold 🟢**: funds at their least-long level in 3y, commercials 100th pct, and price is rising anyway. Favours buy-the-dip longs; wait for a daily SFP of a swing low.\n2. **Crude oil 🟢**: funds 9th pct and done selling, commercials 99th. Squeeze-long setups favoured; look for a daily SFP below the recent low.\n3. **Lean hogs 🟢**: funds near a record short and starting to cover. Longs favoured on a daily close above last week's high.\n4. **Silver 🟢**: funds net short (rare), commercials 99th. Longs favoured, but Friday's −2.5% says not yet; wait for an SFP.\n5. **ES 🔴**: crowded long against its own range and funds now selling. Be picky with longs; a bearish daily SFP at the highs around FOMC/CPI is cleaner.\n6. **Nat gas 🟢 (not yet)**: a record short that's still growing. Don't fade it until funds stop adding.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "📈 Indices & yen",
+    "color": 2311531,
+    "fields": [
+     {
+      "name": "NQ · Leaning long · ⚪",
+      "value": "Funds net −18,061 (52,709/70,770) · 76th pct of 3y · 4w −28,134\nFunds are net short in Nasdaq, but that's still high in their 3-year range (worst −89k, best +18k). **Trend: adding shorts** three weeks running (−9k last week). Not crowded either way, so **squeeze risk is low**. Asset managers (long-term money) are net +82k, 76th pct. The funds' selling backs short setups on a break of the recent swing low; it isn't fuel for a reversal.",
+      "inline": false
+     },
+     {
+      "name": "ES · Crowded long · 🔴",
+      "value": "Funds net −248,360 (181,845/430,205) · 91st pct of 3y · 4w +123,958\nFunds are *always* net short ES because they hedge stock portfolios and run arbitrage trades, so judge it against its own range (−516k to −189k). At −248k they're near the bullish end. After +124k of buying in 4 weeks they sold 16k last week, while the S&P finished flat and fell 1.5% Friday. **Squeeze risk (long liquidation): Medium**; it rises to High if they sell again next week. Confirmation: a bearish daily SFP or a lower high after FOMC/CPI.",
+      "inline": false
+     },
+     {
+      "name": "NKD · Crowded short · 🟢",
+      "value": "Funds net −1,284 (4,458/5,742) · 10th pct of 3y · 4w −3,381\nFunds have swung from +2,097 net long on 3 Nov to net short, among their most bearish readings in 3 years. They didn't add last week (−13), which is how a crowd starts to stall. **Squeeze risk: Medium-High.** It's a small market (26k contracts open), so it's less reliable than NQ/ES. The catch: a BOJ hike on 18 Dec would strengthen the yen, which usually weighs on the Nikkei and helps those shorts. Confirmation for longs: a daily SFP of the recent low, ideally after BOJ.",
+      "inline": false
+     },
+     {
+      "name": "6J (yen) · Neutral · ⚪",
+      "value": "Funds net −25,512 (85,180/110,692) · 66th pct of 3y · 4w −10,695\nFunds net short yen = betting on a **weaker** yen. They added 17.8k shorts last week, and asset managers cut their yen longs from 85k to 53k. Not crowded overall, but the shorts are growing into a BOJ meeting where a hike is possible. **Squeeze risk: Low now, but watch BOJ day.** A hike plus a 6J daily close above last week's high = short-covering rally (and pressure on NKD).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🛢️ Energy & metals",
+    "color": 2311531,
+    "fields": [
+     {
+      "name": "CL (crude) · Crowded short · 🟢",
+      "value": "Funds net +11,962 (143,915/131,953) · 9th pct of 3y · 4w −9,766 · Commercials +388,686 (99th pct)\nFunds are barely net long, close to the bottom of a 3-year range that peaked at +254k. Commercials are at the opposite extreme: the classic setup. Funds stopped selling last week (+48). Price whipsawed: a Hormuz spike ended a 4-week slide, then WTI fell to ~$83 Friday on inventories and weak jobs. **Squeeze risk: High.** Confirmation: a daily SFP below the recent low, or a reclaim of the spike range.",
+      "inline": false
+     },
+     {
+      "name": "NG (nat gas) · Crowded short · 🟢",
+      "value": "Funds net −250,649 (169,901/420,550) · 0th pct (record 3y short) · 4w −25,290 · Commercials +20,638 (97th pct)\nThe biggest fund short in 3 years, and they're **still adding** (−10k last week). Commercials sit at the opposite extreme. That's huge fuel for a squeeze, but the trend is still with the shorts. **Squeeze risk: Medium** for now; it goes High once funds stop adding. Price is pressing ~$3.70 resistance as the storage surplus narrows. A daily close above it, plus a week of fund covering, is the trigger.",
+      "inline": false
+     },
+     {
+      "name": "GC (gold) · Crowded short · 🟢",
+      "value": "Funds net +92,294 (120,824/28,530) · 9th pct of 3y · 4w −11,320 · Commercials −545 (100th pct)\nFunds are still net long, but at their least-bullish level in 3 years (range +34k to +219k). Commercials are the least short they've been in 3 years. This is the clearest 'smart money vs funds' split on the board. Price rose toward $3,800 for a second weekly gain *while funds sold*. **Squeeze risk: High.** Funds chasing back in could drive the next leg; buy pullbacks that SFP a swing low.",
+      "inline": false
+     },
+     {
+      "name": "SI (silver) · Crowded short · 🟢",
+      "value": "Funds net −1,137 (16,514/17,651) · 3rd pct of 3y · 4w −5,172 · Commercials −11,214 (99th pct)\nFunds net short silver is rare (3y high +49k). Commercials are near their least short. Funds barely added last week (−222), so the crowd is stalling. **Squeeze risk: High**, but silver fell 2.5% Friday, so price hasn't turned. Wait for a daily SFP or a close back above Friday's high.",
+      "inline": false
+     },
+     {
+      "name": "HG (copper) · Neutral · ⚪",
+      "value": "Funds net +18,341 (43,281/24,940) · 26th pct of 3y · 4w −16,549 · Commercials −28,547 (95th pct)\n**Trend: cutting longs** for 4+ weeks; one more step and it's 'leaning short'. Commercials are near their least short, an early hint of value buying. **Squeeze risk: Low** for now. Watch it next week.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🌾 Livestock & grains",
+    "color": 2311531,
+    "fields": [
+     {
+      "name": "HE (lean hogs) · Crowded short · 🟢",
+      "value": "Funds net −66,255 (69,744/135,999) · 1st pct of 3y · 4w −7,183 · Commercials +3,037 (98th pct)\nNear the record 3-year short (−67.6k), with commercials at the opposite extreme. Funds bought back 1.3k last week, the first covering in a while. **Squeeze risk: High.** Confirmation: a daily close above last week's high.",
+      "inline": false
+     },
+     {
+      "name": "LE (live cattle) · Leaning short · ⚪",
+      "value": "Funds net +45,282 (70,864/25,582) · 14th pct of 3y · 4w −4,409 · Commercials −83,453 (92nd pct)\nFunds are still net long but trimming slowly, near the low end of their 3-year range. Commercials are leaning the other way. **Squeeze risk: Low-Medium.** It becomes interesting below the 10th pct.",
+      "inline": false
+     },
+     {
+      "name": "ZC (corn) · Neutral · ⚪",
+      "value": "Funds net −85,425 (228,657/314,082) · 43rd pct of 3y · 4w −94,220 · Commercials −340,793 (41st pct)\n**Trend: adding shorts fast** (−94k in 4 weeks). Mid-range, so there's plenty of room to keep going. **Squeeze risk: Low.** Positioning supports short setups, not reversals.",
+      "inline": false
+     },
+     {
+      "name": "ZS (soybeans) · Leaning long · ⚪",
+      "value": "Funds net +146,347 (177,551/31,204) · 77th pct of 3y · 4w +3,620 · Commercials −233,576 (26th pct)\nUp from neutral last week after +18.7k of buying. Commercials are hedging into the rally, which is normal. **Squeeze risk: Low.** Above the 90th pct it becomes a crowded-long warning.",
+      "inline": false
+     },
+     {
+      "name": "ZW (wheat) · Neutral · ⚪",
+      "value": "Funds net −83,919 (90,375/174,294) · 26th pct of 3y · 4w +3,207 · Commercials −4,492 (63rd pct)\nFunds are structurally short wheat (3y range −121k to +15k), and they covered slightly this month. **Squeeze risk: Low.** No edge either way.",
+      "inline": false
+     }
+    ],
+    "footer": {
+     "text": "CFTC Commitments of Traders, futures only. Positioning is fuel, not a trigger: wait for price to confirm. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-05T05:15:21.130080+00:00"
  }
 ]
