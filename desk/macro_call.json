@@ -1,105 +1,35 @@
 {
- "generated_at": "2026-12-04T11:56:14+11:00",
- "trading_day": "2026-12-04",
- "summary": "Quiet, mixed night: S&P flat, Nasdaq edged up on chips while the Dow slipped; yields steady near 5% and the yen firmed on intervention risk as markets wait for US payrolls tonight (Sat 12:30am Sydney) and next week's likely Fed hike.",
- "events_next_24h": [
-  "Sat 12:30am USD Non-farm payrolls + unemployment rate (Nov)",
-  "Sat 7:30am USD CFTC COT positioning report"
- ],
+ "generated_at": "2026-12-07T09:48:00+11:00",
+ "trading_day": "2026-12-07",
+ "summary": "Friday's AI chip sell-off (Nvidia said it will miss its quarterly filing; SMH -6%) dragged Nasdaq-100 -2.6% and S&P -1.5%, while a shock -6k November payrolls pulled yields lower and lifted gold. The Fed is still priced to hike 25bp at Wednesday's FOMC (Sydney Thu 6am), with CPI the next day.",
+ "events_next_24h": [],
  "tier1_next_14d": [
-  "US non-farm payrolls (Nov) · Sat 5 Dec, 12:30am",
-  "FOMC rate decision · Thu 10 Dec, 6:00am",
-  "US CPI (Nov) · Fri 11 Dec, 12:30am",
-  "BOJ rate decision · Fri 18 Dec, time TBC"
+  "FOMC rate decision, projections and Powell press conference · Thu 10 Dec, 6:00am",
+  "US CPI (November) · Fri 11 Dec, 12:30am",
+  "Bank of Japan rate decision · Fri 18 Dec, 2:00pm"
  ],
  "markets": {
-  "NQ": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Chips lifted Nasdaq modestly in choppy trade, but 5%+ yields and next week's likely Fed hike weigh; NFP tonight can swing it either way. Funds lean long (85th pct).",
-   "risk": "A soft payrolls print pulling yields down (bullish) or a hot one pushing 10y higher (bearish)."
-  },
-  "ES": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "S&P closed flat (+0.06%) with yields steady before jobs data; funds crowded long (94th pct) is a headwind, but no fresh driver until NFP.",
-   "risk": "NFP surprise: hot = yields up, index down; soft = relief bid."
-  },
-  "YM": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Dow slipped ~100 points as money rotated back to tech, cooling its defensive win streak; no clear edge before payrolls.",
-   "risk": "Hot NFP lifting hike bets and yields."
-  },
-  "RTY": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Small caps sensitive to 5%+ yields and a likely Fed hike; no clear overnight signal, and NFP tonight decides the rate story.",
-   "risk": "Soft jobs data easing yields would favour small caps; hot data hurts them."
-  },
-  "NKD": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Nikkei opened flat (+0.1%) after US chips held up; yen firming on intervention risk trims exporter support. Funds neutral (32nd pct).",
-   "risk": "A big yen move either way after NFP or a Japan intervention."
-  },
-  "6E": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Dollar near multi-month highs on Fed hike bets keeps the euro heavy, but it paused ahead of jobs data; NFP sets the next leg.",
-   "risk": "Hot NFP re-strengthening the dollar (bearish 6E)."
-  },
-  "6J": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Yen gained on intervention risk and a likely BoJ hike on 18 Dec, but the Fed is also hiking; USD/JPY near 161 makes NFP a two-way risk.",
-   "risk": "Japan intervention (6J sharply up) or hot NFP lifting USD/JPY (6J down)."
-  },
-  "6B": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Pound held near multi-month lows against a firm dollar; no UK driver found overnight and NFP tonight dominates.",
-   "risk": "Hot NFP extending dollar strength."
-  },
-  "6A": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Aussie lacks a fresh local driver; dollar strength weighs but Asian stocks firmed (KOSPI +1.8%); evidence is thin before NFP.",
-   "risk": "Strong risk-on after NFP lifting AUD, or a hot print hitting it."
-  },
-  "ZN": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Yields held steady near 5% as traders wait for payrolls and next week's Fed decision; the hike is largely priced.",
-   "risk": "Hot NFP pushing 10y further above 5% (bearish ZN); weak jobs rallying bonds."
-  },
-  "GC": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Gold rose again despite 5% yields as Middle East risk keeps haven demand; funds lean short (20th pct), but NFP can jolt the dollar.",
-   "risk": "Hot NFP lifting the dollar and real yields would hit gold."
-  },
-  "CL": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Oil slipped (Brent below $94) as traders shrugged off Hormuz risk, yet funds are crowded short (10th pct) so downside fuel is thin; mixed.",
-   "risk": "A new Hormuz tanker attack (squeeze higher) or a de-escalation headline (lower)."
-  }
+  "NQ": {"bias": "bearish", "conviction": 2, "why": "AI chip rout (Nvidia filing delay, OpenAI sales doubts) hit NQ -2.6% Friday; funds only leaning long (76th pct), so no crowded short to squeeze.", "risk": "A strong Broadcom report Wed night or a dovish FOMC tone sparks a chip rebound."},
+  "ES": {"bias": "bearish", "conviction": 1, "why": "S&P -1.5% on tech, with a Fed hike priced; funds crowded long (91st pct) add fuel lower, but breadth held up and defensives rose.", "risk": "Rotation keeps the equal-weight market firm and tech stabilises before FOMC."},
+  "YM": {"bias": "neutral", "conviction": 1, "why": "Dow fell only 0.8% as money rotated into health care and defensives; no clear macro push either way before FOMC.", "risk": "A broad risk-off follow-through on Monday drags the Dow with tech."},
+  "RTY": {"bias": "neutral", "conviction": 1, "why": "Small caps were nearly flat (-0.2%) and up 0.8% on the week; lower yields help, but a Fed hike this week hurts.", "risk": "A hawkish FOMC dot plot or hot CPI hits rate-sensitive small caps."},
+  "NKD": {"bias": "bearish", "conviction": 1, "why": "Nikkei's chip heavyweights should follow Friday's US chip sell-off; funds are crowded short (10th pct), so a squeeze can cut drops short.", "risk": "Dip-buying plus short covering lifts the Nikkei despite US tech weakness."},
+  "6E": {"bias": "neutral", "conviction": 1, "why": "Weak US jobs trimmed the dollar's gains but the Fed is still set to hike; no fresh euro catalyst found.", "risk": "A firmly hawkish Fed this week drives a broad dollar rally."},
+  "6J": {"bias": "bullish", "conviction": 1, "why": "Risk-off and lower US yields after weak payrolls favour the yen near 159.5, close to Japan's intervention zone; funds neutral (66th pct).", "risk": "A hawkish Fed hike widens the US-Japan rate gap and pushes USD/JPY higher."},
+  "6B": {"bias": "neutral", "conviction": 1, "why": "No clear UK catalyst found; the pound mostly follows the dollar ahead of the Fed.", "risk": "A big dollar move on FOMC or CPI drags sterling with it."},
+  "6A": {"bias": "neutral", "conviction": 1, "why": "Risk-off tech selling weighs on the Aussie, but a softer dollar after weak US jobs offsets it.", "risk": "A deeper equity sell-off in Asia pushes the Aussie lower."},
+  "ZN": {"bias": "neutral", "conviction": 1, "why": "Weak payrolls pulled yields lower Friday, but a Fed hike Wednesday and CPI Thursday can flip bonds sharply.", "risk": "A soft CPI or dovish Fed outlook sends yields sharply lower (ZN up)."},
+  "GC": {"bias": "bullish", "conviction": 1, "why": "Gold bounced 1.6% toward $3,800 on weak jobs and lower yields; funds crowded short (9th pct) leaves room for a squeeze higher.", "risk": "A hawkish Fed hike with higher dots lifts yields and the dollar, knocking gold back."},
+  "CL": {"bias": "neutral", "conviction": 1, "why": "Crude fell 1.4% to $83 on demand worries, but funds are crowded short (9th pct) and Hormuz shipping threats persist.", "risk": "A fresh Hormuz incident triggers a short squeeze higher."}
  },
  "sources": [
-  "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm",
-  "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains",
-  "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-  "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
-  "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-intervention-risks-us-nfp-data-in-focus-202612040023",
-  "https://www.fxstreet.com/news/japanese-yen-intervention-may-curb-losses-against-us-dollar-commerzbank-202612031403",
-  "https://longbridge.com/en/news/307675120",
-  "https://invezz.com/in/news/2026/12/03/oil-price-today-brent-slips-below-dollar94-as-traders-shrug-off-hormuz-risks/",
-  "https://www.usagold.com/daily-precious-metals-market-report-december-3-2026/",
-  "https://benzinga.com/news/politics/26/12/63819085/trumps-threat-to-double-canadian-auto-tariffs-to-50-from-january-1-has-ottawa-scrambling-we-have-to-take-seriously-everything",
-  "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
-  "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update",
-  "https://www.fxstreet.com/analysis/dollar-pauses-near-22-month-highs-as-december-fed-hike-looks-locked-in-202611301535",
+  "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+  "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower",
+  "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/",
+  "https://www.marketpulse.com/markets/us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/",
+  "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+  "https://www.businesstoday.com.my/2026/11/30/asia-stocks-rebound-but-nvidia-and-fed-rate-hikes-keep-investors-on-edge/",
+  "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9",
   "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json",
   "https://claude.ai/artifact/UqfJKoKWqabXyY2EqUBmsJ"
  ]
