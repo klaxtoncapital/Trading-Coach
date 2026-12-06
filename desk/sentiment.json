@@ -2275,5 +2275,61 @@
    }
   ],
   "created_at": "2026-12-05T05:15:21.130080+00:00"
+ },
+ {
+  "id": "2026-12-07-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Mon 7 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "Friday ended risk-off: tech and chip stocks were dumped while safer corners (health care, gold, bonds) were bought. \"Risk-off\" means investors cut risky bets (stocks, especially tech) and move to safety; \"risk-on\" is the opposite. The trigger was a fresh scare about AI spending, led by Nvidia, plus a surprisingly weak US jobs report. The big test comes this week: the US Federal Reserve (the Fed, America's central bank) decides on interest rates Thursday 6am Sydney, and US inflation (CPI) lands Friday 12:30am.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "inline": false,
+      "value": "🔴 Nasdaq-100 -2.6%, S&P 500 -1.5%, Dow -0.8%, Russell 2000 -0.2% on Friday.\n🔴 Chip stocks -6% (SMH): Nvidia -7.8% and said it will miss its quarterly 10-Q filing; Broadcom -7.8%.\n🔴 Reports OpenAI missed internal sales targets fed doubts about AI payback.\n⚪ US jobs (NFP, red folder): -6k vs +90k expected, unemployment 4.0%.\n🟢 Gold bounced ~1.6% toward $3,800 as yields eased.\n⚪ Weekend: no verified market-moving Trump/White House posts found (feed unreachable)."
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "inline": false,
+      "value": "Unlike recent years, the Fed is RAISING rates to fight inflation, and markets still price a 0.25% hike on Wednesday (US time). Higher rates make borrowing dearer and usually weigh on stocks. Friday's job losses say the economy is cooling, which could make the Fed slow down later. So weak data is mixed news: bad for growth, but it may mean fewer hikes. Thursday's CPI (the main inflation gauge) decides which story wins."
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "inline": false,
+      "value": "NQ is the hot spot: chipmakers carry the Nasdaq, and the selling was about whether huge AI data-centre spending pays off. Broadcom reports Thursday 8am Sydney, a key test of AI demand. ES fell less because money rotated into health care and property; more S&P stocks rose than fell. Volatility (how much prices swing) is elevated: VXN 26.5, VIX 18.5."
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "inline": false,
+      "value": "The Nikkei closed ~59,945 Friday, before the US chip sell-off, so chip-heavy names like Advantest and Tokyo Electron may open under pressure. The yen is weak at ~159.5 per dollar (late Nov), close to levels where Japan has stepped in to buy yen (\"intervention\"). Risk-off days and falling US yields tend to help the yen (6J up). The Bank of Japan decides on rates Fri 18 Dec."
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "inline": false,
+      "value": "Crude (CL) fell 1.4% to ~$83 (Brent ~$92) on demand worries; the Iran conflict and Hormuz shipping threats keep a floor under prices. Gold (GC) dipped below $3,650 after the jobs data then rallied to ~$3,793 as yields slipped. Silver ~$46. Gold usually likes lower yields and a softer dollar; a hawkish Fed is its main risk this week."
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "inline": false,
+      "value": "No tier-1 (top-impact) release in the next 24 hours on the desk calendar; I couldn't reach the Forex Factory feed this morning, so check it for any Japan/China data. Today is about how Asia digests Friday's chip sell-off. Big week: FOMC Thu 6:00am, Broadcom Thu 8:00am, US CPI Fri 12:30am (Sydney)."
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 1 Dec 2026 (CFTC COT, released 4 Dec). \"pct\" = where funds' net position sits vs the last 3 years: near 90+ means very crowded long, near 10 or below very crowded short. A crowded side is fuel for a sharp move the other way.\n\n**NKD** · Crowded short (10th pct) · Today's chip-led news pushes with the crowd, but with funds already heavily short, a sharp short squeeze (shorts rushing to buy back) is likely on any bounce.\n**NQ** · Leaning long (76th pct) · Funds have been cutting for 4 weeks and today's news pushes with that selling; not crowded, so little squeeze fuel either way.\n**ES** · Crowded long (91st pct) · Bearish news pushes against a crowded long, so forced selling could add to a drop; a squeeze higher is unlikely.\n**6J** · Neutral (66th pct) · Risk-off and lower US yields help the yen; positioning is balanced, so no squeeze risk either way.\n**CL** · Crowded short (9th pct) · Demand worries push with the crowd, but Hormuz headlines could spark a fast squeeze higher.\n**GC** · Crowded short (9th pct) · Weak jobs and lower yields push against the crowd, so the bounce could turn into a squeeze higher unless the Fed is hawkish.\n**SI** · Crowded short (3rd pct) · Silver followed gold up; with funds near record short, a squeeze higher is likely if metals keep firming.\n**HE** · Crowded short (1st pct) · No fresh hog news; funds are at an extreme short, so any good demand news could squeeze it hard.\n**NG** · Crowded short (0th pct) · Funds hold a 3-year record short in natural gas; a cold-weather forecast could squeeze it.\n\nBest setup to watch: gold (GC), where funds are crowded short just as weak jobs and lower yields push the price up, a classic squeeze setup into Thursday's Fed."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "🔴 NKD · conviction ●○○ · Should follow US chip stocks lower, but funds are crowded short so bounces can be violent.\n🔴 NQ · conviction ●●○ · AI chip sell-off with no crowded short to squeeze; Broadcom and the Fed are the tests.\n🔴 ES · conviction ●○○ · Tech drags it and funds are crowded long, but breadth held up.\n🟢 6J · conviction ●○○ · Risk-off and lower US yields help the yen near intervention levels; funds balanced.\n🟢 GC · conviction ●○○ · Bounced on weak jobs with funds crowded short; a hawkish Fed is the risk.\n⚪ CL · conviction ●○○ · Weak demand vs crowded shorts and Hormuz risk; no clear edge.\n\nUse this as a filter for your own setups: favour setups that agree with a conviction 2-3 call and be pickier with setups against it. It is not an entry signal; wait for your own setup to trigger.",
+    "footer": {
+     "text": "Sources: Stocktwits, Xinhua/The Star, La Nacion, MarketPulse, Kitco, Business Today/Reuters, Motley Fool, CFTC COT, desk calendar. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-06T22:45:53.728316+00:00"
  }
 ]
