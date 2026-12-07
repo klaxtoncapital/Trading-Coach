@@ -2331,5 +2331,94 @@
    }
   ],
   "created_at": "2026-12-06T22:45:53.728316+00:00"
+ },
+ {
+  "id": "2026-12-08-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Tue 8 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "Wall Street fell for a second straight day, led again by big tech: Nasdaq -1.5%, S&P 500 -1.0%, Dow -0.7%. \"Risk-off\" means investors are selling things that can fall a lot (tech stocks, small caps) and moving toward safer places like cash and bonds. The VIX, Wall Street's \"fear gauge\" (how big a move options traders expect), rose to about 23, its highest since late November. The big backdrop: the US Federal Reserve is expected to RAISE interest rates on Wednesday, which makes borrowing dearer and usually weighs on stocks.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Nvidia fell ~6% after a delayed quarterly report revealed weaknesses in its internal financial controls.\n🔴 Tesla dropped ~10% after Tesla and SpaceX ended merger talks.\n⚪ Fed rate hike seen as virtually certain on Wed (US time); traders price ~95% for +0.25%.\n🟢 Oil eased: Brent slipped below $90 as Middle East supply keeps recovering.\n⚪ Dollar and US yields eased slightly; 10-year yield ~4.99%.\nRed-folder data: none overnight; a NY Fed survey showed 1-yr inflation expectations easing to 3.5% from 3.9%.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The US is in an odd spot: November jobs FELL by 6,000 (weak economy), yet the Fed is still raising rates because inflation is too high. A rate hike is the Fed's brake pedal: it cools spending and inflation but raises the risk of a slowdown. When growth looks shaky AND rates are rising, stocks usually struggle. Thursday night's CPI (the main inflation report) will show whether the brake is working.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "NQ is the tech-heavy index, so Nvidia and Tesla hit it hardest: two big down days in a row (Fri -2.4%, Mon -1.5% on the Nasdaq Composite). ES fell less because health care and other defensives held up. Meta rose ~4%, a rare bright spot. Watch Nvidia: its filing deadline is Wednesday and its CEO is due before a House committee this week. A clean filing could spark a relief bounce; more bad news would extend the slide.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Japan stock futures fell after the US tech sell-off, since Tokyo has many chip and tech names. The yen is very weak: about 160 per US dollar (6J near its lows). Japan's finance minister says Japan and the US agreed to coordinate on currency 'with a high sense of urgency', which hints at intervention (Japan's government buying yen to push it up). The Bank of Japan is expected to raise rates on 18 Dec, which would also support the yen.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude oil (CL): fell a third session; Gulf exports are back above 80% of pre-war levels and the IEA sees more supply than demand. Tanker attacks off the UAE are the upside risk. Gold (GC): choppy around $3,760-3,820; higher rates hurt gold because it pays no interest. Silver fell about 3% to ~$45. No fresh copper, hog or grain news worth flagging.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "2:30pm Sydney: RBA (Australia's central bank) rate decision. Expected to hold at 4.85%. A surprise or a tough tone would move the Aussie dollar (6A).\n3:30pm: RBA Governor Bullock press conference.\nAhead: FOMC (US Fed decision) Thu 6:00am, US CPI Fri 12:30am. These are the week's real market movers, so expect traders to be cautious until then.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 10697258,
+    "fields": [
+     {
+      "name": "JD Vance (US Vice President) · Nvidia CEO 'not under investigation'",
+      "value": "Said on Monday that Jensen Huang is not under investigation, after the Attorney General said there's no evidence Nvidia broke US law. Mildly positive for NQ: it reduces the worst-case fear, but did not stop Nvidia falling ~6% on its filing problems.",
+      "inline": false
+     },
+     {
+      "name": "Donald Trump (Truth Social, Sunday) · wants a 'giant' rate cut",
+      "value": "Said there is 'no real inflation' and blamed the Fed for a 'dead' housing market. Markets ignored it: they still price a rate HIKE. It matters because it raises political pressure on the Fed; a Fed that sounds swayed could weaken the dollar and help gold.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 2026-12-01 (CFTC COT). 'Pct' = where funds' net position sits versus the last 3 years (90th+ = unusually long, 10th or below = unusually short). A crowded side is fuel for a sharp move the other way.",
+    "fields": [
+     {
+      "name": "Markets",
+      "value": "NKD · Crowded short (10th pct) · Today's tech sell-off pushes WITH the crowd, but so many are already short that any good news could cause a squeeze up.\nNQ · Leaning long (76th pct) · The news pushes against the mild long lean; funds have been cutting (-28k in 4 weeks), so no big squeeze fuel either way.\nES · Crowded long (91st pct) · Selling pushes AGAINST the crowd: funds are less short than 91% of the last 3 years, so unwinding adds fuel lower.\n6J · Neutral (66th pct) · Funds added yen shorts last week; an intervention would catch them out and squeeze the yen higher.",
+      "inline": false
+     },
+     {
+      "name": "Commodities",
+      "value": "CL · Crowded short (9th pct) · Supply news pushes WITH the crowd, but a fresh tanker attack could trigger a sharp short squeeze up.\nGC · Crowded short (9th pct) · Fed hike pushes with the crowd; a dovish surprise could spark short covering.\nSI · Crowded short (3rd pct) · Silver fell ~3%, with the crowd; extreme positioning means rebounds can be violent.\nHE · Crowded short (1st pct) · No hog news today; a record-short crowd is squeeze-prone on any bullish surprise.\nNG · Crowded short (0 pct) · No gas news found; most short in 3 years, so any cold-weather surprise could squeeze it.",
+      "inline": false
+     },
+     {
+      "name": "Best setup today",
+      "value": "ES: the news (tech selling into a Fed hike) pushes against a crowded-long fund position, so downside moves have extra fuel.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "🔴 NKD · conviction ●○○ · Following the US tech sell-off, but funds are already crowded short, so squeeze risk keeps this a lean.\n🔴 NQ · conviction ●●○ · Two days of AI-led selling into a Fed hike; funds only mildly long, so no squeeze fuel to rescue it.\n🔴 ES · conviction ●●○ · Broad selling, fear gauge up, and crowded-long funds give extra fuel lower.\n⚪ 6J · conviction ●○○ · Intervention threat and BOJ hike vs a wide US-Japan rate gap; funds neutral.\n⚪ GC · conviction ●○○ · Fed hike weighs, but funds are crowded short, so it could bounce either way.\n🔴 CL · conviction ●○○ · Supply recovering and a surplus forecast; crowded shorts and tanker attacks limit the downside.\n\nUse this as a filter for your own setups: favour trades that agree with a conviction 2-3 call (NQ, ES short side today) and be pickier with trades against it. It is not an entry signal, and the Fed (Thu 6am) and CPI (Fri 12:30am) can flip everything.",
+    "footer": {
+     "text": "Sources: Finwire, Investing.com, Bloomberg via Swissinfo, Convera, Newsquawk, TMGM, Babypips, Kitco, Reuters, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-07T23:35:12.696484+00:00"
  }
 ]
