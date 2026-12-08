@@ -2420,5 +2420,78 @@
    }
   ],
   "created_at": "2026-12-07T23:35:12.696484+00:00"
+ },
+ {
+  "id": "2026-12-09-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Wed 9 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "US stocks bounced on Tuesday: S&P 500 +0.5%, Nasdaq +0.8%, Dow +0.6%. Software and cybersecurity stocks led after two days of AI-led selling. Small caps (Russell 2000) slipped 0.3% though, and nobody wants a big bet before the US Federal Reserve (the Fed, America's central bank) decides on rates at 6am Sydney tomorrow. \"Risk-on\" means investors are happy to buy riskier things like stocks; \"risk-off\" means they hide in safe assets like bonds, gold or the yen. Today is Mixed: stocks bounced, but everything waits on the Fed.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 Software and cyber stocks surged (Okta ~+10%, SailPoint ~+11%, CrowdStrike ~+6%) and Microsoft rose ~4%\n⚪ Nvidia slipped another 0.7% after Monday's 5.7% fall over its delayed filing\n🔴 Markets price a ~95% chance the Fed RAISES rates 0.25% tomorrow, to 4.00–4.25%\n⚪ Oil +0.9% (WTI ~$82): Strait of Hormuz tanker attacks outweighed oversupply worries\n⚪ USD/JPY ~160.7, the level where Japan stepped in to support the yen before",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "Inflation (prices rising) is still too hot: core PCE, the Fed's favourite inflation gauge, is 3.3% against a 2% target. So the Fed is raising rates (making borrowing dearer) to cool spending, even though November jobs fell by 6,000. Higher rates usually weigh on stocks and gold and support the US dollar. The hike itself is expected; what moves markets is the \"dot plot\" (each official's forecast of future rates). More hikes pencilled in for 2027 = hawkish (bad for stocks); a hint this is the last = dovish (good for stocks).",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Tuesday was a relief bounce after Nasdaq fell ~2.3% in five days. Fear is still high: VXN (Nasdaq's 'fear gauge', expected volatility) sits at the 94th percentile of the past year. Two big tests come after the Fed: Broadcom and Adobe report earnings at about 8am Sydney Thursday (Broadcom is a big AI-chip name), then US CPI (consumer inflation) at 12:30am Saturday-eve (Fri 12:30am Sydney). Expect big, fast moves around 6am Thursday.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "The Nikkei closed Tuesday near 60,000, steadying after early tech-led losses. The yen is very weak (USD/JPY ~160.7). Japan's finance minister and the US Treasury said on 4 Dec they would act in 'close coordination' on currency, which means intervention (Japan buying yen to push it up) is a real risk; if it happens 6J jumps fast. The Bank of Japan (BoJ) is widely expected to raise its rate to 1.5% on 18 Dec, which would also help the yen. A stronger yen often weighs on the Nikkei, since Japanese exporters earn less.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude oil (CL): settled ~$82 WTI, +0.9%. Tug of war: Iran says three tankers hit mines in the Strait of Hormuz (a key oil shipping lane) vs. a supply glut and OPEC+ (the big producers' group) keeping output steady into 2027. Gold (GC): flat near $3,780; a Fed hike is a headwind, but a dovish surprise would help. Silver, copper, hogs: no fresh driver found overnight.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "• Thu 6:00am Sydney · Fed rate decision + dot plot; Chair Warsh's press conference at 6:30am. The day's big one: sets the tone for stocks, bonds, dollar, gold and yen.\n• Thu ~8:00am · Broadcom and Adobe earnings (after US close): can swing NQ.\n• Fri 12:30am · US CPI (November): the inflation number that confirms or challenges the Fed.\nRed-folder results since yesterday: none found besides Tuesday's RBA decision (covered by the release posts). I couldn't load the Forex Factory feed this morning, so check it for minor events.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 2026-12-01 (CFTC COT report). 'Crowded' means funds are near the extreme of their 3-year range; when news goes against a crowd, they rush to exit and the price can 'squeeze' hard the other way.",
+    "fields": [
+     {
+      "name": "Positioning lines",
+      "value": "NKD · Crowded short (10th pct) · Fed tone decides it; a calm Fed lifting US tech could squeeze shorts up.\nNQ · Leaning long (76th pct) · Not crowded; Fed/Broadcom are the drivers, squeeze risk low.\nES · Crowded long (91st pct) · A hawkish Fed would push against the crowd; downside flush likely if dots surprise.\n6J · Neutral (66th pct) · Intervention talk supports yen; no squeeze setup.",
+      "inline": false
+     },
+     {
+      "name": "Commodities",
+      "value": "CL · Crowded short (9th pct) · Hormuz attacks push against the crowd; a squeeze higher is possible on fresh escalation.\nGC · Crowded short (9th pct) · Fed hike is with the crowd, but downside fuel is thin; dovish surprise = squeeze up.\nSI · Crowded short (3rd pct) · No fresh news; very lopsided, so any gold bounce could squeeze silver hard.\nHE · Crowded short (1st pct) · No news found; extreme shorts mean sharp short-covering rallies.\nNG · Crowded short (0th pct, a 3-year extreme) · No news found; squeeze risk high.",
+      "inline": false
+     },
+     {
+      "name": "Best setup to watch",
+      "value": "Crude oil: funds are near-record short while Hormuz tanker attacks keep coming, so any fresh escalation could force a fast short-covering rally.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · conviction ●○○ · Neutral: Fed decision in under 24h; funds crowded short so a calm Fed could squeeze it up.\n⚪ NQ · conviction ●○○ · Neutral: bounced Tuesday, but the Fed dot plot and Broadcom earnings decide the next leg.\n⚪ ES · conviction ●○○ · Neutral: hike is priced; funds crowded long (91st pct) are vulnerable if the Fed is hawkish.\n⚪ 6J · conviction ●○○ · Neutral: intervention risk near 160 vs a Fed hike widening the rate gap.\n⚪ GC · conviction ●○○ · Neutral: Fed hike is a headwind, but crowded shorts limit downside.\n⚪ CL · conviction ●○○ · Neutral: Hormuz risk and crowded shorts vs oversupply.\n\nEverything is neutral today because a tier-1 event (the Fed) lands in under 24 hours and could flip any call. Use this as a filter, not entries: with no conviction 2-3 call, be extra picky, trade smaller before 6am Thursday, and wait for the Fed reaction to show direction.",
+    "footer": {
+     "text": "Sources: Vista Partners, MarketAlleys, Regards of Wall Street, Reuters via AOL/Arab News, Dow Jones, Babypips, Business Recorder, Fortune, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-08T23:14:13.071680+00:00"
  }
 ]
