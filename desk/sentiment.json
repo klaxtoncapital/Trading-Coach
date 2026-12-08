@@ -2441,7 +2441,7 @@
      },
      {
       "name": "📈 Nasdaq (NQ) & S&P (ES)",
-      "value": "Tuesday was a relief bounce after Nasdaq fell ~2.3% in five days. Fear is still high: VXN (Nasdaq's 'fear gauge', expected volatility) sits at the 94th percentile of the past year. Two big tests come after the Fed: Broadcom and Adobe report earnings at about 8am Sydney Thursday (Broadcom is a big AI-chip name), then US CPI (consumer inflation) at 12:30am Saturday-eve (Fri 12:30am Sydney). Expect big, fast moves around 6am Thursday.",
+      "value": "Tuesday was a relief bounce after Nasdaq fell ~2.3% in five days. Fear is still high: VXN (Nasdaq's 'fear gauge', expected volatility) sits at the 94th percentile of the past year. Two big tests come after the Fed: Broadcom and Adobe report earnings at about 8am Sydney Thursday (Broadcom is a big AI-chip name), then US CPI (consumer inflation) at 12:30am Friday Sydney. Expect big, fast moves around 6am Thursday.",
       "inline": false
      },
      {
@@ -2456,7 +2456,7 @@
      },
      {
       "name": "⏱️ Today's events to watch",
-      "value": "• Thu 6:00am Sydney · Fed rate decision + dot plot; Chair Warsh's press conference at 6:30am. The day's big one: sets the tone for stocks, bonds, dollar, gold and yen.\n• Thu ~8:00am · Broadcom and Adobe earnings (after US close): can swing NQ.\n• Fri 12:30am · US CPI (November): the inflation number that confirms or challenges the Fed.\nRed-folder results since yesterday: none found besides Tuesday's RBA decision (covered by the release posts). I couldn't load the Forex Factory feed this morning, so check it for minor events.",
+      "value": "• Thu 6:00am Sydney · Fed rate decision + dot plot; Chair Warsh's press conference at 6:30am. The day's big one: sets the tone for stocks, bonds, dollar, gold and yen.\n• Thu ~8:00am · Broadcom and Adobe earnings (after US close): can swing NQ.\n• Fri 12:30am · US CPI (November): the inflation number that confirms or challenges the Fed.\nRed-folder results since yesterday: none confirmed (the release posts cover them). I couldn't load the Forex Factory feed this morning, so check it for minor events.",
       "inline": false
      }
     ]
@@ -2492,6 +2492,6 @@
     }
    }
   ],
-  "created_at": "2026-12-08T23:14:13.071680+00:00"
+  "created_at": "2026-12-08T23:14:20.755981+00:00"
  }
 ]
