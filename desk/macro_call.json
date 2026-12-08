@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T10:34:34+11:00",
- "trading_day": "2026-12-08",
- "summary": "Tech sold off for a second day: Nvidia fell about 6% after disclosing internal-control weaknesses in a delayed filing and Tesla dropped about 10%, taking the Nasdaq -1.5% and S&P -1.0% (VIX 23). A 25bp Fed hike is seen as near-certain on Wednesday (Sydney Thu 6am), with US CPI the next night; the RBA is expected to hold today.",
+ "generated_at": "2026-12-09T10:13:36+11:00",
+ "trading_day": "2026-12-09",
+ "summary": "Wall Street bounced Tuesday (S&P +0.5%, Nasdaq +0.8%) on a software and cybersecurity rally after two days of AI selling, while small caps slipped. Everything now waits on the Fed decision at 6am Sydney Thursday, where a 25bp hike to 4.00-4.25% is ~95% priced; USD/JPY sits near 160.7 under intervention warnings.",
  "events_next_24h": [
-  "Tue 2:30pm AUD RBA rate decision (hold at 4.85% expected)",
-  "Tue 3:30pm AUD RBA Governor Bullock press conference"
+  "Thu 6:00am USD FOMC rate decision, projections and Warsh press conference (6:30am)",
+  "Thu 8:00am USD Broadcom and Adobe earnings (after US close)"
  ],
  "tier1_next_14d": [
   "FOMC rate decision, projections and press conference · Thu 10 Dec, 6:00am",
@@ -13,91 +13,88 @@
  ],
  "markets": {
   "NQ": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "Second day of AI-led selling (Nvidia control-weakness filing, Tesla -10%) into a near-certain Fed hike; funds only leaning long (76th pct), no crowded short to squeeze.",
-   "risk": "Nvidia files its 10-Q cleanly or Broadcom (Wed night US) reassures, sparking a chip rebound."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Nasdaq +0.8% Tue on a software/cyber rebound after two days of AI selling, but the Fed decision lands within 24h; funds only leaning long (76th pct).",
+   "risk": "Hawkish dot plot (more hikes) sinks it; a calm Fed plus Broadcom beat extends the bounce."
   },
   "ES": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "S&P fell 1.0% after Friday's 1.5% drop with VIX up to 23 and a Fed hike priced; funds crowded long (91st pct) are fuel for more selling.",
-   "risk": "A less hawkish Warsh dot plot or soft CPI flips rates relief into a rally."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "S&P +0.5% into the Fed, but a 25bp hike is near-certain and the dot plot is the swing factor; funds crowded long (91st pct) cap upside.",
+   "risk": "Fed signals one-and-done (rally) or more hikes in 2027 (selloff)."
   },
   "YM": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Dow fell 0.7%, less than tech, so the drag is narrower; a Fed hike still weighs on the whole market.",
-   "risk": "Rotation into defensives and value keeps the Dow steady while tech sells."
+   "why": "Dow +0.6% snapped a three-day slide, but with the Fed decision under 24h away there is no clean edge; no COT read for YM.",
+   "risk": "Fed tone at Thu 6am Sydney sets the next leg."
   },
   "RTY": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Small caps fell with the market (about -1.7%) and are the most rate-sensitive index going into a Fed hike with 10-year yields near 5%.",
-   "risk": "Yields drop sharply on a soft CPI print, which helps small caps most."
+   "why": "Small caps fell 0.3% while big caps rose: rate-sensitive Russell dislikes a hiking Fed, but a hike is already priced; Fed event too close.",
+   "risk": "Hawkish dots would push RTY lower; a softer path could spark a catch-up rally."
   },
   "NKD": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Japan futures fell after the US tech rout and a BOJ hike is expected 18 Dec, but funds are already crowded short (10th pct), so squeeze risk caps conviction.",
-   "risk": "A short squeeze if US tech stabilises, helped by the weak yen boosting exporters."
+   "why": "Nikkei steady near 60,000 after US tech bounce; funds crowded short (10th pct) offer squeeze fuel, but the Fed and a BOJ hike on 18 Dec loom.",
+   "risk": "A hawkish Fed hitting US tech drags it; a calm Fed could squeeze crowded shorts higher."
   },
   "6E": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Euro bounced 0.4% as the dollar eased and ECB officials floated a hike, but it sits near 20-month lows with the Fed hiking first.",
-   "risk": "A hawkish Fed dot plot sends the dollar back to its highs."
+   "why": "EUR/USD slipped to about 1.085 as the dollar holds firm ahead of an expected Fed hike; no COT read and no euro catalyst today.",
+   "risk": "Fed hints at more hikes (euro lower) or a one-and-done (euro higher)."
   },
   "6J": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Yen near 160 per dollar with Japan and the US warning of intervention and a BOJ hike due, but a Fed hike keeps the rate gap wide; funds neutral (66th pct).",
-   "risk": "Actual intervention (yen jumps) or a hawkish Fed pushing USD/JPY through 161."
+   "why": "USD/JPY ~160.7 near the zone where Japan intervened; Tokyo/Washington warned this week and BOJ hike expected 18 Dec, but Fed hike widens rate gap.",
+   "risk": "Japan intervention or BOJ hawkish talk (yen up); hawkish Fed dots (yen down)."
   },
   "6B": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Pound near 1.30, just off a 20-month low, with no UK-specific driver found; it is mostly trading off the dollar.",
-   "risk": "A strong dollar move after FOMC drags cable to new lows."
+   "why": "No fresh UK driver found and the Fed decision dominates the dollar side within 24h; no COT read for sterling.",
+   "risk": "Fed tone moves the dollar and so the pound."
   },
   "6A": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Aussie near one-year lows, but the RBA decision at 2:30pm today could move it either way; a hold is expected.",
-   "risk": "A hawkish RBA statement or Bullock comments lift the Aussie sharply."
+   "why": "No fresh Aussie driver found overnight; it now hinges on the Fed decision and global risk mood within 24h; no COT read for 6A.",
+   "risk": "Hawkish Fed and risk-off would weaken the Aussie; calm Fed supports it."
   },
   "ZN": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "10-year yields slipped to about 5.0% on weak payrolls and stock losses, but a Fed hike and CPI within 48 hours could swing bonds hard.",
-   "risk": "A hot CPI or hawkish dot plot sends yields higher (ZN lower)."
+   "why": "10y yield near 5.00% unchanged as markets wait for the Fed; hike priced so the dot plot and Fri CPI decide direction.",
+   "risk": "More 2027 hikes in the dots push bonds lower; dovish tone lifts them."
   },
   "GC": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Gold is choppy near $3,760-3,820: Fed hikes and a strong dollar weigh, but funds are crowded short (9th pct), which is squeeze fuel.",
-   "risk": "A hawkish Fed with a firm dollar knocks gold lower; a dovish surprise triggers short covering."
+   "why": "Gold flat around $3,780; a Fed hike is a headwind but funds are crowded short (9th pct), so downside fuel is thin.",
+   "risk": "Hawkish Fed and stronger dollar sink it; a dovish surprise squeezes crowded shorts."
   },
   "CL": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Brent fell a third session below $90 as Middle East supply recovers and the IEA sees a surplus; funds crowded short (9th pct) and tanker attacks limit downside.",
-   "risk": "Fresh tanker attacks or US-Iran escalation disrupt Gulf flows and squeeze shorts."
+   "why": "Oil +0.9% to ~$82 WTI as Hormuz tanker attacks offset surplus fears; funds crowded short (9th pct) but OPEC+ steady and supply rising.",
+   "risk": "Fresh Hormuz escalation squeezes shorts higher; calm headlines let surplus drag it."
   }
  },
  "sources": [
-  "https://finwire.io/news/stock-markets-news/nasdaq-closes-15-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision",
-  "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
-  "https://swissinfo.ch/eng/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade:-markets-wrap/92503536",
-  "https://convera.com/blog/market-insights/fx-research/daily-market-updates/usd-slips-for-second-day-as-nvidia-sell-off-resumes-rba-looms/",
-  "https://stocknow.ai/en/breaking-news/ge7ro43e83r4nejws5q1k6ox/us-fx-wrap-dollar-on-the-backfoot-as-eur-outperforms-aud-in-focus-ahead-of-rba-r",
-  "https://www.tmgm.com/en/analysis/market-news/article/forex-today-us-dollar-holds-steady-to-start-critical-fed-week-202612070732",
+  "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
+  "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-08",
+  "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds",
+  "https://www.aol.com/articles/oil-extends-decline-surplus-concern-014924000.html",
+  "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608",
+  "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update",
   "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04",
-  "https://tradingeconomics.com/japan/currency/news/512774",
-  "https://www.kitco.com/news/article/2026-12-07/gold-and-silver-prices-could-rally-despite-fed-hike-if-markets-see-end",
-  "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
-  "https://www.bifu.co/news/detail/boj-seen-delivering-third-2026-rate-hike-in-december-a-37-year-first",
-  "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-nasdaq-035227776.html",
+  "https://www.brecorder.com/news/40452594/japans-nikkei-falls-as-tech-shares-track-us-peer-weakness",
+  "https://fortune.com/2026/12/07/trump-inflation-housing-market-fed-base-rate-kevin-warsh/",
   "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
  ]
 }
