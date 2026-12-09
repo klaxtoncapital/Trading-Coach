@@ -1,100 +1,95 @@
 {
- "generated_at": "2026-12-09T10:13:36+11:00",
- "trading_day": "2026-12-09",
- "summary": "Wall Street bounced Tuesday (S&P +0.5%, Nasdaq +0.8%) on a software and cybersecurity rally after two days of AI selling, while small caps slipped. Everything now waits on the Fed decision at 6am Sydney Thursday, where a 25bp hike to 4.00-4.25% is ~95% priced; USD/JPY sits near 160.7 under intervention warnings.",
+ "generated_at": "2026-12-10T09:44:22+11:00",
+ "trading_day": "2026-12-10",
+ "summary": "The Fed hiked 25bp to 4.00-4.25% and signalled two more hikes in 2027, but stocks recovered late to close flat while yields and the dollar slipped. US CPI lands in under 24 hours, so every market stays neutral until it prints.",
  "events_next_24h": [
-  "Thu 6:00am USD FOMC rate decision, projections and Warsh press conference (6:30am)",
-  "Thu 8:00am USD Broadcom and Adobe earnings (after US close)"
+  "Thu 7:30pm CHF SNB rate decision",
+  "Fri 12:30am USD CPI (Nov)",
+  "Fri 12:30am USD Unemployment claims",
+  "Fri 5:00am USD 30-y bond auction"
  ],
  "tier1_next_14d": [
-  "FOMC rate decision, projections and press conference · Thu 10 Dec, 6:00am",
-  "US CPI (November) · Fri 11 Dec, 12:30am",
-  "Bank of Japan rate decision · Fri 18 Dec, 2:00pm"
+  "US CPI (Nov) · Fri, 11 Dec, 12:30am"
  ],
  "markets": {
-  "NQ": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Nasdaq +0.8% Tue on a software/cyber rebound after two days of AI selling, but the Fed decision lands within 24h; funds only leaning long (76th pct).",
-   "risk": "Hawkish dot plot (more hikes) sinks it; a calm Fed plus Broadcom beat extends the bounce."
-  },
   "ES": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "S&P +0.5% into the Fed, but a 25bp hike is near-certain and the dot plot is the swing factor; funds crowded long (91st pct) cap upside.",
-   "risk": "Fed signals one-and-done (rally) or more hikes in 2027 (selloff)."
+   "why": "Fed hiked to 4.00-4.25% and flagged more hikes, yet S&P closed flat after a late rebound; funds crowded long (91st pct) and CPI is hours away.",
+   "risk": "Hot CPI = downside; soft CPI = upside break."
+  },
+  "NQ": {
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Nasdaq +0.16% after recovering a 1%+ post-Fed dip, chips strong (SOXX +3.4%, Micron +8%); Broadcom results and CPI still pending.",
+   "risk": "Broadcom reaction or CPI surprise sets the tone."
   },
   "YM": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Dow +0.6% snapped a three-day slide, but with the Fed decision under 24h away there is no clean edge; no COT read for YM.",
-   "risk": "Fed tone at Thu 6am Sydney sets the next leg."
+   "why": "Dow flat (-0.01%) after the Fed hike; no clear sponsorship either way ahead of US CPI.",
+   "risk": "US CPI (Fri 12:30am Sydney) could flip the picture"
   },
   "RTY": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Small caps fell 0.3% while big caps rose: rate-sensitive Russell dislikes a hiking Fed, but a hike is already priced; Fed event too close.",
-   "risk": "Hawkish dots would push RTY lower; a softer path could spark a catch-up rally."
+   "why": "Russell 2000 led (+0.6%) as yields fell after the Fed, but more 2027 hikes cap small caps; CPI decides the next leg.",
+   "risk": "Soft CPI and falling yields favour upside."
   },
   "NKD": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Nikkei steady near 60,000 after US tech bounce; funds crowded short (10th pct) offer squeeze fuel, but the Fed and a BOJ hike on 18 Dec loom.",
-   "risk": "A hawkish Fed hitting US tech drags it; a calm Fed could squeeze crowded shorts higher."
+   "why": "Wall St flat, weak yen (USD/JPY ~161) supports exporters, but funds are crowded short (10th pct) and a BoJ hike plus Japan FX warnings loom.",
+   "risk": "Yen intervention or hot US CPI would hit Nikkei."
   },
   "6E": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "EUR/USD slipped to about 1.085 as the dollar holds firm ahead of an expected Fed hike; no COT read and no euro catalyst today.",
-   "risk": "Fed hints at more hikes (euro lower) or a one-and-done (euro higher)."
+   "why": "Euro up 0.26% to a 1-week high as the dollar reversed its post-Fed spike; ECB hike expected 17 Dec, but CPI tonight dominates.",
+   "risk": "Hot US CPI revives the dollar."
   },
   "6J": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "USD/JPY ~160.7 near the zone where Japan intervened; Tokyo/Washington warned this week and BOJ hike expected 18 Dec, but Fed hike widens rate gap.",
-   "risk": "Japan intervention or BOJ hawkish talk (yen up); hawkish Fed dots (yen down)."
+   "why": "USD/JPY ~161 near intervention zone with Japan/US watching 'with high urgency' and a BoJ hike flagged; Fed hiking keeps rate gap wide.",
+   "risk": "Intervention = sharp yen rally; hot CPI = yen weaker."
   },
   "6B": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "No fresh UK driver found and the Fed decision dominates the dollar side within 24h; no COT read for sterling.",
-   "risk": "Fed tone moves the dollar and so the pound."
+   "why": "Pound +0.32% as the dollar slipped after Warsh's press conference; UK GDP Friday and US CPI tonight both pending.",
+   "risk": "US CPI (Fri 12:30am Sydney) could flip the picture"
   },
   "6A": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "No fresh Aussie driver found overnight; it now hinges on the Fed decision and global risk mood within 24h; no COT read for 6A.",
-   "risk": "Hawkish Fed and risk-off would weaken the Aussie; calm Fed supports it."
+   "why": "Aussie +0.36% on a softer dollar and global hiking cycle (RBNZ, BoC hiked); no clear edge into US CPI.",
+   "risk": "US CPI (Fri 12:30am Sydney) could flip the picture"
   },
   "ZN": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "10y yield near 5.00% unchanged as markets wait for the Fed; hike priced so the dot plot and Fri CPI decide direction.",
-   "risk": "More 2027 hikes in the dots push bonds lower; dovish tone lifts them."
+   "why": "10-year yield fell ~5bp to near 4.96% as the Fed hike was seen as priced; two more 2027 hikes signalled keep a lid on bonds.",
+   "risk": "Hot CPI pushes yields back above 5%."
   },
   "GC": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Gold flat around $3,780; a Fed hike is a headwind but funds are crowded short (9th pct), so downside fuel is thin.",
-   "risk": "Hawkish Fed and stronger dollar sink it; a dovish surprise squeezes crowded shorts."
+   "why": "Gold dipped on the hike then rallied ~2% late; funds crowded short (9th pct) argue against selling, but CPI could swing real yields.",
+   "risk": "Hot CPI and higher yields would weigh on gold."
   },
   "CL": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Oil +0.9% to ~$82 WTI as Hormuz tanker attacks offset surplus fears; funds crowded short (9th pct) but OPEC+ steady and supply rising.",
-   "risk": "Fresh Hormuz escalation squeezes shorts higher; calm headlines let surplus drag it."
+   "why": "WTI flat near $82: Hormuz shipping attacks offset a bigger-than-expected US stock build; funds crowded short (9th pct).",
+   "risk": "Escalation in Hormuz = upside spike."
   }
  },
  "sources": [
-  "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
-  "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-08",
-  "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds",
-  "https://www.aol.com/articles/oil-extends-decline-surplus-concern-014924000.html",
-  "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608",
-  "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update",
-  "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04",
-  "https://www.brecorder.com/news/40452594/japans-nikkei-falls-as-tech-shares-track-us-peer-weakness",
-  "https://fortune.com/2026/12/07/trump-inflation-housing-market-fed-base-rate-kevin-warsh/",
+  "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09",
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+  "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back",
+  "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
   "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
  ]
 }
