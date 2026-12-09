@@ -2493,5 +2493,82 @@
    }
   ],
   "created_at": "2026-12-08T23:14:20.755981+00:00"
+ },
+ {
+  "id": "2026-12-10-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Thu 10 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "The US Federal Reserve (the Fed, America's central bank) raised its interest rate by 0.25% to 4.00-4.25% overnight and signalled two more rises in 2027. Stocks first dropped about 1% on that, then bounced back to finish flat. \"Risk-on\" means investors are happy to buy riskier things like stocks; \"risk-off\" means they hide in safe places like bonds and cash. Today is MIXED: the hike is a headwind, but the market shrugged it off, and the big test is US inflation data (CPI) at 12:30am Sydney tonight.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Fed hiked 0.25% (vote 12-0) and its 'dot plot' (each official's rate forecast) points to 2 more hikes in 2027\n🟢 Stocks recovered in the last hour: S&P 500 +0.01%, Nasdaq +0.16%, Russell 2000 +0.6%\n🟢 10-year Treasury yield fell ~5bp to ~4.96%: bond buyers think the Fed is on top of inflation\n⚪ Japan says it watches the yen 'with a high sense of urgency' as USD/JPY sits ~161\n🔴 Trump attacked the Fed's hike on Truth Social\n⚪ Chips strong (Micron +8%); Lululemon -6% after hours",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "Higher interest rates make borrowing dearer, which slows spending and cools inflation (rising prices). The Fed says inflation is too high but not getting worse. US home sales fell to the lowest since 2010, a sign high rates are biting. Markets now price ~73% odds of another hike in January. Other central banks are also hiking (Canada, New Zealand; Europe expected 17 Dec): the world is in a tightening cycle.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "The late rebound shows buyers stepping in on the dip (we call that institutional sponsorship: big money supporting price). Chip stocks led (semiconductor ETF +3.4%). But Broadcom reported after the close (result not confirmed at writing) and CPI tonight can move everything 1%+. Hedge funds are already crowded long the S&P, so a disappointment could see them rush out.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "A weak yen (USD/JPY ~161, near where Japan intervened before) helps exporters like Toyota, which supports the Nikkei. But Japan could step in and buy yen at any moment ('intervention'), and the Bank of Japan has flagged a December rate hike; both would make the yen jump (6J up) and the Nikkei drop. Hedge funds are crowded short Nikkei futures, so good news could squeeze it higher.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Gold dipped on the hike (higher rates make non-paying gold less attractive) then rallied ~2% late to ~$3,850. Crude oil flat near $82: attacks on ships in the Strait of Hormuz (a key Gulf oil route) pushed up, a bigger-than-expected US oil stockpile build pushed down. Silver/copper: no reliable overnight figures found.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "7:30pm SNB (Swiss central bank) rate decision: small effect outside CHF.\n12:30am Fri US CPI (Nov): the main inflation gauge, forecast 3.7% a year, core +0.2% month. Hotter = more Fed hikes = bad for stocks, gold, bonds; cooler = relief rally.\n12:30am Fri US jobless claims: weekly layoffs count.\n5:00am Fri US 30-year bond auction: weak demand can lift yields.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Fed Chair Warsh · 'Committee will deliver price stability'",
+      "value": "He said inflation is too high but not deteriorating. The dollar spiked after the statement then fully reversed during his press conference, meaning markets heard him as less aggressive than feared. Mildly 🟢 for stocks and bonds, 🔴 for the dollar.",
+      "inline": false
+     },
+     {
+      "name": "Trump · Truth Social attack on the rate hike",
+      "value": "He said wealth is 'taken away with an increase in the Rate', and an aide emailed Fed board members urging lower rates. Pressure on the Fed's independence can worry bond investors (⚪/🔴 for bonds and the dollar), but it doesn't change rates today.",
+      "inline": false
+     },
+     {
+      "name": "Japan · Chief Cabinet Secretary Kihara on FX",
+      "value": "Japan and the US watch currency moves 'with a high sense of urgency'. That's the step before intervention. 🟢 for the yen (6J up), 🔴 for the Nikkei if they act.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 2026-12-01 (CFTC COT report). 'Crowded' = funds are at an extreme vs the last 3 years, so if news goes against them they must rush to exit, causing a fast 'squeeze'.\n\nNKD · Crowded short (10th pct) · Wall St held up and the yen is weak, which pushes against the crowd; a squeeze higher is possible unless Japan intervenes.\nNQ · Leaning long (76th pct) · Chip strength pushes with the crowd; not extreme, so little squeeze risk either way.\nES · Crowded long (91st pct) · A Fed flagging more hikes pushes against the crowd; a hot CPI could trigger a sharp long squeeze lower.\n6J · Neutral (66th pct) · Intervention talk could lift the yen, but positioning adds no fuel either way.\nCL · Crowded short (9th pct) · Hormuz attacks push against the crowd; a supply scare could squeeze oil higher fast.\nGC · Crowded short (9th pct) · The late gold rally already pushes against the crowd; further squeeze higher likely if CPI is soft.\nSI · Crowded short (3rd pct) · No clear silver news; extreme shorts make it prone to sudden squeezes higher.\nHE · Crowded short (1st pct) · No hog news found; the most extreme short on the board, so any good news could spark a squeeze.\nNG · Crowded short (0th pct) · No gas news checked; record shorts mean squeeze risk is high on a cold-weather headline.\n\nBest setup to watch: gold (GC) — funds are crowded short while price already rallied ~2% late, so a soft CPI tonight could force a short squeeze."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · conviction ●○○ · Weak yen helps, funds crowded short, but BoJ/intervention and CPI risk.\n⚪ NQ · conviction ●○○ · Recovered post-Fed dip with chips strong; Broadcom and CPI still pending.\n⚪ ES · conviction ●○○ · Fed hike shrugged off but funds crowded long into CPI.\n⚪ 6J · conviction ●○○ · USD/JPY ~161 near intervention zone vs a wide US-Japan rate gap.\n⚪ GC · conviction ●○○ · Late rally with funds crowded short, but CPI could swing it.\n⚪ CL · conviction ●○○ · Hormuz risk vs bigger US stockpile; funds crowded short.\n\nEverything is neutral today because US CPI tonight can flip any picture, so don't lean on a macro direction: take only your own A+ setups, with smaller size around 12:30am. Use this as a filter, never as entries — on days with a conviction 2-3 call, favour setups that agree with it and be pickier against it.",
+    "footer": {
+     "text": "Sources: Babypips, Yahoo Finance, Kitco, CNBC, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-09T22:44:55.697620+00:00"
  }
 ]
