@@ -1,95 +1,101 @@
 {
- "generated_at": "2026-12-10T09:44:22+11:00",
- "trading_day": "2026-12-10",
- "summary": "The Fed hiked 25bp to 4.00-4.25% and signalled two more hikes in 2027, but stocks recovered late to close flat while yields and the dollar slipped. US CPI lands in under 24 hours, so every market stays neutral until it prints.",
+ "generated_at": "2026-12-11T09:46:49+11:00",
+ "trading_day": "2026-12-11",
+ "summary": "Risk-off: US stocks fell about 3% across the board Thursday as the Fed's hike and plan for two more in 2027 met AI-funding fears; the dollar had its best day in 19 months while gold, silver and bitcoin slumped.",
  "events_next_24h": [
-  "Thu 7:30pm CHF SNB rate decision",
-  "Fri 12:30am USD CPI (Nov)",
-  "Fri 12:30am USD Unemployment claims",
-  "Fri 5:00am USD 30-y bond auction"
+  "Fri JPY Nikkei Dec quarterly SQ settles at the Osaka open (Dec Nikkei options and futures and CME NKD Dec expire)",
+  "Forex Factory calendar could not be read this run: check it for any other high-impact releases today"
  ],
  "tier1_next_14d": [
-  "US CPI (Nov) · Fri, 11 Dec, 12:30am"
+  "BOJ policy decision · next week, exact day not confirmed this run (a hike is widely expected)"
+ ],
+ "expiries_next_14d": [
+  "Nikkei 225 Dec quarterly SQ (Osaka options/futures, CME NKD Dec) · Fri, 11 Dec",
+  "US Dec quarterly triple witching (SPX/NDX options, ES/NQ futures and options), Fri 18 Dec New York · Sat, 19 Dec"
  ],
  "markets": {
   "ES": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Fed hiked to 4.00-4.25% and flagged more hikes, yet S&P closed flat after a late rebound; funds crowded long (91st pct) and CPI is hours away.",
-   "risk": "Hot CPI = downside; soft CPI = upside break."
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "Fed hiked and projects two more in 2027, S&P fell 2.9% with 454 of 500 stocks down, and crowded fund longs (91st pct) add fuel lower.",
+   "risk": "A fast rebound above Thursday's open or a Fed walk-back after Trump's pressure."
   },
   "NQ": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Nasdaq +0.16% after recovering a 1%+ post-Fed dip, chips strong (SOXX +3.4%, Micron +8%); Broadcom results and CPI still pending.",
-   "risk": "Broadcom reaction or CPI surprise sets the tone."
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "AI-funding fears plus higher rates hit tech hardest; Nasdaq 100 fell 3.25% and Nvidia 5.5% to a 52-week low.",
+   "risk": "Strong AI news or a dovish Fed speaker sparking a relief bounce."
   },
   "YM": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Dow flat (-0.01%) after the Fed hike; no clear sponsorship either way ahead of US CPI.",
-   "risk": "US CPI (Fri 12:30am Sydney) could flip the picture"
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "The Dow lost 3.1% to close below 50,000 with banks down nine sessions in a row, a record run since 2005.",
+   "risk": "A rebound in banks or a quick dip-buying reversal."
   },
   "RTY": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Russell 2000 led (+0.6%) as yields fell after the Fed, but more 2027 hikes cap small caps; CPI decides the next leg.",
-   "risk": "Soft CPI and falling yields favour upside."
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "Small caps fell 3% and are the most sensitive to a Fed that is still hiking.",
+   "risk": "A sharp drop in yields or soft US data reviving cut hopes."
   },
   "NKD": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "Wall St flat, weak yen (USD/JPY ~161) supports exporters, but funds are crowded short (10th pct) and a BoJ hike plus Japan FX warnings loom.",
-   "risk": "Yen intervention or hot US CPI would hit Nikkei."
+   "why": "Wall Street's 3% drop points lower for Tokyo, but funds are already crowded short (10th pct) and today's SQ expiry can pin price.",
+   "risk": "A short squeeze off the SQ or a weaker yen lifting exporters."
   },
   "6E": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Euro up 0.26% to a 1-week high as the dollar reversed its post-Fed spike; ECB hike expected 17 Dec, but CPI tonight dominates.",
-   "risk": "Hot US CPI revives the dollar."
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "The dollar had its best day in 19 months after the Fed hike and EUR/USD fell about 1%.",
+   "risk": "Dollar profit-taking or hawkish ECB talk."
   },
   "6J": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "USD/JPY ~161 near intervention zone with Japan/US watching 'with high urgency' and a BoJ hike flagged; Fed hiking keeps rate gap wide.",
-   "risk": "Intervention = sharp yen rally; hot CPI = yen weaker."
+   "why": "USD/JPY sits near 161 after the Fed hike, but a BOJ hike next week and Japan-US intervention warnings cap the downside for the yen.",
+   "risk": "Actual intervention or a firm BOJ signal would send 6J sharply higher."
   },
   "6B": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "Pound +0.32% as the dollar slipped after Warsh's press conference; UK GDP Friday and US CPI tonight both pending.",
-   "risk": "US CPI (Fri 12:30am Sydney) could flip the picture"
+   "why": "Broad dollar strength after the Fed hike weighs on sterling; no UK-specific driver found.",
+   "risk": "A dollar pullback or hawkish Bank of England comments."
   },
   "6A": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Aussie +0.36% on a softer dollar and global hiking cycle (RBNZ, BoC hiked); no clear edge into US CPI.",
-   "risk": "US CPI (Fri 12:30am Sydney) could flip the picture"
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "Risk-off, a strong dollar and falling commodities are all headwinds for the Aussie dollar.",
+   "risk": "Equities stabilising and the dollar fading."
   },
   "ZN": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "10-year yield fell ~5bp to near 4.96% as the Fed hike was seen as priced; two more 2027 hikes signalled keep a lid on bonds.",
-   "risk": "Hot CPI pushes yields back above 5%."
+   "why": "More Fed hikes are bad for bonds, but the 10-year yield eased to about 4.94% as stocks sold off and buyers sought safety.",
+   "risk": "A clear break in yields either way as the hike outlook or the risk-off mood dominates."
   },
   "GC": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "Gold dipped on the hike then rallied ~2% late; funds crowded short (9th pct) argue against selling, but CPI could swing real yields.",
-   "risk": "Hot CPI and higher yields would weigh on gold."
+   "why": "Gold fell 3.6% as the dollar and real rates rose, but funds are already crowded short (9th pct), so the downside may be limited.",
+   "risk": "Dollar reversal or a short squeeze by crowded funds."
   },
   "CL": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "WTI flat near $82: Hormuz shipping attacks offset a bigger-than-expected US stock build; funds crowded short (9th pct).",
-   "risk": "Escalation in Hormuz = upside spike."
+   "why": "Brent is below $90 on 2027 demand fears and a US stock build, but funds are crowded short (9th pct) and Middle East risk remains.",
+   "risk": "A supply shock or tanker attack in the Middle East."
   }
  },
  "sources": [
-  "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09",
-  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-  "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back",
-  "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "https://investinglive.com/stocks/broad-selloff-in-stocks-and-other-asset-classes-as-market-digest-higher-rates/",
+  "https://globaleye24.com/news/wall-street-suffers-near-uniform-3-pct-selloff-4808",
+  "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-dow-p-500-futures-042457925.html",
+  "https://tradingeconomics.com/united-states/government-bond-yield/news/512273",
+  "https://tradingeconomics.com/japan/currency/news/512774",
+  "https://tradingeconomics.com/commodity/gold/news/510525",
+  "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html",
   "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
  ]
 }
