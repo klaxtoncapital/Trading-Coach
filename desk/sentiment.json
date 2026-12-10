@@ -2570,5 +2570,87 @@
    }
   ],
   "created_at": "2026-12-09T22:44:55.697620+00:00"
+ },
+ {
+  "id": "2026-12-11-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Fri 11 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "Wall Street had one of its worst days of 2026 overnight: the S&P 500, Dow, Nasdaq and Russell 2000 all fell about 3%, and 454 of the 500 S&P stocks went down. \"Risk-off\" means investors are selling things that do well when the economy is strong (stocks, commodities, crypto, the Aussie dollar) and hiding in cash, mostly the US dollar. The trigger was a mix of the Fed's rate hike on Wednesday, its plan for more hikes in 2027, and fresh worries about how AI data centres get paid for. Today that mood is the starting point for Asia.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Stocks: S&P 500 -2.9%, Nasdaq 100 -3.25%, Dow -3.1% (below 50,000), Russell -3.0%.\n🔴 Fed: Wednesday's 0.25% hike to 4.00-4.25% plus projections of two more hikes in 2027 kept sinking in.\n🔴 AI: Nvidia -5.5% to a 52-week low; an Nvidia-backed data-centre builder (Nscale) paused a project while it looks for money.\n⚪ US CPI (inflation) came in line: 3.7% a year, core +0.2% for the month.\n🔴 Dollar had its best day in 19 months; gold -3.6%, silver -7.2%, bitcoin -6%.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The Fed is still raising interest rates (making borrowing dearer) to fight 3.7% inflation, while some jobs data has weakened. Higher rates slow spending and make future company profits worth less today, which hits fast-growing tech hardest. Inflation matching forecasts gave no relief, so markets think rates stay high for longer.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Selling was broad (all 11 sectors down), not just a few stocks, which shows real conviction rather than a blip. Tech led because AI spending and high rates are both pressures on it. Banks have now fallen nine sessions in a row, a record run since 2005. Big down days can bounce, but the backdrop (Fed hiking, AI doubts) is still negative.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "A 3% US drop usually drags Tokyo lower at the open. The yen is weak, about 161 per dollar (6J down), its weakest since July, because US rates are far higher than Japan's. Two things could flip it: Japan's finance minister keeps saying she and the US Treasury are watching FX closely (a hint they could buy yen, called intervention, as they did in July), and a Bank of Japan rate hike is widely expected next week.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: WTI -0.7% to about $81, Brent under $90 on worries about 2027 demand (weak German industry, softer Chinese fuel use) and a 2.4m-barrel US stock build. Gold -3.6% to about $3,695 and silver -7.2%: a strong dollar and higher rates make metals that pay no interest less attractive. Copper also fell.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Nikkei quarterly SQ settles at the Osaka open this morning (see expiry below). I could not load the Forex Factory calendar this run, so check it for any other red-folder releases. US CPI already came out last night (in line). No Fed or BOJ decision today; the BOJ meets next week.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "⚠️ Expiry today: Nikkei 225 December quarterly SQ settles at the Osaka open (Fri 11 Dec); Osaka Nikkei futures and options and CME NKD December futures expire, so trade the March contract. Next: US quarterly triple witching Fri 18 Dec New York (Sat 19 Dec Sydney) for SPX/NDX options and ES/NQ futures. Around expiry, big option positions get closed or hedged, so price often chops or gets pinned near big round-number strikes and moves follow through less. The effect fades after settlement.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 10697258,
+    "fields": [
+     {
+      "name": "Fed Chair Kevin Warsh · hiked rates, more hikes likely in 2027",
+      "value": "On Wednesday the Fed raised rates 0.25% (all 12 voters agreed) and most officials pencilled in two more hikes next year. Warsh said \"We continue to be on our front foot\", meaning they will act early against inflation. Negative for stocks (NQ, ES), gold and the Aussie; positive for the US dollar.",
+      "inline": false
+     },
+     {
+      "name": "President Trump · criticised the Fed's hike",
+      "value": "Trump attacked the decision on Truth Social and urged much lower rates, blaming the Fed for the stock loss (reported in headlines; I could not read the post itself). Fed officials have dismissed his calls for cuts. It adds political pressure but does not change rates now; it matters only if markets start to think the Fed will bend.",
+      "inline": false
+     },
+     {
+      "name": "Japan finance minister Katayama · watching FX with the US",
+      "value": "She reaffirmed an agreement with US Treasury Secretary Bessent to \"closely monitor\" currency markets. With USD/JPY near 161, that is a warning that Japan could buy yen again like in July. Positive for 6J if acted on; a sudden yen jump can also knock the Nikkei.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 1 Dec 2026 (CFTC, released 4 Dec), so they are about 10 days old. \"Percentile\" (pct) compares today's fund position with the last 3 years: 90th+ means unusually long (crowded buyers), 10th or below means unusually short (crowded sellers). A crowded side can be squeezed: if news turns against them, they rush to exit and price jumps the other way.\n\nNKD · Crowded short (10th pct) · News pushes with the crowd today, but shorts are already heavy, so a squeeze higher around the SQ is possible.\nNQ · Leaning long (76th pct) · News pushes against the funds' long tilt, so more selling as they cut is possible; no squeeze setup.\nES · Crowded long (91st pct) · News pushes against a crowded long, the classic fuel for further downside as funds unwind.\n6J · Neutral (66th pct) · Fed hike pushes the yen down, but intervention or a BOJ hike could reverse it fast; no crowding either way.\nCL · Crowded short (9th pct) · Demand worries push with the shorts, but they are crowded, so any Middle East supply scare could squeeze oil up.\nGC · Crowded short (9th pct) · Strong dollar pushed with the crowd last night; after a 3.6% drop a short squeeze up is a real risk.\nSI · Crowded short (3rd pct) · Silver fell 7%, with the crowd; very crowded, so sharp rebounds are likely if the dollar cools.\nHE · Crowded short (1st pct) · No hog news found; extreme short positioning makes it squeeze-prone on any surprise.\nNG · Crowded short (0th pct) · Record short; no gas news checked today, but positioning this extreme makes it squeeze-prone.\n\nBest setup to watch: ES, where funds are crowded long into a hawkish Fed and a broad selloff, so the news and positioning both point down."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "🔴 NKD · conviction ●○○ · Wall Street's slump points lower, but funds are already crowded short and today's SQ can pin price.\n🔴 NQ · conviction ●●○ · Higher rates plus AI-funding fears hit tech hardest; funds leaning long could keep cutting.\n🔴 ES · conviction ●●○ · Broad 3% selloff after the Fed hike, and crowded fund longs are fuel for more downside.\n⚪ 6J · conviction ●○○ · Yen weak near 161, but intervention risk and a likely BOJ hike next week make it two-sided.\n🔴 GC · conviction ●○○ · Strong dollar and higher rates weigh, but crowded fund shorts limit the downside.\n🔴 CL · conviction ●○○ · Demand worries and a stock build weigh, but crowded shorts and Middle East risk could spark a squeeze.\n\nUse this as a filter on your own setups, not as entries: favour setups that agree with a conviction 2-3 call and be pickier with ones against it. Conviction 1 is only a lean, so let your chart lead there.",
+    "footer": {
+     "text": "Sources: investingLive, GlobalEye24, Investing.com/Reuters, Yahoo/Stocktwits, TradingEconomics, OilPrice, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-10T22:47:28.457590+00:00"
  }
 ]
