@@ -2761,5 +2761,82 @@
    }
   ],
   "created_at": "2026-12-12T04:08:05.087748+00:00"
+ },
+ {
+  "id": "2026-12-14-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Mon 14 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Asia is bouncing this morning: the Nikkei is up about 2% and US stock futures are up 0.3-0.5% after Wall Street's second losing week in a row. \"Risk-on\" means investors are happy to buy riskier things like stocks; \"risk-off\" means they hide in cash, bonds or the dollar. Today is mixed: the bounce is real, but the big worry from last week (a Federal Reserve that is still RAISING interest rates) hasn't gone away, and a heavy central-bank week is ahead.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 Chip stocks rebounded Friday: Broadcom +8.7% on huge AI chip sales, Nasdaq +1.1%.\n🔴 Even so, S&P 500 lost 3.2% and the Dow 3.5% on the week, after the Fed's Dec 9 hike to 4.00-4.25%.\n🟢 Oil fell ~6% Friday on hopes the Iran conflict cools (US House vote, new Israeli PM).\n🟢 Japan's Tankan (BoJ's big business survey): factory mood best since 1991.\n⚪ Trump calls Fed hikes \"insane\"; Trump-Xi dinner Tuesday at the G20 in Miami.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The Fed raises rates to cool inflation (rising prices). Core inflation (prices minus food and energy) hit 2.9%, a five-month high, so the Fed plans two more hikes in 2027. Higher rates make borrowing dearer and slow growth, which is bad for stocks. The ~6% oil drop helps: cheaper fuel lowers inflation pressure. Red-folder results last week: CPI Thursday (in line headline, firm core). This week the ECB, BoE and BoJ are all expected to hike too.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Friday's bounce was narrow: chips and Meta led, while the Dow and small caps (Russell) still fell. The worry is \"AI funding\": whether AI data-center builders can keep borrowing to buy Nvidia chips (Nvidia sits near a 52-week low). Oracle reports after the US close tonight (~8am Sydney Tue) and Micron Thursday; both test that story. Funds are crowded long ES and NQ, so bad news can drop prices quickly.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei is up ~2% today after losing ~4% last week, helped by the strong Tankan. USD/JPY is ~161.5, near a four-month high: the yen is weak (6J low). A weak yen helps exporters like Toyota, so it supports the Nikkei. But Japan's finance ministry warns it may \"intervene\" (sell dollars to buy yen) and the BoJ is expected to hike to 1.50% on Friday. Both would lift 6J and could hit the Nikkei.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: WTI ~$77, Brent ~$85, down ~7% on the week on Iran de-escalation hopes and an IEA forecast of an oil glut (too much supply) in 2027. OPEC's monthly report is out tonight. Gold ~$3,727, up ~1% Friday after a 4% drop Thursday: higher rates and a firm dollar hurt gold because it pays no interest. Silver, copper, hogs and grains: no fresh news checked this run.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Forex Factory couldn't be read this run, so check it. Known: OPEC oil report (Mon 21:00 Sydney); Canada CPI (Tue 00:30); Oracle earnings (Tue ~08:05). Later this week: US PPI, i.e. wholesale prices that feed into inflation (Wed 00:30); UK CPI (Wed 18:00); US retail sales (Thu 00:30); BoE (Thu 23:00); ECB (Fri 00:15); BoJ (Fri, ~14:00, time not confirmed).",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "US December quarterly \"triple witching\" is Fri 18 Dec New York (Sat 19 Dec Sydney). That's when stock-index options and ES/NQ futures all expire together. In the days around it, price often chops or sticks near big round numbers while large option positions are closed, and moves follow through less. No Nikkei expiry in the next two weeks (Dec SQ was last Friday).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Trump · calls the Fed's rate hikes \"insane\" (video, Sat US time)",
+      "value": "Trump said if the Fed lowered rates, GDP (the size of the economy) would boom. The Fed is independent and just hiked anyway, so this doesn't change policy directly. It can add to worries about pressure on the Fed, which can weaken the dollar and lift gold over time. Small direct effect today.",
+      "inline": false
+     },
+     {
+      "name": "Trump · says the US-China trade truce will be extended (Thu), dinner with Xi Tuesday",
+      "value": "The truce, which keeps tariffs (import taxes) from rising, was due to end Jan 10. Extending it is 🟢 for stocks, especially chipmakers (NQ) and Asian markets (NKD). The risk is a disappointing meeting Tuesday or the separate proposed 15-35% tariff package on China, the EU and others.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 2026-12-08 (CFTC COT report). \"Crowded\" means funds are near a 3-year extreme, so if news goes against them they must rush out, which can cause a fast \"squeeze\" the other way.\n\nNKD · Crowded short (8th pct) · Today's Nikkei rally and the strong Tankan push AGAINST the crowd, so a short squeeze higher is likely if it holds.\nNQ · Crowded long (91st pct) · Chips bounced, but AI-funding fears and Oracle tonight could force these longs out; downside squeeze risk.\nES · Crowded long (95th pct) · Fed hikes work against this crowd; a bad Oracle or PPI could trigger fast selling.\n6J · Leaning long (85th pct) · Funds already bet on a stronger yen; a BoJ hike Friday or intervention would reward them, but no squeeze risk higher.\nCL · Crowded short (5th pct) · Friday's oil drop went WITH the crowd; any Middle East flare-up could spark a sharp squeeze higher.\nGC · Leaning short (17th pct) · Fed hikes help the bears, but funds are already light, so drops may be limited.\nSI · Crowded short (2nd pct) · No fresh silver news; with funds this short, any good news could squeeze it up.\nHE · Crowded short (1st pct) · No hog news checked; an extreme short means squeeze risk higher.\nNG · Crowded short (0th pct) · No gas news checked; a record-short crowd is squeeze fuel.\nLE · Crowded short (5th pct) · No cattle news checked; squeeze risk higher.\n\nBest setup to watch today: NKD, where crowded-short funds meet a strong Tankan and a rallying Nikkei, so the squeeze is pushing in the same direction as the news."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "🟢 NKD · conviction ●●○ · Nikkei bouncing, best factory mood since 1991, funds crowded short = squeeze fuel; Friday's BoJ is the risk.\n⚪ NQ · conviction ●○○ · Chips rebounded but AI-funding worry, crowded longs and Oracle tonight leave no edge.\n⚪ ES · conviction ●○○ · Fed still hiking vs a Monday bounce; crowded fund longs cap the upside.\n⚪ 6J · conviction ●○○ · Weak yen near intervention levels; BoJ hike Friday could flip it, so wait.\n⚪ GC · conviction ●○○ · Bounced after a big drop; higher rates weigh, but funds already lean short.\n🔴 CL · conviction ●○○ · Iran de-escalation and a 2027 glut forecast push down, but crowded shorts can squeeze hard.\n\nUse this as a filter, not as entries: favour your own setups that agree with a conviction 2-3 call (today only NKD long) and be pickier with setups against it. Neutral means let your chart decide.",
+    "footer": {
+     "text": "Sources: Reuters/Yahoo, Eurasia Business News, Vista, Swingfolio, FXStreet, Jiji, EnergyNow, AP, Trump's Truth, BLS, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-14T01:33:08.136209+00:00"
  }
 ]
