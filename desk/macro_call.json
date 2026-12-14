@@ -1,101 +1,107 @@
 {
- "generated_at": "2026-12-11T09:46:49+11:00",
- "trading_day": "2026-12-11",
- "summary": "Risk-off: US stocks fell about 3% across the board Thursday as the Fed's hike and plan for two more in 2027 met AI-funding fears; the dollar had its best day in 19 months while gold, silver and bitcoin slumped.",
+ "generated_at": "2026-12-14T12:32:33+11:00",
+ "trading_day": "2026-12-14",
+ "summary": "Asia bounces Monday (Nikkei about +2%, US futures +0.3-0.5%) after a second straight losing week for Wall Street on the Fed's hike and AI-funding fears; oil fell about 6% Friday on Iran de-escalation hopes. Big week ahead: BoE, ECB and an expected BoJ hike, plus US triple witching Friday.",
  "events_next_24h": [
-  "Fri JPY Nikkei Dec quarterly SQ settles at the Osaka open (Dec Nikkei options and futures and CME NKD Dec expire)",
-  "Forex Factory calendar could not be read this run: check it for any other high-impact releases today"
+  "Mon 21:00 Sydney OPEC monthly oil market report (medium impact)",
+  "Tue 00:30 CAD Canada CPI (medium impact)",
+  "Tue ~08:05 USD Oracle earnings after the US close (AI-spending bellwether for NQ)",
+  "Forex Factory calendar could not be read this run: check it for any other high-impact releases"
  ],
  "tier1_next_14d": [
-  "BOJ policy decision · next week, exact day not confirmed this run (a hike is widely expected)"
+  "BOJ policy decision (hike to 1.50% expected) · Fri, 18 Dec, ~midday Japan (~14:00 Sydney), exact time not yet published",
+  "US PCE inflation (November) · Thu, 24 Dec, 00:30 Sydney"
  ],
  "expiries_next_14d": [
-  "Nikkei 225 Dec quarterly SQ (Osaka options/futures, CME NKD Dec) · Fri, 11 Dec",
   "US Dec quarterly triple witching (SPX/NDX options, ES/NQ futures and options), Fri 18 Dec New York · Sat, 19 Dec"
  ],
  "markets": {
   "ES": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "Fed hiked and projects two more in 2027, S&P fell 2.9% with 454 of 500 stocks down, and crowded fund longs (91st pct) add fuel lower.",
-   "risk": "A fast rebound above Thursday's open or a Fed walk-back after Trump's pressure."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Fed hiked to 4.00-4.25% and S&P lost 3.2% on the week, but Friday and Monday futures bounced; funds crowded long (95th pct) cap upside.",
+   "risk": "A clean break lower after Oracle or Wednesday's PPI would make it bearish."
   },
   "NQ": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "AI-funding fears plus higher rates hit tech hardest; Nasdaq 100 fell 3.25% and Nvidia 5.5% to a 52-week low.",
-   "risk": "Strong AI news or a dovish Fed speaker sparking a relief bounce."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Chips rebounded hard Friday (Broadcom +8.7%, Nasdaq +1.1%) but AI-funding fears linger, funds are crowded long (91st pct) and Oracle reports tonight.",
+   "risk": "Oracle's results tonight set the tone for AI stocks either way."
   },
   "YM": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "The Dow lost 3.1% to close below 50,000 with banks down nine sessions in a row, a record run since 2005.",
-   "risk": "A rebound in banks or a quick dip-buying reversal."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "The Dow lagged Friday's bounce (-0.3%) and lost 3.5% on the week, but futures are higher Monday; no clear edge.",
+   "risk": "Further bank weakness or a hot PPI would tip it bearish."
   },
   "RTY": {
    "bias": "bearish",
-   "conviction": 2,
-   "why": "Small caps fell 3% and are the most sensitive to a Fed that is still hiking.",
-   "risk": "A sharp drop in yields or soft US data reviving cut hopes."
+   "conviction": 1,
+   "why": "Small caps slipped Friday even as tech bounced; they are the most hurt by a Fed that is still raising rates.",
+   "risk": "A strong risk-on rally led by lower yields would flip it."
   },
   "NKD": {
-   "bias": "bearish",
-   "conviction": 1,
-   "why": "Wall Street's 3% drop points lower for Tokyo, but funds are already crowded short (10th pct) and today's SQ expiry can pin price.",
-   "risk": "A short squeeze off the SQ or a weaker yen lifting exporters."
+   "bias": "bullish",
+   "conviction": 2,
+   "why": "Nikkei up about 2% Monday after a 4% weekly loss, Tankan factory mood at its best since 1991, and funds crowded short (8th pct) add squeeze fuel.",
+   "risk": "A sharp yen rally on Friday's BoJ hike or intervention would hit exporters."
   },
   "6E": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "The dollar had its best day in 19 months after the Fed hike and EUR/USD fell about 1%.",
-   "risk": "Dollar profit-taking or hawkish ECB talk."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "The ECB is fully expected to hike Thursday, but the Fed is hiking too, so the rate gap story is balanced.",
+   "risk": "A hawkish ECB message on more hikes would turn it bullish."
   },
   "6J": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "USD/JPY sits near 161 after the Fed hike, but a BOJ hike next week and Japan-US intervention warnings cap the downside for the yen.",
-   "risk": "Actual intervention or a firm BOJ signal would send 6J sharply higher."
+   "why": "USD/JPY near 161.5, a four-month high, but Tokyo is warning on intervention and a BoJ hike is expected Friday; funds lean long yen (85th pct).",
+   "risk": "Actual intervention or a hawkish BoJ would make it bullish."
   },
   "6B": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Broad dollar strength after the Fed hike weighs on sterling; no UK-specific driver found.",
-   "risk": "A dollar pullback or hawkish Bank of England comments."
+   "why": "A BoE hike Thursday is about 80% priced but economists are split, and UK CPI lands Wednesday; no edge yet.",
+   "risk": "A hot UK CPI Wednesday would firm up a hike and lift sterling."
   },
   "6A": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "Risk-off, a strong dollar and falling commodities are all headwinds for the Aussie dollar.",
-   "risk": "Equities stabilising and the dollar fading."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Better Asia risk mood helps, but a firm US dollar and falling commodities weigh; mixed.",
+   "risk": "A broad risk-off turn or more commodity weakness would make it bearish."
   },
   "ZN": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "More Fed hikes are bad for bonds, but the 10-year yield eased to about 4.94% as stocks sold off and buyers sought safety.",
-   "risk": "A clear break in yields either way as the hike outlook or the risk-off mood dominates."
+   "why": "Fed hikes and core CPI at 2.9% hurt bonds, but the oil slump eases inflation fears and yields eased on the week; mixed.",
+   "risk": "A hot PPI Wednesday would push yields up and turn it bearish."
   },
   "GC": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Gold fell 3.6% as the dollar and real rates rose, but funds are already crowded short (9th pct), so the downside may be limited.",
-   "risk": "Dollar reversal or a short squeeze by crowded funds."
+   "why": "Gold bounced about 1% Friday after a 4% slide; Fed hikes and a firm dollar weigh, but funds already lean short (17th pct).",
+   "risk": "Fresh dollar strength or more hawkish Fed talk would make it bearish."
   },
   "CL": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Brent is below $90 on 2027 demand fears and a US stock build, but funds are crowded short (9th pct) and Middle East risk remains.",
-   "risk": "A supply shock or tanker attack in the Middle East."
+   "why": "Crude fell about 6% Friday and 7% on the week on Iran de-escalation hopes and a 2027 surplus forecast, but funds are crowded short (5th pct).",
+   "risk": "Any renewed Middle East disruption could spark a sharp short squeeze."
   }
  },
  "sources": [
-  "https://investinglive.com/stocks/broad-selloff-in-stocks-and-other-asset-classes-as-market-digest-higher-rates/",
-  "https://globaleye24.com/news/wall-street-suffers-near-uniform-3-pct-selloff-4808",
-  "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
-  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-dow-p-500-futures-042457925.html",
-  "https://tradingeconomics.com/united-states/government-bond-yield/news/512273",
-  "https://tradingeconomics.com/japan/currency/news/512774",
-  "https://tradingeconomics.com/commodity/gold/news/510525",
-  "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html",
+  "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/",
+  "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+  "https://swingfolio.com/daily/us/2026-12-11/afternoon",
+  "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
+  "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546",
+  "https://www.nationthailand.com/news/world/40074498",
+  "https://energynow.com/2026/12/oil-prices-plunge-as-potential-middle-east-de-escalation-eases-global-supply-fears/",
+  "https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/",
+  "https://www.trumpstruth.org/statuses/43943",
+  "https://thriveinmarkets.com/calendar/2026-12-14/",
+  "https://fedratecalc.com/us-economic-calendar/december-2026/",
+  "https://www.bls.gov/schedule/2026/12_sched_list.htm",
   "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
  ]
 }
