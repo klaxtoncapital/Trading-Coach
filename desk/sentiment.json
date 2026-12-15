@@ -2838,5 +2838,83 @@
    }
   ],
   "created_at": "2026-12-14T01:33:08.136209+00:00"
+ },
+ {
+  "id": "2026-12-15-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Tue 15 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "Wall Street sold off on Monday: the S&P 500 fell 1.15%, the Nasdaq 1.2% and chip stocks 3%, as investors worried about how AI spending is being paid for and about a Fed that is still raising interest rates. \"Risk-off\" means money leaving riskier things (stocks, the Aussie dollar) for safer ones (the US dollar, government bonds); that's today's mood. One bright spot: Oracle beat forecasts after the close and rose 4-7% after hours. Asian index futures still pointed lower for the open.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 US stocks -1.2% on AI-funding doubts (Nvidia flagged financing risks; a data-centre project paused)\n🔴 Fed's Musalem said \"a few more rate increases\" are needed\n🟢 Oracle beat: revenue $22.1B (+38%), cloud +80%; shares up after hours\n⚪ Dollar index up a 7th week; USD/JPY near 162, a 5-month high\n⚪ Oil bounced ~1.4% off 4-month lows on Strait of Hormuz attacks\n🔴 Gold -1% to -2% and silver -3% as rate-hike talk lifts the dollar",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The Fed raised rates 0.25% last week to 4.00-4.25% and pencilled in about 0.5% more in 2027. Higher rates make borrowing dearer, which slows spending and squeezes companies that rely on debt, like AI builders. Bonds rallied on the fear (10-yr yield ~4.86%, down slightly): when yields fall, bond prices rise. Red-folder results Monday: Japan Tankan (big-factory mood) 27 vs 26 expected, best since 1991; Canada CPI cooler than forecast.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "The S&P is down ~4.9% this month and VIX (the market's \"fear gauge\") is 24.6, up 6%, so swings are bigger than usual. Oracle's beat helps the AI story, but its order backlog shrank by $26B and it is burning cash on capex (spending on data centres), so it doesn't fully calm the funding worry. Tonight's PPI (factory-gate inflation) can move rate bets. Bias: lean bearish, low conviction.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei jumped 1.9% Monday to 58,684 on the strong Tankan and a chip rebound, but Japan futures pointed lower this morning after the US selloff. The yen is weak (USD/JPY ~161.8) because US rates are far higher than Japan's. Finance Minister Katayama has warned against speculative moves and promised decisive action: intervention means Japan selling dollars to buy yen, which can spike 6J up fast. The BOJ is expected to hike to 1.5% on Friday.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: Brent ~$86, WTI ~$78, bouncing after a 7% weekly drop; a tanker was hit in the Strait of Hormuz and Houthis claimed attacks on Saudi sites, but Israel's new leader and a US House vote to limit the Iran war point to calmer times. Gold ~$3,688 (-1.1%) and silver ~$42.60 (-2.8%) fell because higher US rates make non-paying metals less attractive. South Korea's central bank bought gold for the first time in 13 years.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "1:00pm China industrial output & retail sales: shows if China's economy is picking up (matters for AUD, oil, copper).\n6:00pm UK jobs: feeds Thursday's BoE decision (6B).\n9:00pm German ZEW: investor mood in Europe (6E).\n12:30am (Wed) US PPI: prices businesses get paid. Hot = more Fed hikes fear = stocks/gold down, dollar up. Later this week: ECB & BoE Thu, BOJ Fri ~2pm.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "Next 14 days: US quarterly \"triple witching\" Fri 18 Dec New York (Sat 19 Dec Sydney): SPX/NDX options and Dec ES/NQ/YM/RTY futures expire. Nothing expires today or tomorrow. Next Nikkei SQ is 8 Jan. Into Friday, big option positions get closed or hedged, so index price can chop or stick near round-number strikes.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 8 Dec 2026 (CFTC COT). \"Crowded\" means funds are near a 3-year extreme on one side: if news goes against them, they rush to exit and the move speeds up (a \"squeeze\").",
+    "fields": [
+     {
+      "name": "By market",
+      "value": "NKD · Crowded short (8th pct) · Tokyo was strong and BOJ/yen news is two-way; a squeeze higher is possible if tech steadies.\nNQ · Crowded long (91st pct) · AI-funding fears go against the crowd; more long-selling is likely if tech slips again.\nES · Crowded long (95th pct) · Hawkish Fed works against the crowd; downside can accelerate.\n6J · Leaning long (85th pct) · Yen keeps weakening against them, but intervention/BOJ could reward them suddenly.",
+      "inline": false
+     },
+     {
+      "name": "By market (cont.)",
+      "value": "CL · Crowded short (5th pct) · Hormuz attacks push against the crowd; squeeze-up risk is real.\nGC · Leaning short (17th pct) · Hawkish Fed goes with the shorts; not extreme yet.\nSI · Crowded short (2nd pct) · Falling metals go with the crowd, but this short is extreme, so bounces can be violent.\nHE · Crowded short (1st pct) · No hog news; extreme short means squeeze risk.\nNG · Crowded short (0 pct) · Record short; any cold-weather news could squeeze it.\nLE · Crowded short (5th pct) · No fresh news.",
+      "inline": false
+     },
+     {
+      "name": "Best setup to watch",
+      "value": "S&P and Nasdaq: funds are crowded long while the news (hawkish Fed, AI-funding doubts) pushes against them, the clearest positioning-plus-news mismatch today.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "⚪ NKD · conviction ●○○ · Strong Tankan vs weak US tech; funds crowded short and BOJ Friday, so no side.\n🔴 NQ · conviction ●○○ · AI-funding doubts and a hiking Fed, with funds crowded long; Oracle's beat cushions it.\n🔴 ES · conviction ●○○ · Broad selloff, VIX near 25, funds crowded long; tonight's PPI can flip it.\n⚪ 6J · conviction ●○○ · Rate gap weighs on the yen, but intervention and a BOJ hike risk a sharp rebound.\n🔴 GC · conviction ●○○ · Fed hike talk and strong dollar; funds lean short but not extreme.\n⚪ CL · conviction ●○○ · Hormuz attacks vs de-escalation; funds crowded short, so squeezes are possible.\n\nUse this as a filter, not an entry signal: favour your own setups that agree with a conviction 2-3 call, and be pickier with ones that go against it. Today everything is low conviction, so let your own levels and price action lead.",
+    "footer": {
+     "text": "Sources: CEO Economy, Babypips, Bloomberg via Swissinfo, Reuters via Business Recorder, FinanceFeeds, investingLive, USAGold, FXStreet, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-15T00:27:12.332985+00:00"
  }
 ]
