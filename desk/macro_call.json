@@ -1,107 +1,107 @@
 {
- "generated_at": "2026-12-14T12:32:33+11:00",
- "trading_day": "2026-12-14",
- "summary": "Asia bounces Monday (Nikkei about +2%, US futures +0.3-0.5%) after a second straight losing week for Wall Street on the Fed's hike and AI-funding fears; oil fell about 6% Friday on Iran de-escalation hopes. Big week ahead: BoE, ECB and an expected BoJ hike, plus US triple witching Friday.",
+ "generated_at": "2026-12-15T11:26:40+11:00",
+ "trading_day": "2026-12-15",
+ "summary": "Risk-off Monday: US stocks fell over 1% on AI-funding doubts and a hawkish Fed (Musalem wants more hikes), the dollar firmed and gold slid; Oracle's beat lifted it after hours, and oil bounced on Hormuz attacks.",
  "events_next_24h": [
-  "Mon 21:00 Sydney OPEC monthly oil market report (medium impact)",
-  "Tue 00:30 CAD Canada CPI (medium impact)",
-  "Tue ~08:05 USD Oracle earnings after the US close (AI-spending bellwether for NQ)",
-  "Forex Factory calendar could not be read this run: check it for any other high-impact releases"
+  "Tue 1:00pm CNY industrial production & retail sales (Nov)",
+  "Tue 6:00pm GBP UK jobs report",
+  "Tue 9:00pm EUR German ZEW sentiment",
+  "Wed 12:30am USD PPI (Nov)"
  ],
  "tier1_next_14d": [
-  "BOJ policy decision (hike to 1.50% expected) · Fri, 18 Dec, ~midday Japan (~14:00 Sydney), exact time not yet published",
-  "US PCE inflation (November) · Thu, 24 Dec, 00:30 Sydney"
+  "BOJ rate decision · Fri 18 Dec, ~2:00pm",
+  "US PCE inflation (Nov) · Thu 24 Dec, 12:30am"
  ],
  "expiries_next_14d": [
-  "US Dec quarterly triple witching (SPX/NDX options, ES/NQ futures and options), Fri 18 Dec New York · Sat, 19 Dec"
+  "US quarterly triple witching: SPX/NDX options + ES/NQ/YM/RTY Dec futures expire (Fri 18 Dec NY) · Sat 19 Dec"
  ],
  "markets": {
   "ES": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "Fed hiked to 4.00-4.25% and S&P lost 3.2% on the week, but Friday and Monday futures bounced; funds crowded long (95th pct) cap upside.",
-   "risk": "A clean break lower after Oracle or Wednesday's PPI would make it bearish."
+   "why": "Hawkish Fed and AI-funding worries sank stocks 1.15% with VIX near 25; funds are crowded long (95th pct), fuel for more selling.",
+   "risk": "Oracle's beat sparks a tech-led bounce or soft PPI revives rate relief."
   },
   "NQ": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "Chips rebounded hard Friday (Broadcom +8.7%, Nasdaq +1.1%) but AI-funding fears linger, funds are crowded long (91st pct) and Oracle reports tonight.",
-   "risk": "Oracle's results tonight set the tone for AI stocks either way."
+   "why": "Chips led Monday's 1.2% drop on AI financing doubts and Fed hike talk; funds crowded long (91st pct), but Oracle's beat cushions tech.",
+   "risk": "Oracle rally spreads to chips and megacaps."
   },
   "YM": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "The Dow lagged Friday's bounce (-0.3%) and lost 3.5% on the week, but futures are higher Monday; no clear edge.",
-   "risk": "Further bank weakness or a hot PPI would tip it bearish."
+   "why": "Dow fell ~500 points as banks and Boeing slid; a Fed still hiking weighs on the broad market.",
+   "risk": "Rotation into value or a cool PPI print."
   },
   "RTY": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Small caps slipped Friday even as tech bounced; they are the most hurt by a Fed that is still raising rates.",
-   "risk": "A strong risk-on rally led by lower yields would flip it."
+   "why": "Small caps lean on cheap borrowing, and the Fed is signalling more hikes; Russell fell ~1% with the market.",
+   "risk": "A big drop in yields on soft PPI."
   },
   "NKD": {
-   "bias": "bullish",
-   "conviction": 2,
-   "why": "Nikkei up about 2% Monday after a 4% weekly loss, Tankan factory mood at its best since 1991, and funds crowded short (8th pct) add squeeze fuel.",
-   "risk": "A sharp yen rally on Friday's BoJ hike or intervention would hit exporters."
-  },
-  "6E": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "The ECB is fully expected to hike Thursday, but the Fed is hiking too, so the rate gap story is balanced.",
-   "risk": "A hawkish ECB message on more hikes would turn it bullish."
+   "why": "Nikkei rallied ~2% Monday on a record Tankan, but Asia futures point lower after the US tech selloff; funds crowded short (8th pct) and BOJ hikes Friday.",
+   "risk": "A clean Oracle-led tech bounce in Tokyo, or a yen spike on intervention."
+  },
+  "6E": {
+   "bias": "bearish",
+   "conviction": 1,
+   "why": "Dollar on a seventh straight weekly gain with the Fed hiking; EUR/USD fell 0.4% and Thursday's ECB hike looks fully priced.",
+   "risk": "An ECB that signals more hikes than expected."
   },
   "6J": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "USD/JPY near 161.5, a four-month high, but Tokyo is warning on intervention and a BoJ hike is expected Friday; funds lean long yen (85th pct).",
-   "risk": "Actual intervention or a hawkish BoJ would make it bullish."
+   "why": "Wide US-Japan rate gap keeps the yen weak near 162, but intervention warnings and Friday's expected BOJ hike make a sharp yen rebound possible.",
+   "risk": "Japan intervenes or BOJ sounds hawkish (yen up); BOJ skips (yen down)."
   },
   "6B": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "A BoE hike Thursday is about 80% priced but economists are split, and UK CPI lands Wednesday; no edge yet.",
-   "risk": "A hot UK CPI Wednesday would firm up a hike and lift sterling."
+   "why": "Pound fell 0.6% against a strong dollar; Thursday's BoE decision is a close call, so the lean is light.",
+   "risk": "Strong UK jobs data or a BoE hike."
   },
   "6A": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Better Asia risk mood helps, but a firm US dollar and falling commodities weigh; mixed.",
-   "risk": "A broad risk-off turn or more commodity weakness would make it bearish."
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "Aussie dropped 1% as stocks sold off and the dollar firmed; the RBA held while the Fed hikes, so risk-off and rate gaps both weigh.",
+   "risk": "A strong risk-on rebound in stocks or upbeat China data."
   },
   "ZN": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Fed hikes and core CPI at 2.9% hurt bonds, but the oil slump eases inflation fears and yields eased on the week; mixed.",
-   "risk": "A hot PPI Wednesday would push yields up and turn it bearish."
+   "why": "Treasuries rallied on the stock selloff, but the Fed just hiked and Musalem wants more; PPI tonight could swing it either way.",
+   "risk": "Hot PPI (bonds down) or a deeper equity selloff (bonds up)."
   },
   "GC": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Gold bounced about 1% Friday after a 4% slide; Fed hikes and a firm dollar weigh, but funds already lean short (17th pct).",
-   "risk": "Fresh dollar strength or more hawkish Fed talk would make it bearish."
-  },
-  "CL": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Crude fell about 6% Friday and 7% on the week on Iran de-escalation hopes and a 2027 surplus forecast, but funds are crowded short (5th pct).",
-   "risk": "Any renewed Middle East disruption could spark a sharp short squeeze."
+   "why": "Gold fell 1-2% as the Fed signals more hikes and the dollar strengthens; funds lean short (17th pct), not yet extreme.",
+   "risk": "Escalation in the Gulf or a weaker dollar after soft PPI."
+  },
+  "CL": {
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Crude bounced off 4-month lows on Hormuz tanker attacks, but de-escalation steps and a softer IEA surplus pull both ways; funds crowded short (5th pct).",
+   "risk": "A major supply hit sparks a short squeeze; a ceasefire step sends it lower."
   }
  },
  "sources": [
-  "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/",
-  "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
-  "https://swingfolio.com/daily/us/2026-12-11/afternoon",
-  "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
-  "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546",
-  "https://www.nationthailand.com/news/world/40074498",
-  "https://energynow.com/2026/12/oil-prices-plunge-as-potential-middle-east-de-escalation-eases-global-supply-fears/",
-  "https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/",
-  "https://www.trumpstruth.org/statuses/43943",
-  "https://thriveinmarkets.com/calendar/2026-12-14/",
-  "https://fedratecalc.com/us-economic-calendar/december-2026/",
-  "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+  "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14",
+  "https://www.swissinfo.ch/eng/asian-tech-stocks-may-get-support-from-oracle-beat:-markets-wrap/92541958",
+  "https://financefeeds.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/",
+  "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/",
+  "https://www.brecorder.com/news/40453592/nikkei-rises-on-wall-street-tech-rebound",
+  "https://www.brecorder.com/news/40453501/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east",
+  "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/",
+  "https://fxstreet.com/news/the-japanese-yen-is-at-a-five-month-low-and-tokyo-has-noticed-202612142245",
+  "https://actionforex.com/contributors/fundamental-analysis/663735-ecb-preview-hiking-home-for-christmas",
+  "https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-hovers-near-043506131.html",
+  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json",
+  "https://claude.ai/artifact/UqfJKoKWqabXyY2EqUBmsJ"
  ]
 }
