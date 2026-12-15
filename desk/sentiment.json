@@ -2916,5 +2916,66 @@
    }
   ],
   "created_at": "2026-12-15T00:27:12.332985+00:00"
+ },
+ {
+  "id": "2026-12-16-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Wed 16 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "Another down day on Wall Street: hotter-than-expected wholesale inflation (PPI) made traders fear the Fed will keep raising rates, and Nvidia slid on reports it paused some China chip shipments. \"Risk-off\" means investors sell riskier things (stocks, the Aussie dollar, oil) and hide in safer ones (US bonds, sometimes the dollar). The S&P 500 fell 1.3%, the Dow lost 786 points and wiped out its gains for 2026, and the VIX (Wall Street's 'fear gauge') rose to about 25, which is elevated. Asia opens in that mood, with a Bank of Japan rate hike expected Friday.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 US PPI (prices businesses pay): core rose more than forecast → more Fed hikes feared\n🔴 Nvidia -3.6% to a 52-week low after Reuters said it paused some AI-chip shipments to China\n🟢 Oracle +9-10% on a revenue beat; AMD and Broadcom bucked the chip selloff\n🔴 Dow -1.6%, S&P -1.3%, Nasdaq -0.9%, Russell 2000 -1.3%\n⚪ Oil fell ~1.8% to about $76 on Iran de-escalation hopes\n⚪ JPMorgan cut its 2027 S&P 500 target to 7,700",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "Inflation is still sticky. The Fed raised rates on 9 Dec to 4.00-4.25% and its projections point to about two more hikes in 2027. Higher rates make borrowing dearer for companies and households, which slows growth and makes stocks less attractive than bonds paying ~4.8%. The one bright spot: cheaper oil eases the inflation pressure from energy.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Both are falling on a mix of rate fear and AI doubts (is the huge data-centre spending paying off?). Nasdaq held up better than the Dow thanks to Oracle and AMD. Hedge funds are still crowded long both (ES 95th, NQ 91st percentile of the last 3 years), so if selling continues, their exits can add fuel. Tonight's US retail sales is the swing factor.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "The Nikkei fell about 1% on Tuesday following Wall Street's AI selloff. USD/JPY is near 161.8 (a weak yen, so 6J is low), close to where Japan and the US stepped in to buy yen in July, and Japan's finance minister keeps warning. The BOJ is expected to raise its rate from 1.25% to 1.5% on Friday, mostly priced in. A firmer yen usually weighs on Japanese exporters and the Nikkei.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: WTI about $76, near four-month lows, on hopes the Iran conflict cools and forecasts of too much supply in 2027; tanker attacks near Hormuz are the upside risk. Gold: stuck near $3,700, pulled down by a strong dollar and rate-hike bets (gold pays no interest) but supported by fear. Funds are very short oil, silver and hogs, so sharp short-covering bounces are possible.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch (Sydney time)",
+      "value": "• Wed 6:00pm UK CPI: UK inflation, forecast 3.7%. Moves the pound (6B) ahead of Thursday's Bank of England decision.\n• Thu 12:30am US retail sales: how much Americans spent in Nov, forecast flat. Weak = growth worries but less hike pressure; strong = more hike fears.\n• Thu 8:45am NZ GDP and 11:30am Australian jobs: move the kiwi and Aussie (6A).\nComing: Thu night BoE and ECB decisions (both expected to hike), Fri ~2pm BOJ.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "US quarterly 'triple witching': SPX/NDX options and ES/NQ/YM/RTY Dec futures expire Fri 18 Dec New York = Sat 19 Dec Sydney (Thursday night/Friday is the last full session). Into expiry, big option positions get closed or hedged, so price often chops or gets pinned near big round-number strikes and follow-through is weaker; that fades after settlement. Nikkei Dec SQ was 11 Dec; the next (Jan) SQ is Fri 8 Jan, outside the 2-week window.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 2026-12-08 (CFTC COT). 'Percentile' compares today's fund position with the last 3 years: 95th = longer than 95% of the time.\n• NKD · Crowded short (8th pct) · Today's news pushes with the crowd (selloff, BOJ hike), but so many shorts make a sharp short-squeeze rally likely on any good news.\n• NQ · Crowded long (91st pct) · News pushes against the crowd (Nvidia, rate fears); more selling could force funds out and deepen the drop.\n• ES · Crowded long (95th pct) · Same as NQ, even more crowded; hot inflation is the opposite of what longs want, so downside squeeze risk is high.\n• 6J · Leaning long yen (85th pct) · Friday's BOJ hike and intervention talk favour the crowd, but a strong Fed keeps the yen pinned; a disappointing BOJ could flush longs.\n• CL · Crowded short (5th pct) · Peace hopes and surplus push with the crowd, but one tanker attack could spark a violent short-covering jump.\n• GC · Leaning short (17th pct) · Strong dollar helps the shorts; a dollar pullback could squeeze them.\n• SI · Crowded short (2nd pct) · Extremely short; any metals bounce could squeeze hard.\n• HE · Crowded short (1st pct) · Record-level shorts; no fresh news, squeeze risk stays high.\n• NG · Crowded short (0th pct) · Most short in 3 years; weather or supply surprises could squeeze it.\n• LE · Crowded short (5th pct) · Short crowd, no fresh news.\n\nBest setup to watch: ES/NQ, where funds are crowded long while the news (hot inflation, a hiking Fed, AI doubts) runs against them; that is fuel for further downside if retail sales doesn't rescue it."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "🔴 NKD · conviction ●○○ · Wall St selloff and a likely BOJ hike weigh, but funds are crowded short, so rallies can be sharp.\n🔴 NQ · conviction ●●○ · Rate fears and Nvidia's China news hit tech; funds crowded long (91st pct) add fuel to the downside.\n🔴 ES · conviction ●●○ · Hot core PPI and a hiking Fed; funds crowded long (95th pct), so selling can feed on itself.\n⚪ 6J · conviction ●○○ · BOJ hike and intervention risk vs a strong Fed dollar; mixed until Friday.\n⚪ GC · conviction ●○○ · Strong dollar pulls down, fear holds up; no clear edge.\n🔴 CL · conviction ●○○ · Peace hopes and surplus drag, but funds are crowded short, so squeezes are a real risk.\n\nUse this as a filter, not as entries: favour your own setups that agree with a conviction 2-3 call (ES, NQ short side today) and be pickier with setups against it. Conviction 1 and neutral markets mean let your chart lead and size down around the events above.",
+    "footer": {
+     "text": "Sources: Yahoo Finance/Motley Fool, Trading Economics, Gulf News/AFP, Investinglive, Newsquawk, Political.org, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-15T23:31:36.849358+00:00"
  }
 ]
