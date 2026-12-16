@@ -1,12 +1,13 @@
 {
- "generated_at": "2026-12-16T10:31:00+11:00",
- "trading_day": "2026-12-16",
- "summary": "Risk-off Tuesday: a hot core PPI revived Fed-hike fears and Nvidia reportedly halted some China chip shipments, so the S&P fell 1.3%, the Dow 786 points and VIX rose to 25; oil slid to about $76 and USD/JPY sits near 161.8 ahead of Friday's BOJ.",
+ "generated_at": "2026-12-17T10:49:15+11:00",
+ "trading_day": "2026-12-17",
+ "summary": "Wall Street bounced Wednesday (S&P +1.2%, Nasdaq +1.5%) on a chip rebound after a China export readout, but strong retail sales lifted yields to ~4.9% and the dollar to yearly highs; gold fell and oil jumped 3% on Gulf tanker attacks. ECB and BoE hike tonight, BOJ Friday.",
  "events_next_24h": [
-  "Wed 6:00pm GBP UK CPI (Nov)",
-  "Thu 12:30am USD Retail sales (Nov)",
-  "Thu 8:45am NZD GDP (Q3)",
-  "Thu 11:30am AUD Employment change & unemployment rate (Nov)"
+  "Thu 11:00pm GBP Bank of England rate decision (hike to 4.25% expected)",
+  "Fri 12:15am EUR ECB rate decision (hike to 2.75% expected)",
+  "Fri ~8:00am USD Micron earnings (after US close)",
+  "Fri US quarterly triple witching: SPX/NDX options + ES/NQ/YM/RTY Dec futures expire (Fri NY, settles Sat 19 Dec Sydney)",
+  "Fri ~2:00pm JPY BOJ rate decision (time tentative)"
  ],
  "tier1_next_14d": [
   "BOJ rate decision · Fri 18 Dec, ~2:00pm (time tentative)",
@@ -17,90 +18,87 @@
  ],
  "markets": {
   "ES": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "Hot core PPI fed Fed-hike fears and the S&P fell 1.3% with VIX at 25; funds are crowded long (95th pct), fuel for more selling.",
-   "risk": "Soft retail sales tonight revives rate relief, or pre-expiry pinning stalls the slide."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "S&P rose 1.2%, its best day since Thanksgiving, on a chip rebound, but strong retail sales lifted yields and hike bets, and funds are crowded long (95th pct).",
+   "risk": "A second strong day led by more than chips (bullish), or yields push above 4.9% (bearish)."
   },
   "NQ": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "Nvidia fell 3.6% to a 52-week low on reported China shipment halts; funds crowded long (91st pct), though Oracle's beat cushioned tech.",
-   "risk": "Oracle/AMD strength spreads to megacaps and chips."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Nasdaq +1.5% as Nvidia (+3.4%) and AMD (+9%) bounced on a China chip-export readout, but the Fed is still hiking and funds are crowded long (91st pct).",
+   "risk": "Micron results after Thursday's close set the next chip move."
   },
   "YM": {
-   "bias": "bearish",
-   "conviction": 2,
-   "why": "Dow dropped 786 points (-1.6%), erasing its 2026 gains, as hike fears hit Amex, Visa and Honeywell.",
-   "risk": "Soft retail sales pulls yields lower and sparks a broad bounce."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Dow lagged with +0.4% after Tuesday's 786-point drop; rising yields and oil still weigh on rate-sensitive and travel stocks.",
+   "risk": "Broad rally beyond tech (bullish) or a hawkish ECB/BoE echo lifting global yields (bearish)."
   },
   "RTY": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Russell 2000 fell 1.3%; small caps are hurt most by a Fed that is still raising rates.",
-   "risk": "Yields keep falling on safe-haven buying, which helps small caps."
+   "why": "Russell 2000 +0.8%, but the 10-year yield rose to about 4.9% and a January Fed hike is ~80% priced, which hurts small caps most.",
+   "risk": "Yields falling back below 4.8% would favour small caps."
   },
   "NKD": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Wall Street's AI-led selloff and a likely BOJ hike Friday weigh on Japan, but funds are crowded short (8th pct), so squeezes are likely.",
-   "risk": "Short-covering rally or a dovish BOJ message."
+   "why": "Wall Street's chip rebound and a weak yen help Japan and funds are crowded short (8th pct), but the BOJ decides Friday and a hike is widely expected.",
+   "risk": "A hawkish BOJ or yen intervention (bearish) vs a short squeeze on chip strength (bullish)."
   },
   "6J": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Yen near 161.8 per dollar is in the intervention zone with a BOJ hike due Friday, but a hawkish Fed keeps the dollar strong.",
-   "risk": "Japan intervenes or the BOJ signals faster hikes (yen up); a dovish hold (yen down)."
+   "why": "Yen sits near 162 per dollar, a five-month low inside Tokyo's intervention zone; the BOJ is expected to hike Friday but the Fed is hiking too.",
+   "risk": "Intervention or a hawkish BOJ (yen up) vs a dovish BOJ message (yen down)."
   },
   "6E": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "The dollar has risen seven weeks on Fed hikes, but the ECB is expected to hike Thursday too, so the rate gap is not widening.",
-   "risk": "ECB sounds more hawkish than expected (euro up) or skips (euro down)."
+   "why": "The ECB is ~99% priced to hike to 2.75% tonight, so little surprise is left, while the dollar trades near its highest level of the year.",
+   "risk": "A signal of more 2027 hikes (euro up) or a 'last hike' message (euro down)."
   },
   "6B": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "UK CPI is out tonight and the BoE is expected to hike Thursday; the result could swing sterling either way.",
-   "risk": "CPI well above 3.7% (pound up) or a dovish BoE vote split (pound down)."
+   "why": "The Bank of England is widely expected to hike to 4.25% tonight; the vote split and guidance could swing sterling either way.",
+   "risk": "A hawkish vote split (pound up) or a dovish hold signal (pound down)."
   },
   "6A": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Risk-off stocks and a strong dollar weigh on the Aussie, a risk-sensitive currency; jobs data Thursday is a swing factor.",
-   "risk": "Strong Aussie jobs data Thursday or a rebound in stocks."
+   "why": "The US dollar is near yearly highs on Fed hike bets, and today's Australian jobs data adds a local two-way risk.",
+   "risk": "A strong jobs print (AUD up) or further US dollar strength (AUD down)."
   },
   "ZN": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Safe-haven buying held the 10-year near 4.84%, a three-week low, but hot core PPI and a hiking Fed push the other way.",
-   "risk": "Strong retail sales lifts yields (ZN down); a deeper stock selloff drives more haven buying (ZN up)."
-  },
-  "GC": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "Gold hovers near $3,700: the strong dollar and hike bets weigh on it, risk-off demand supports it; funds lean short (17th pct).",
-   "risk": "Dollar breaks lower (gold up) or yields jump on data (gold down)."
-  },
-  "CL": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "WTI fell ~1.8% to about $76 on Iran de-escalation hopes and a 2027 surplus, but funds are crowded short (5th pct), so squeezes are a risk.",
-   "risk": "New tanker attacks near Hormuz or a stall in de-escalation."
+   "why": "Strong retail sales (control group +0.7%) and a 3% oil jump pushed the 10-year yield to about 4.9%, keeping January Fed hike bets near 80%.",
+   "risk": "Weak data or a flight to safety from a Gulf escalation pulls yields lower."
+  },
+  "GC": {
+   "bias": "bearish",
+   "conviction": 2,
+   "why": "Gold fell about 1.2% to a two-week low as the dollar tested yearly highs and yields rose on Fed hike bets; funds lean short (17th pct), not yet crowded.",
+   "risk": "Dollar reverses lower or a Gulf escalation sparks safe-haven buying."
+  },
+  "CL": {
+   "bias": "bullish",
+   "conviction": 1,
+   "why": "Oil jumped over 3% on a surprise US stock draw and reported Hormuz tanker attacks, and funds are crowded short (5th pct), fuel for a squeeze; glut worries cap it.",
+   "risk": "Attack claims fade or a Hormuz deal revives the glut story."
   }
  },
  "sources": [
-  "https://github.com/klaxtoncapital/trading-coach/blob/desk-data/desk/cot.json",
-  "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
-  "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
-  "https://tradingeconomics.com/united-states/government-bond-yield/news/511856",
-  "https://tradingeconomics.com/japan/currency/news/512774",
-  "https://tradingeconomics.com/commodity/gold/news/509752",
-  "https://gulfnews.com/business/markets/asian-stocks-track-wall-st-losses-on-persistent-ai-worries-1.500784006",
-  "https://gulfnews.com/business/energy/oil-crashes-up-to-6-as-peace-hopes-shifting-politics-shake-energy-markets-1.500782535",
-  "https://political.org/2026/12/15/bank-of-japan-poised-to-lift-rates-to-31-year-high-on-friday-and-signal-more-hikes-in-2027/",
-  "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
-  "https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settle-1-tick-higher-at-106-14",
-  "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2"
+  "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+  "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports",
+  "https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/",
+  "https://finscans.com/news/2026/12/16/wti-crude-oil-jumps-3-to-78-as-tanker-attacks-and-inventory",
+  "https://www.fxstreet.com/news/the-japanese-yen-is-at-a-five-month-low-and-tokyo-has-noticed-202612142245",
+  "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17",
+  "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-august-low-as-glut-concerns-outweigh-hormuz/",
+  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
  ]
 }
