@@ -2977,5 +2977,87 @@
    }
   ],
   "created_at": "2026-12-15T23:31:36.849358+00:00"
+ },
+ {
+  "id": "2026-12-17-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Thu 17 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "US stocks had their best day in weeks overnight, but bonds, the dollar and gold were warning that the Fed may still have to raise rates further. **Risk-on** means investors are buying riskier things like stocks and selling safe havens; **risk-off** is the opposite. Today it's **mixed**: stocks were risk-on, while rising yields and a strong dollar were not. Two central banks (England and Europe) decide rates tonight and Japan decides tomorrow, so expect choppy, event-driven trade.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 S&P 500 +1.2%, Nasdaq +1.5%: best day since Thanksgiving, led by chips\n🟢 Nvidia +3.4%, AMD +9% after a Beijing readout pointed to wider AI-chip exports to China\n🔴 US retail sales were strong underneath (core 'control group' +0.7%), adding to Fed-hike fears\n🔴 10-year Treasury yield rose to ~4.9%; dollar near its highest of the year\n🔴 Gold -1.2% to a two-week low\n⚪ Oil +3% on a surprise US stock draw and reported Hormuz tanker attacks",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "US shoppers are still spending, which is good for growth but keeps inflation sticky. The Fed raised rates on 9 Dec and markets price ~80% odds of another hike in January. **Yields** (what bonds pay) rise when hikes look likelier, which makes borrowing dearer and pulls money toward the US dollar. The rest of the world is hiking too: the ECB and Bank of England tonight, the BOJ tomorrow. Red-folder results out: US retail sales (Nov) and Australia jobs (Nov) are covered in their own posts.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "The bounce was narrow: chips did the lifting, while the Dow (+0.4%) lagged. That came after the S&P hit its lowest close since April on Tuesday. Rising yields are a headwind for tech because they lower what future profits are worth today. Hedge funds are crowded long (most bullish in years), so bad news can trigger fast selling. Micron's results come after Thursday's US close (Fri ~8am Sydney) and are the next test for chips.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "The yen is near 162 per dollar, a five-month low and inside the zone where Japan stepped in to buy yen in 2024 (**intervention**). Finance Minister Katayama has warned of 'decisive action'. The BOJ meets Friday and is expected to hike to 1.5%, Japan's highest rate since 1995. A weak yen helps Nikkei exporters, but a hike or intervention can strengthen the yen fast (6J up) and knock the Nikkei.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "**Crude:** WTI ~$78 (+3%) after a 2.1M-barrel US stock draw (fewer barrels in storage = tighter supply), plus unverified Iranian claims of tankers burning in Hormuz. Big picture is still a supply glut (IEA sees a record-scale surplus in 2027). **Gold** ~$3,659 and **silver** ~$42.26 fell as the strong dollar and higher yields make no-interest metals less attractive. Copper/hogs/grains: no major overnight news.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "**11:00pm** Bank of England rate decision: hike to 4.25% expected; watch the vote split for future hints (6B).\n**12:15am Fri** ECB decision: hike to 2.75% ~99% priced; the new forecasts and tone matter more than the hike (6E).\n**~8:00am Fri** Micron earnings: chip demand read for NQ.\n**~2:00pm Fri** BOJ decision (time tentative): biggest risk for NKD and 6J.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "⚠️ **Expiry tomorrow:** US quarterly 'triple witching', Fri 18 Dec New York (settles Sat 19 Dec Sydney). SPX/NDX options and ES/NQ/YM/RTY December futures expire together. Around expiry, big option positions get closed or hedged, so price often chops or gets 'pinned' near big round-number strikes and breakouts follow through less. The effect fades after settlement. No Nikkei SQ in the next two weeks (next is 8 Jan).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Beijing readout · US–China AI-chip exports may expand",
+      "value": "After Trump–Xi talks, a Chinese readout pointed to wider US AI-chip sales to China. 🟢 for NQ and chip stocks, because China is a huge market Nvidia and AMD had been partly shut out of. It sparked the overnight chip rally. Details are still thin, so if Washington walks it back, the bounce could fade.",
+      "inline": false
+     },
+     {
+      "name": "Fed's Bowman · January depends on data",
+      "value": "Fed Vice Chair for Supervision Michelle Bowman said incoming data will decide her view for the January meeting. ⚪ on its own, but with strong retail sales it keeps hike odds near 80%: 🔴 for gold and bonds (ZN), 🟢 for the dollar.",
+      "inline": false
+     },
+     {
+      "name": "Japan's Finance Ministry · yen warnings",
+      "value": "Officials have repeatedly said they're watching the yen 'with urgency' and are ready to act. If Japan intervenes (sells dollars to buy yen), 6J can jump 2-3% within minutes and NKD often dips. This is the main tail risk into Friday's BOJ meeting.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 8 Dec 2026 (CFTC COT). 'pct' = where today's position sits versus the last 3 years (90+ = very crowded long, 10 or below = very crowded short). A crowded side is fuel for a sharp move the other way if news turns against it.\n\n**NKD** · Crowded short (8th pct) · The chip rebound pushes against the shorts, so a short squeeze up is possible if the BOJ doesn't surprise hawkishly.\n**NQ** · Crowded long (91st pct) · Chip news is with the crowd today, but higher yields are against it; a disappointment (e.g. Micron) could see fast unwinding.\n**ES** · Crowded long (95th pct) · The rebound helps the crowd, but hike fears and triple witching make a long squeeze lower the bigger risk.\n**6J** · Leaning long (85th pct) · Funds have been adding yen longs (+24.9k last week) betting on the BOJ/intervention; news is with them, but a dovish BOJ would squeeze them out.\n**CL** · Crowded short (5th pct) · Tanker attacks and a stock draw push against the shorts; a squeeze higher is likely if Gulf headlines worsen.\n**GC** · Leaning short (17th pct) · Strong dollar and yields agree with the sellers; not yet crowded, so less squeeze fuel.\n**SI** · Crowded short (2nd pct) · News is with the shorts today, but positioning is extreme, so any dollar dip could spark a sharp bounce.\n**HE** · Crowded short (1st pct) · No hog news overnight; extreme shorts mean squeeze risk if supply news turns.\n**NG** · Crowded short (0th pct) · Most bearish in 3 years; any cold-weather or supply headline could squeeze it higher.\n**LE** · Crowded short (5th pct) · No cattle news overnight; positioning alone leaves room for a bounce.\n\n**Best setup to watch:** crude oil (CL), where funds are crowded short just as Gulf supply risk is heating up, the classic recipe for a short squeeze."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ **NKD** · conviction ●○○ · Chip bounce and crowded shorts help, but the BOJ decides Friday, so no clear edge.\n⚪ **NQ** · conviction ●○○ · Chips rallied on China news, but yields are rising and funds are crowded long; wait for Micron.\n⚪ **ES** · conviction ●○○ · Best day in weeks, but strong data feeds hike fears, funds are crowded long and triple witching is tomorrow.\n⚪ **6J** · conviction ●○○ · Yen near 162 is in the intervention zone with a BOJ hike expected Friday; two-way risk.\n🔴 **GC** · conviction ●●○ · Dollar at yearly highs and rising yields are pushing gold lower; funds lean short but aren't crowded yet.\n🟢 **CL** · conviction ●○○ · Supply scare plus crowded fund shorts favour upside, but the wider glut caps it.\n\nUse this as a filter, not an entry signal: favour your own setups that agree with a conviction 2-3 call (today only gold), and be pickier with setups that fight it. On neutral days like today, size down and respect the event times.",
+    "footer": {
+     "text": "Sources: Kitco, Motley Fool, USAGOLD, FinScans, FXStreet, Morningstar, Federal Reserve, Energy Connects, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-16T23:49:52.559695+00:00"
  }
 ]
