@@ -3059,5 +3059,82 @@
    }
   ],
   "created_at": "2026-12-16T23:49:52.559695+00:00"
+ },
+ {
+  "id": "2026-12-18-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Fri 18 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Wall Street had its best day in weeks: chipmakers led a huge rebound (S&P 500 +3.2%, Nasdaq-100 +4.4%). But bond yields (the interest rate the US government pays to borrow) climbed toward 5% because traders now bet the Fed raises rates again in January, and Micron slipped ~5% after its results. \"Risk-on\" means investors buy riskier things like stocks; \"risk-off\" means they hide in safe things like bonds, gold or the yen. Today is mixed: risk-on mood in stocks, but rising rates, a Bank of Japan decision and a giant options expiry can easily stall it.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 Chip stocks: semiconductor index +8.7%, best two days since 2002; Nvidia +11.8% after Commerce Sec. Lutnick's Senate hearing.\n🔴 Micron beat on sales ($63.6B) and guidance but fell ~5% after hours on a softer demand tone.\n🔴 US 10-yr yield +9bp to ~4.99%; Jan Fed-hike odds 85% after jobless claims hit a 1969 low.\n🔴 Oil +3-4% (WTI ~$81) after attacks on at least five tankers in the Gulf/Hormuz.\n⚪ ECB hiked to 2.75%; BoE held at 4.00% on a 5-4 vote (4 wanted a hike).",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The US is in a rate-HIKING cycle (the Fed raises rates to cool inflation, now 3.7%). Strong jobs data (few layoffs) gives the Fed cover to keep hiking, which pushes yields up. Higher yields make borrowing dearer and make future company profits worth less today, a headwind for growth stocks. Growth is cooling though: the Atlanta Fed's live GDP estimate fell to 1.5%. Europe is hiking too, so this is a global tightening story.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Thursday was a powerful short-covering style rally (traders who bet on falls buying back), led by AI chips; 413 of 500 S&P stocks rose. Two warnings: Micron's after-hours drop may cool chips at the open, and hedge funds are already crowded long (ES 95th, NQ 91st percentile), so there are fewer new buyers left. Add yields near 5% and tonight's record options expiry: chop is more likely than clean trend.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "The BoJ announces around 2-2:30pm Sydney today; a hike to 1.50% (highest since 1995) is expected. Already-priced hike + soft guidance = yen weakens (6J down), Nikkei up. Hawkish talk of more 2027 hikes = yen jumps (6J up), Nikkei down. USD/JPY sits ~161.5, inside the zone where Tokyo intervened before (selling dollars to prop the yen). Ueda speaks ~5:30pm Sydney.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: up on tanker attacks plus a surprise US stock draw; funds are crowded short, so short-covering adds fuel. Gold: +1-2.6% on a weaker dollar and short-covering, but rising yields are its enemy (gold pays no interest). Silver: funds crowded short (2nd pct), squeeze-prone. Copper +3.6% on risk-on. Nat gas -7.4%.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "~14:00-14:30 BoJ rate decision: Japan's central bank sets rates; moves NKD and 6J hard.\n17:30 Ueda press conference: his tone on future hikes often matters more than the decision.\nSat 01:30 US triple witching at NY open (see below).\nSat 02:00 UMich consumer sentiment and inflation expectations: how households feel and what inflation they expect; hot expectations = more Fed-hike fear.\nRed-folder results out overnight: US jobless claims 181K (very strong), Philly Fed 2.3 (weak); ECB hike, BoE hold.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "⚠️ Expiry today/tomorrow: US quarterly \"triple witching\" Fri 18 Dec NY (settles Sat 19 Dec 01:30 Sydney). Dec SPX/NDX options and ES/NQ/YM/RTY futures expire; estimated $7.6T notional, a record. Around expiry, big option positions are closed or hedged, so price often chops or gets pinned near big round-number strikes and follow-through is weaker; the effect fades after settlement. Next: Nikkei SQ Fri 8 Jan, US monthly Fri 15 Jan (outside two weeks).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Fed's Beth Hammack (Cleveland Fed): more hikes likely in 2027",
+      "value": "She expects the Fed \"will need to raise rates a few more times in 2027.\" Negative for bonds (ZN down, yields up) and a headwind for NQ/ES; supportive of the US dollar, which weighs on gold and on 6J/6E. It confirms markets are right to price a January hike (85%).",
+      "inline": false
+     },
+     {
+      "name": "Commerce Sec. Lutnick: Senate hearing on Nvidia chip smuggling",
+      "value": "He acknowledged smuggling of AI chips is happening but signalled no new crackdown that would hurt Nvidia's sales; markets read it as relief and Nvidia jumped ~12%. Positive for NQ and chip-heavy indices; it removed a policy worry rather than adding good news.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 2026-12-08 (CFTC COT, released 11 Dec). Percentile = where funds' bet sits vs the last 3 years (90+ = very crowded long, 10- = very crowded short). A crowded side is fuel for a move the other way.\nNKD · Crowded short (8th pct) · A soft BoJ plus the Wall St rally pushes against the crowd; a short squeeze up is possible if Ueda sounds gentle.\nNQ · Crowded long (91st pct) · Chip news pushes with the crowd, but Micron's after-hours drop and expiry raise the risk of a shakeout lower.\nES · Crowded long (95th pct) · Rally is with the crowd; rising yields push against it, so a long liquidation dip is the bigger risk.\n6J · Leaning long (85th pct) · A dull BoJ would push against yen longs (yen weaker); a hawkish BoJ rewards them.\nCL · Crowded short (5th pct) · Tanker attacks push against the crowd; a short squeeze higher is likely if attacks continue.\nGC · Leaning short (17th pct) · Weaker dollar pushes against shorts, but higher yields help them; squeeze risk moderate.\nSI · Crowded short (2nd pct) · Risk-on and a softer dollar push against the crowd; squeeze-prone.\nHE · Crowded short (1st pct) · No fresh hog news; extreme shorts leave room for a squeeze on any surprise.\nLE · Crowded short (5th pct) · No fresh news; squeeze risk if cattle firm.\nNG · Crowded short (0th pct) · Nat gas fell 7.4%, so news is with the crowd; record shorts can still snap back.\n\nBest setup to watch: CL, where Gulf tanker attacks are running straight into funds' most crowded short in years."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · conviction ●○○ · Neutral until the BoJ speaks; funds crowded short gives upside squeeze fuel on a soft outcome.\n⚪ NQ · conviction ●○○ · Strong chip rally, but Micron fell after hours, funds crowded long and expiry favours chop.\n⚪ ES · conviction ●○○ · Broad rally, but yields near 5% and the most crowded fund long in 3 years.\n⚪ 6J · conviction ●○○ · BoJ decides direction today; intervention risk near 161-162.\n⚪ GC · conviction ●○○ · Weaker dollar helps, rising yields hurt; funds leaning short.\n🟢 CL · conviction ●●○ · Gulf tanker attacks plus a surprise stock draw, with funds crowded short = squeeze fuel.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call and be pickier with ones against it. Neutral means let your own setups lead and keep size modest around the BoJ and expiry.",
+    "footer": {
+     "text": "Sources: Babypips, TheStreet, StockAnalysis, InvestingLive, Political.org, TipRanks, Forex Factory, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-17T23:10:29.098117+00:00"
  }
 ]
