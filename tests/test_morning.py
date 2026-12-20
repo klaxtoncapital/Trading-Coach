@@ -34,6 +34,9 @@ def test_monday_range_setup_after_hold_and_wednesday_pullback():
 
 
 def _fake(monkeypatch, found, call):
+    async def no_heavy(http, now=None):
+        return None
+    monkeypatch.setattr(morning.heavyweights, "card", no_heavy)
     async def scan(px, http, now=None):
         ds.LAST.clear()
         ds.LAST.update({"days": {}, "em": {"NKD": ds.expected_move(50000, rv20=20)}, "macro": call})
@@ -99,3 +102,14 @@ def test_friday_profile_classic_expansion():
     rows = [(100, 101, 99, 100.5), (100.5, 103, 100, 102.8), (102.8, 105, 102.5, 104.9), (104.9, 107, 104.5, 106.8)]
     days = make_days(base(10) + rows, start=date(2026, 10, 5))
     assert "classic expansion" in morning.friday_profile("NKD", days, 2.0)
+
+
+def test_heavyweights_card_sits_under_the_header(monkeypatch):
+    _fake(monkeypatch, [], CALL)
+
+    async def heavy(http, now=None):
+        return {"title": "🏋️ Heavyweights · last session", "color": 0, "description": "x"}
+    monkeypatch.setattr(morning.heavyweights, "card", heavy)
+    embeds = asyncio.run(morning.build(object(), None, datetime(2026, 10, 27, 22, 50, tzinfo=timezone.utc)))
+    assert embeds[1]["title"].startswith("🏋️ Heavyweights") and embeds[2]["title"].startswith("NKD")
+    assert len(embeds) <= 10

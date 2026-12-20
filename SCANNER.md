@@ -90,6 +90,17 @@ Forex Factory has no company earnings, so `scanner/earnings.py` adds them.
 - If Nasdaq is unreachable the log shows `Nasdaq earnings <date> failed` and
   everything else carries on without earnings.
 
+## Heavyweights card (#general morning post)
+
+Sits under the header of the morning message. For the last session it shows:
+
+- **Nikkei:** % move of the top 6 by weight and each one's contribution in index points (weight × prior close × % move), plus a read on whether the heavyweights carried the move or the rest of the market did.
+- **US chips overnight:** the SOX move, flagged when it's 1.5% or more, since Advantest and Tokyo Electron are chip-equipment names.
+- **Nasdaq top 8:** % moves and how many were up.
+- **Earnings in the next 7 days** for any of these names.
+
+Prices come from Yahoo Finance's keyless chart endpoint. Names and Nikkei weights live in `heavyweights.json`: update the weights from the Nikkei monthly factsheet. Turn the card off with `HEAVYWEIGHTS=off`.
+
 ## Guardrails (from the Oct 2026 trade-history autopsy)
 
 - **No Watch ideas 3pm-9pm Sydney** (London: 1 win in 5) and no London leaderboard.

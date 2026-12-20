@@ -1,0 +1,29 @@
+{
+  "_note": "Heavyweights card in the #general morning post. Nikkei weights come from the Nikkei 225 monthly factsheet (https://indexes.nikkei.co.jp/en/nkave/factsheet?idx=nk225); update them once a month. Nasdaq names are tracked by move only (no weights).",
+  "nikkei": {
+    "index": "^N225",
+    "weights_asof": "Nikkei factsheet, Dec 2026",
+    "stocks": [
+      {"symbol": "6857", "quote": "6857.T", "name": "Advantest", "weight": 11.88, "chips": true},
+      {"symbol": "9983", "quote": "9983.T", "name": "Fast Retailing", "weight": 9.63},
+      {"symbol": "8035", "quote": "8035.T", "name": "Tokyo Electron", "weight": 7.60, "chips": true},
+      {"symbol": "9984", "quote": "9984.T", "name": "SoftBank Group", "weight": 5.73},
+      {"symbol": "6098", "quote": "6098.T", "name": "Recruit", "weight": 3.07},
+      {"symbol": "6762", "quote": "6762.T", "name": "TDK", "weight": 2.05}
+    ]
+  },
+  "nasdaq": {
+    "index": "^NDX",
+    "stocks": [
+      {"symbol": "NVDA", "quote": "NVDA", "name": "Nvidia"},
+      {"symbol": "MSFT", "quote": "MSFT", "name": "Microsoft"},
+      {"symbol": "AAPL", "quote": "AAPL", "name": "Apple"},
+      {"symbol": "AMZN", "quote": "AMZN", "name": "Amazon"},
+      {"symbol": "GOOGL", "quote": "GOOGL", "name": "Alphabet"},
+      {"symbol": "META", "quote": "META", "name": "Meta"},
+      {"symbol": "AVGO", "quote": "AVGO", "name": "Broadcom"},
+      {"symbol": "TSLA", "quote": "TSLA", "name": "Tesla"}
+    ]
+  },
+  "chips_index": "^SOX"
+}

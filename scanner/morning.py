@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 
 import aiohttp
 
-from . import config, daily_setups as ds, four_charts as fc, gates, macro, sessions
+from . import config, daily_setups as ds, four_charts as fc, gates, heavyweights, macro, sessions
 from .metrics import Day, week_key
 
 log = logging.getLogger("scanner.morning")
@@ -301,12 +301,18 @@ async def build(px, http, now: datetime | None = None) -> list[dict]:
         fc_read, leans, conv = None, {}, "LOW"
     order, items, moves = pick_in_play(found)
     wd_name, note = day_note(now, ds.LAST.get("days", {}), ds.LAST.get("em", {}))
+    try:
+        heavy = await heavyweights.card(http, now)
+    except Exception:  # noqa: BLE001
+        log.exception("Morning post: heavyweights card failed")
+        heavy = None
+    max_cards = MAX_CARDS - (1 if heavy else 0)
     cards, overflow = [], []
     for r in order:
         m = config.MARKETS_BY_ROOT.get(r)
         if m is None:
             continue
-        if len(cards) < MAX_CARDS:
+        if len(cards) < max_cards:
             cards.append(await card(http, m, items.get(r, []), call, leans, now))
         else:
             overflow.append(_overflow_line(m, items[r]))
@@ -314,9 +320,9 @@ async def build(px, http, now: datetime | None = None) -> list[dict]:
     head = header(now, call, fc_read, leans, conv, wd_name, note, in_play, overflow, moves, scanned)
     cards[-1:] = [{**cards[-1], "footer": {"text": "Context, not signals. A setup is a reason to look: your hourly "
                                                     "model decides. OTE above the 6PM open for shorts, below for longs."}}] if cards else []
-    out = [head] + cards
+    out = [head] + ([heavy] if heavy else []) + cards
     # Stay inside Discord's 6,000-character message limit: drop the last cards into the overflow list
-    while sum(_size(e) for e in out) > CHAR_BUDGET and len(out) > 2:
+    while sum(_size(e) for e in out) > CHAR_BUDGET and len(out) > 2 + (1 if heavy else 0):
         gone = out.pop()
         r = gone["title"].split(" · ")[0]
         if r in items:
