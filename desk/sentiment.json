@@ -3213,5 +3213,89 @@
    }
   ],
   "created_at": "2026-12-21T00:09:14.119060+00:00"
+ },
+ {
+  "id": "2026-12-22-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Tue 22 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Wall Street rose for a 4th straight day and the Nikkei jumped 1.6%, but the 'safety' signals point the other way: US bond yields climbed above 5%, the dollar is near a 21-month high and gold fell. **Risk-on** means investors are buying riskier things like stocks; **risk-off** means they're running to safety (bonds, gold, the yen). Today is **mixed**: stocks are risk-on, but rising rates and a strong dollar are a warning light. It's a thin holiday week, and the big event is US PCE inflation on Thu 12:30am Sydney.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 S&P 500 +0.7%, Nasdaq +0.5%, Dow +0.5%: longest win streak since October, S&P now within 6% of its record.\n🔴 US 10-year yield up to 5.01% (from 4.98%): borrowing costs keep rising.\n🔴 Oil up: Brent +0.7% to $90.6 as Iran-linked attacks hit ships and ports near Hormuz and Saudi Arabia.\n⚪ Nvidia flat (+0.2%) under a Congress probe over chips reaching China; Senate passed a bill limiting AI chip exports.\n🔴 Gold fell about 1% as traders sold ahead of PCE.\n⚪ No red-folder US data released Monday.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The Fed (the US central bank) is **raising** interest rates to fight inflation that's still well above its 2% target: it hiked on 9 Dec to 4.00-4.25% and markets expect another hike in January. Higher rates make borrowing dearer, which slows the economy and makes stocks less attractive versus safe bonds paying 5%. Rising oil adds to inflation, which could keep the Fed hiking. So the stock rally is running uphill against rates.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Stocks are bouncing (S&P was nearly 12% below its high earlier), helped by AI names like Broadcom (+2.4%). But chip stocks are split (AMD -1.5%, Micron -0.8%) and Nvidia sits near its 2026 lows with political heat over China. Hedge funds are already **crowded long** both (more on that below), so there's less fresh buying left. With PCE coming, the honest read is: no strong edge either way.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei +1.6% Monday. The Bank of Japan (BOJ) raised its rate to 1.5% on Friday, the highest since 1995, but the yen barely reacted: USD/JPY is ~161.7, meaning the yen is weak. A weak yen helps Japan's big exporters (Toyota, Sony), which lifts the Nikkei. Watch out: around 162+ Japan's government has stepped in before (July) by buying yen ('intervention'). If it does, 6J would jump and the Nikkei could drop fast.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "**Crude** (CL): Brent $90.6, WTI ~$81.7, up from a 4-month low of ~$76 on 15 Dec as Gulf shipping attacks continue; the counter-force is forecasts of too much oil supply in 2027. **Gold** fell ~1% and is having its worst year since 2013: high yields and a strong dollar make a no-interest metal less appealing. **Silver** fell ~1.5%. Copper: no clear news.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "**Tue 11:30am** RBA minutes (Australia's central bank notes from its last meeting; hawkish tone = Aussie dollar up).\n**Wed 2:00am** US consumer confidence (how upbeat shoppers feel; weak = growth worry).\n**Thu 12:30am** US PCE inflation + final Q3 GDP: PCE is the Fed's favourite inflation gauge, so a hot number boosts January hike odds (bad for stocks, gold, bonds; good for the dollar).\nTimes from week-ahead previews; Forex Factory was unreachable this run.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "None in the next two weeks. December's big US triple witching was Fri 18 Dec and Nikkei SQ was Fri 11 Dec. Next up: Nikkei Jan SQ Fri 8 Jan (last trade Thu 7 Jan) and US monthly options Fri 15 Jan (Sat 16 Jan Sydney).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Trump on Iran: 'about to win the war'",
+      "value": "On Truth Social Sunday/Monday (US time) Trump said Iran is \"desperate to surrender, or make a deal\" and \"Iran will never have a Nuclear Weapon!!!\" **Why it matters:** if a deal looks closer, attacks on Gulf shipping could ease and oil (CL) could fall back, a mild positive for stocks and bonds. If talks fail and fighting escalates, oil jumps and gold gets safe-haven buying. So far it's words only, no deal.",
+      "inline": false
+     },
+     {
+      "name": "Fed tone: more hikes next year",
+      "value": "No Fed official spoke Monday, but after the 9 Dec hike many officials expect at least two more increases in 2027, and markets price a January hike. **Why it matters:** this is the main headwind for NQ/ES and gold and the main support for the dollar (bearish 6E, 6B, 6J). Wednesday's PCE is the next test.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 2026-12-08 (CFTC COT; 'pct' = where today's position sits versus the last 3 years, 100 = most long ever). A crowded side means many already hold the trade, so surprises can trigger a **squeeze** (forced exits that push price the other way).\n\n**NKD** · Crowded short (8th pct) · Strong Nikkei and weak yen push against the crowd; a short squeeze higher is plausible.\n**NQ** · Crowded long (91st pct) · Rising yields and chip-politics push against the crowd; a hot PCE could shake longs out.\n**ES** · Crowded long (95th pct) · Rally is with the crowd, but 5% yields mean little new buying; downside flush risk on bad news.\n**6J** · Leaning long (85th pct) · Rate gap keeps hurting the yen, against these longs; only Japanese intervention would bail them out.\n**CL** · Crowded short (5th pct) · Gulf attacks push against the crowd; squeeze higher is likely if attacks continue.\n**GC** · Leaning short (17th pct) · Yields and dollar push with the crowd; a soft PCE could spark a short-covering bounce.\n**SI** · Crowded short (2nd pct) · Selling continues with the crowd, but positioning is extreme: squeeze risk on any gold bounce.\n**HE** · Crowded short (1st pct) · No hog news today; record shorts leave room for a sharp bounce.\n**NG** · Crowded short (0th pct) · Most short in 3 years; cold weather headlines could squeeze it.\n**LE** · Crowded short (5th pct) · No news driver; just note the squeeze fuel.",
+    "fields": [
+     {
+      "name": "Best setup to watch",
+      "value": "Crude oil: funds are near their most short in 3 years while Gulf attacks keep pushing price up, so further shipping headlines could force them to buy back.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "🟢 **NKD** · conviction ●●○ · Nikkei up, weak yen helps exporters, and crowded fund shorts add squeeze fuel.\n⚪ **NQ** · conviction ●○○ · Bounce vs 5% yields, chip politics and crowded longs: no edge before PCE.\n⚪ **ES** · conviction ●○○ · Four-day rally, but a hiking Fed and crowded fund longs cap it.\n🔴 **6J** · conviction ●○○ · Rate gap keeps the yen weak; Japan intervention risk keeps this a lean.\n🔴 **GC** · conviction ●○○ · High yields and a strong dollar weigh; funds already short, so a lean only.\n🟢 **CL** · conviction ●○○ · Gulf attacks plus very crowded fund shorts; surplus outlook caps it.\n\nUse this as a filter, not an entry signal: favour your own setups that agree with a conviction 2-3 call (today only NKD long), and be pickier with trades against it. Everything else is a lean or neutral, so let your own levels lead, and expect PCE (Thu 12:30am) to reset the picture.",
+    "footer": {
+     "text": "Sources: AP, StocksandNews, DailyForex, BabyPips, FXNX, Al Jazeera, Stocktwits, GoldStock Canada, Bloomberg Law, Kadoa/Truth Social, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-21T23:26:36.937364+00:00"
  }
 ]
