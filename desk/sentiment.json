@@ -3136,5 +3136,82 @@
    }
   ],
   "created_at": "2026-12-17T23:10:37.003077+00:00"
+ },
+ {
+  "id": "2026-12-21-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Mon 21 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Stocks finished last week on a high: the S&P 500 rose 3.3% and the Nasdaq 5.5% as chip stocks bounced hard. But the background is tighter money: the US Federal Reserve (the Fed, America's central bank) is RAISING rates, the 10-year Treasury yield (what the US government pays to borrow for 10 years) sits near 5%, and the US dollar keeps climbing. \"Risk-on\" means investors buy riskier things like stocks; \"risk-off\" means they hide in cash and safe assets. Today is mixed: risk appetite is there, but rising rates keep a lid on it. It's Christmas week, so volume will be thin and moves can be jumpy.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 Fri: S&P +1.5%, Nasdaq +1.9%, Dow +1.2%; US consumer mood beat forecasts (56.4 vs 55.7).\n🔴 Micron -6% on a softer-than-hoped outlook, a dent in the AI-chip story.\n🔴 NY Fed's Williams: rates likely need to go \"somewhat higher\"; Cleveland's Hammack also flagged more hikes.\n⚪ Bank of Japan hiked to 1.50% (highest since 1995) but the yen weakened again after.\n🟢 Oil +4.5% on the week to ~$81 on Middle East attacks.\n🔴 Gold -1.8% Fri on hawkish Fed talk.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The US economy is running hot enough that the Fed thinks interest rates must rise to keep inflation down. It hiked on 9 Dec and markets price roughly an 80% chance of another hike in January. Higher rates make borrowing dearer for firms and households, which usually slows growth and makes stocks (especially pricey tech) less attractive versus safe bonds. Japan is also tightening, but much more slowly, so the gap between US and Japanese rates stays wide.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Last week chip stocks had a huge bounce (chip index +11%) and the Nasdaq climbed out of a \"correction\" (a 10%+ drop from its high). Fear gauge VIX fell to its lowest since early Nov. Against that: yields near 5% and a hiking Fed, plus hedge funds already heavily long, so a lot of good news is priced in. Thursday's PCE inflation number is the big test this week.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "The BOJ hiked 0.25% to 1.50% on a 7-2 vote and said more hikes are coming, but gave no timing. The yen briefly firmed then fell back: USD/JPY is ~161.5 (6J down = yen weaker). A weak yen helps big Japanese exporters (Toyota, Sony), which supports the Nikkei, and the Nikkei gained ~5% last week alongside US tech. Watch for Japan's Finance Ministry stepping in to buy yen (\"intervention\") near 160-162: that can move 6J and NKD fast.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: WTI ~$81, up 4.5% last week on attacks in the Middle East, but forecasts of an oil surplus in 2027 cap rallies. Gold: ~$3,650-3,700, down 1.8% Fri; a hawkish Fed and strong dollar hurt gold because it pays no interest and is priced in dollars. It's far below its record near $5,600. Silver: funds near record short (2nd pct), so prone to sharp short-covering bounces. Copper: no clear driver.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "• China loan prime rates (time tbc, usually midday Sydney): China's benchmark lending rates, expected on hold; a surprise cut would lift Asia risk and copper.\n• Eurozone consumer confidence (tonight): how upbeat European shoppers are; moves 6E a little.\n• Tue ~11:30am RBA minutes: notes from Australia's last rate meeting; hints of a hike would lift 6A.\n• Thu 12:30am US PCE: the Fed's favourite inflation gauge. Big one.\nForex Factory feed was unreachable, so times are from previews.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "None in the next two weeks. The big US quarterly expiry (\"triple witching\") was last Friday 18 Dec, the largest on record, so its pinning effect has now faded. Next: Nikkei January SQ Fri 8 Jan (last trading day Thu 7 Jan) and US January monthly options Sat 16 Jan Sydney.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "NY Fed President John Williams: rates need to go \"somewhat higher\"",
+      "value": "Williams is one of the Fed's most senior voices. He told CNBC Friday that AI investment is creating demand before new supply arrives, which pushes up the \"neutral\" interest rate (the rate that neither speeds up nor slows the economy). Translation: more hikes. 🔴 Negative for bonds (ZN), gold and rate-sensitive stocks (NQ, RTY); 🟢 positive for the US dollar, so negative for 6E, 6A and 6J.",
+      "inline": false
+     },
+     {
+      "name": "BOJ Governor Ueda: will keep raising rates, no timetable",
+      "value": "After hiking to 1.50%, Ueda said further hikes are coming but decided meeting by meeting, and noted the yen's moves now affect prices more than before. Markets heard \"slow and gradual\", so the yen weakened. ⚪ Mild for NKD (weak yen helps exporters); 🔴 for 6J unless Tokyo intervenes.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 8 Dec (the 15 Dec report wasn't in the feed yet). Percentile = where funds sit vs the last 3 years: 90th+ = very crowded long, 10th or below = very crowded short. A crowded side is fuel for a squeeze the other way.\n**NKD** · Crowded short (8th pct) · US tech strength and a weak yen push AGAINST the crowd, so a short squeeze higher is the likely risk.\n**NQ** · Crowded long (91th pct) · Chip rally is WITH the crowd, but hawkish Fed and Micron's miss could trigger a long unwind; squeeze lower possible.\n**ES** · Crowded long (95th pct) · Most crowded long here; good news is priced, so a hot PCE could shake longs out.\n**6J** · Leaning long (85th pct) · Funds bet on a stronger yen but the yen keeps falling after the BOJ, news goes against them; more yen downside unless intervention.\n**CL** · Crowded short (5th pct) · Middle East attacks push against the shorts; short-covering bounce likely if supply fears flare.\n**GC** · Leaning short (17th pct) · Hawkish Fed news is WITH the shorts, but they're already big; a soft PCE could spark a squeeze up.\n**SI** · Crowded short (2th pct) · Near-record short; any dollar dip could set off a sharp squeeze higher.\n**HE** · Crowded short (1th pct) · Record-level short in hogs; no fresh news today, but squeeze risk is high on any surprise.\n**NG** · Crowded short (0th pct) · Most short in 3 years; winter cold headlines could squeeze it violently.\n**LE** · Crowded short (5th pct) · Funds unusually light in cattle; no news push either way today.\n**Best setup to watch:** NKD, where funds are crowded short while US tech and the weak yen push the Nikkei up: the cleanest positioning-plus-news squeeze setup today."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "🟢 **NKD** · conviction ●●○ · US tech rally and a weak yen support exporters; funds crowded short = squeeze fuel.\n⚪ **NQ** · conviction ●○○ · Strong chip week vs a hiking Fed, ~5% yields and funds crowded long. Wait for PCE.\n⚪ **ES** · conviction ●○○ · Same tug-of-war; funds at the 95th pct long, so upside is crowded.\n🔴 **6J** · conviction ●○○ · Yen fell back after the BOJ hike; US-Japan rate gap stays wide. Intervention risk near 160-162.\n🔴 **GC** · conviction ●○○ · Hawkish Fed + firm dollar weigh, but funds already lean short, so keep it light.\n🟢 **CL** · conviction ●○○ · Middle East attacks + funds crowded short; surplus forecasts cap it.\n\nUse this as a filter, not an entry signal: favour your own setups that agree with a conviction 2-3 call (today only NKD), and be pickier with setups against it. Neutral means let your chart decide and keep size modest, especially into Thursday's PCE.",
+    "footer": {
+     "text": "Sources: Xinhua/The Star, Finviz, TheStreet, Babypips, FXNX, Newsquawk, TradingEconomics, FXStreet, CFTC COT, Klaxton Desk Brief. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-21T00:09:14.119060+00:00"
  }
 ]
