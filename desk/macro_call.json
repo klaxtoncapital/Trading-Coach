@@ -1,103 +1,102 @@
 {
- "generated_at": "2026-12-18T10:09:53+11:00",
- "trading_day": "2026-12-18",
- "summary": "Wall St ripped Thursday (S&P +3.2%, Nasdaq-100 +4.4%) on a record two-day chip rebound, but yields rose toward 5% on Fed-hike bets and Micron fell ~5% after hours. Oil jumped on Gulf tanker attacks; the BoJ decides today and US quarterly options expire tonight.",
+ "generated_at": "2026-12-21T11:08:31+11:00",
+ "trading_day": "2026-12-21",
+ "summary": "US stocks closed last week strongly (Fri S&P +1.5%, Nasdaq +1.9%; week S&P +3.3%, Nasdaq +5.5%) on a chip rebound, but the Fed is hiking (Williams: rates 'somewhat higher'), the 10-year sits near 5% and the dollar keeps grinding up. The BOJ hiked to 1.50% Friday yet USD/JPY bounced back above 161; holiday-thin week with US PCE Thursday 12:30am Sydney.",
  "events_next_24h": [
-  "Fri ~14:00 JPY BOJ rate decision (hike to 1.50% expected)",
-  "Fri 17:30 JPY BOJ press conference (Ueda)",
-  "Sat 02:00 USD UoM consumer sentiment & inflation expectations (revised)",
-  "Fri US quarterly triple witching: Dec SPX/NDX options and ES/NQ/YM/RTY futures settle at Fri NY open (Sat 01:30 Sydney)"
+  "Mon (time tbc) CNY China loan prime rates, hold at 3.00%/3.50% expected",
+  "Mon (evening, time tbc) EUR Eurozone flash consumer confidence; ECB's Lane speaks",
+  "Tue 11:30am (usual time) AUD RBA minutes",
+  "Note: Forex Factory feed was unreachable this run, so times are from week-ahead previews and are unconfirmed"
  ],
  "tier1_next_14d": [
-  "BOJ rate decision · Fri, 18 Dec, ~14:00",
-  "US PCE inflation (Nov) · Thu, 24 Dec, 00:30"
+  "US PCE inflation (Nov) · Thu, 24 Dec, 12:30am",
+  "FOMC minutes (8-9 Dec meeting) · Thu, 31 Dec, 6:00am"
  ],
- "expiries_next_14d": [
-  "US quarterly triple witching (Dec SPX/NDX options, ES/NQ/YM/RTY futures) · Fri, 18 Dec (settles Sat 19 Dec 01:30 Sydney)"
- ],
+ "expiries_next_14d": [],
  "markets": {
   "ES": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Huge chip-led rally, but yields near 5% on Jan Fed-hike bets, Micron down after hours, funds crowded long (95th pct) and triple witching tonight.",
-   "risk": "A clean hold of Thursday's gains through expiry would tilt it bullish."
+   "why": "Strong week and lower VIX, but a hiking Fed, 10-year near 5% and funds crowded long (95th pct, 8 Dec) cap the upside.",
+   "risk": "A soft PCE Thursday that cuts January hike odds would tilt it bullish."
   },
   "NQ": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Semis had their best two days since 2002, but Micron slid ~5% after hours, funds are crowded long (91st pct) and expiry can pin price.",
-   "risk": "Chips extending gains despite Micron would flip it bullish."
+   "why": "Semis led a 5.5% week and Nasdaq left correction, but Micron fell 6% on guidance, yields near 5% and funds crowded long (91st pct).",
+   "risk": "Chips extending gains into holiday trade with yields easing would tilt it bullish."
   },
   "YM": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Dow +2.2% after a five-day losing run, but rising yields and the Fed hiking path cap follow-through; expiry today.",
-   "risk": "A second strong day above Thursday's high would tilt bullish."
+   "why": "Dow +1.2% Friday on better consumer sentiment, but the same hawkish-Fed, high-yield backdrop limits conviction; no COT read.",
+   "risk": "A break lower in yields after PCE would favour longs."
   },
   "RTY": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Small caps +2.3% but lagged; 2-year yield +11bp to 4.82% hurts rate-sensitive small firms.",
-   "risk": "Yields easing back would favour a bullish lean."
+   "why": "Small caps lagged Friday (+0.7%) as near-5% yields and Fed hikes weigh on rate-sensitive firms, but broad risk appetite held up.",
+   "risk": "A further yield rise would turn it bearish."
   },
   "NKD": {
-   "bias": "neutral",
-   "conviction": 1,
-   "why": "BoJ decides today (hike expected); Wall St rally is supportive and funds are crowded short (8th pct), but the event can flip it.",
-   "risk": "A dovish BoJ hike with weak yen would tilt bullish; a hawkish surprise bearish."
+   "bias": "bullish",
+   "conviction": 2,
+   "why": "US tech rally, a weak yen that helps exporters and a digested BOJ hike back the Nikkei; funds crowded short (8th pct) add squeeze fuel.",
+   "risk": "A sharp yen jump on intervention or a US tech reversal would flip it."
   },
   "6J": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "BoJ hike is mostly priced; USD/JPY ~161.5 near intervention zone while US yields rise, so the decision decides direction.",
-   "risk": "Hawkish Ueda guidance or intervention would send 6J up sharply."
+   "why": "Yen fell back above 161 per dollar after the BOJ hike as Fed hikes keep the rate gap wide; funds lean long (85th pct), fuel for more downside.",
+   "risk": "Japan MOF intervention near 160-162 would send the yen sharply higher."
   },
   "6E": {
-   "bias": "bullish",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "ECB hiked to 2.75% and raised inflation forecasts; EUR/USD +0.55% as the dollar slipped from a 21-month high.",
-   "risk": "Hot US data lifting Fed-hike bets would revive the dollar."
+   "why": "Euro on track for a ninth weekly loss as the Fed hikes and the dollar keeps rising; no COT read.",
+   "risk": "A soft US PCE that cuts January hike odds would lift the euro."
   },
   "6B": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "BoE held at 4.00% vs a hike forecast (5-4 vote); cable hit a 20-month low then recovered, signals conflict.",
-   "risk": "A clear break below Thursday's low would turn it bearish."
+   "why": "Broad dollar strength weighs, but no fresh UK driver until Tuesday's final GDP; no COT read.",
+   "risk": "Strong dollar follow-through after PCE would make it bearish."
   },
   "6A": {
-   "bias": "bullish",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "Aussie was the best major (+1%) on risk-on stocks and copper +3.6%.",
-   "risk": "A risk-off reversal in equities would flip it."
+   "why": "Aussie hit its lowest since June 2025 as the US dollar rallies on Fed hikes; RBA on hold at 4.85%.",
+   "risk": "Hawkish RBA minutes Tuesday or a soft US PCE would lift it."
   },
   "ZN": {
    "bias": "bearish",
-   "conviction": 2,
-   "why": "Yields rose 9bp to ~4.99% as Fed-hike odds hit 85%, claims hit a 1969 low and Hammack wants more 2027 hikes.",
-   "risk": "A soft PCE next week or a growth scare (GDPNow 1.5%) would rally bonds."
+   "conviction": 1,
+   "why": "10-year yield near 4.98% with Fed officials backing more hikes and a January hike mostly priced; bonds keep sliding.",
+   "risk": "A soft PCE Thursday could spark a sharp bond rally."
   },
   "GC": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "Gold bounced on a weaker dollar and short-covering (funds leaning short, 17th pct), but Fed hikes and ~5% yields are a headwind.",
-   "risk": "A deeper dollar slide or Gulf escalation would tilt bullish."
+   "why": "Gold fell ~1.8% Friday on hawkish Fed talk and a firm dollar, far below its record; but funds already lean short (17th pct).",
+   "risk": "A dovish PCE surprise or dollar drop could squeeze shorts higher."
   },
   "CL": {
    "bias": "bullish",
-   "conviction": 2,
-   "why": "Attacks on at least five Gulf tankers and a surprise EIA draw lifted WTI ~3-4%; funds crowded short (5th pct) add squeeze fuel.",
-   "risk": "Calmer Hormuz shipping and 2027 glut talk would cap it."
+   "conviction": 1,
+   "why": "WTI rose 4.5% last week to ~$81 on Middle East attacks while funds are crowded short (5th pct), but 2027 surplus forecasts cap it.",
+   "risk": "Ceasefire or Gulf supply-surge headlines would flip it lower."
   }
  },
  "sources": [
-  "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
-  "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002",
-  "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
-  "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/",
-  "https://political.org/2026/12/15/bank-of-japan-poised-to-lift-rates-to-31-year-high-on-friday-and-signal-more-hikes-in-2027/",
-  "https://aroundprague.cz/en/news/us/why-is-oil-up-today-wti-jumps-2-78-to-80-52-as-tanker-attacks-hit-persian-gulf",
-  "https://tipranks.com/news/stocks-surge-while-investors-wait-for-micron-earnings-and-jobless-claims-fall",
-  "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
+  "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session",
+  "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins",
+  "https://pro.thestreet.com/stock-market-today/williams-says-somewhat-higher-rates-needed-as-ai-delivers-the-demand-before-the-supply",
+  "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
+  "https://fxnx.com/en/blog/boj-december-decision-recap-what-announced-how-yen-moved",
+  "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+  "https://tradingeconomics.com/articles/12182026183700.htm",
+  "https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934",
+  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json",
+  "https://claude.ai/artifact/UqfJKoKWqabXyY2EqUBmsJ"
  ]
 }
