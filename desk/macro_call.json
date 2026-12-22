@@ -1,102 +1,106 @@
 {
- "generated_at": "2026-12-22T10:25:55+11:00",
- "trading_day": "2026-12-22",
- "summary": "US stocks rose a 4th day (S&P +0.7%, Nasdaq +0.5%) and Nikkei gained 1.6% Monday, but the 10-year climbed to 5.01%, the dollar sits near a 21-month high and Brent rose to $90.6 on Gulf shipping attacks. Gold slid ahead of Wednesday's US PCE inflation (Thu 12:30am Sydney); thin holiday week.",
+ "generated_at": "2026-12-23T10:42:16+11:00",
+ "trading_day": "2026-12-23",
+ "summary": "Chip stocks fell hard Tuesday (SOX -4.6%, Nasdaq -1.1%, S&P -0.4%) after Congress sent Trump a China AI-chip export bill and Beijing threatened countermeasures; oil jumped 3% on Hormuz tanker attacks. US PCE inflation and GDP land Thu 00:30 Sydney, so most markets are neutral until then.",
  "events_next_24h": [
-  "Tue 11:30am AUD RBA meeting minutes (usual time, unconfirmed)",
-  "Wed 2:00am USD Conference Board consumer confidence (Dec)",
-  "Note: Forex Factory feed unreachable this run; times from week-ahead previews. US PCE + final Q3 GDP follow Thu 12:30am Sydney"
+  "Wed (time tbc) JPY BOJ minutes (October meeting)",
+  "Thu 00:30 USD Core PCE / PCE (Nov), GDP Q3 third estimate, durable goods (Nov), jobless claims",
+  "Thu 02:00 USD New home sales (Nov)",
+  "Thu (time tbc) JPY BOJ Governor Ueda speaks",
+  "Note: Forex Factory feed and dashboard calendar file unreadable this run; times from ZeroHedge/Goldman/DB week-ahead and StockTitan (BEA schedule)"
  ],
  "tier1_next_14d": [
-  "US PCE inflation (Nov) · Thu, 24 Dec, 12:30am",
-  "FOMC minutes (8-9 Dec meeting) · Thu, 31 Dec, 6:00am"
+  "US PCE (Nov) · Thu 24 Dec, 00:30"
  ],
  "expiries_next_14d": [],
  "markets": {
   "ES": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Four-day win streak, but a hiking Fed, 10-year above 5% and funds crowded long (95th pct) cap upside into PCE.",
-   "risk": "A soft PCE Wednesday cutting January hike odds would tilt it bullish."
+   "why": "Chip-export bill sank chips (SOX -4.6%) but most S&P stocks rose; funds crowded long (95th pct) and PCE inflation is due within 24h.",
+   "risk": "A hot or cool PCE print sets the next leg."
   },
   "NQ": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Broadcom up but AMD/Micron down; Nvidia faces a Congress probe and Senate chip-curb bill; funds crowded long (91st pct).",
-   "risk": "Chips breaking higher with falling yields, or a hot PCE knocking tech."
+   "why": "Leans bearish: Congress's China chip-export bill hit Nvidia, Cadence and SOX -4.6%, funds crowded long (91st pct); but PCE in <24h could flip it.",
+   "risk": "Trump vetoing or sitting on the bill, or a soft PCE, would revive tech."
   },
   "YM": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Dow +0.5% with the market, but 5% yields and a hiking Fed weigh; no clear edge before PCE.",
-   "risk": "A decisive PCE surprise either way."
+   "why": "Dow flat (-0.04%) as chips sold off and other sectors held; no COT read for YM and PCE inflation is due within 24h.",
+   "risk": "PCE surprise either way."
   },
   "RTY": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Small caps lagged the rally and are the most hurt by 5% yields and Fed hikes, but broad risk appetite is firm.",
-   "risk": "Yields dropping sharply after PCE would favour a small-cap pop."
+   "why": "Russell -0.7% with 10y yields at 5.02% and consumer confidence slumping to 92.2; no COT read and PCE is due within 24h.",
+   "risk": "A cool PCE that eases Fed-hike fears would help small caps."
   },
   "NKD": {
-   "bias": "bullish",
-   "conviction": 2,
-   "why": "Nikkei +1.6% Monday, weak yen near 161-162 lifts exporters, and funds are crowded short (8th pct) so squeezes favour upside.",
-   "risk": "Japan intervening to strengthen the yen, or a US tech sell-off."
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Chip-export curbs hit Tokyo Electron and Advantest (Nikkei -0.7% Tue, SOX -4.6% overnight), but funds are crowded short (8th pct) and PCE/Ueda are close.",
+   "risk": "China retaliation news would push lower; a short squeeze could push higher."
   },
   "6E": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Euro near a 21-month low as the dollar rides Fed hikes and 5% yields; the ECB hike was fully priced and gave no lift.",
-   "risk": "A soft US PCE that knocks the dollar back."
+   "why": "Dollar index near 106 after eight straight weekly gains while the ECB is also hiking; no COT read and US PCE is due within 24h.",
+   "risk": "PCE surprise moves the dollar."
   },
   "6J": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "US-Japan rate gap still drives the yen down despite the BOJ hike to 1.5%; USD/JPY ~161.7. Intervention risk keeps this a lean.",
-   "risk": "Japan intervention near 162+ could spike the yen up fast."
+   "why": "USD/JPY ~161.6 near Tokyo's intervention zone after a BOJ hike to 1.5% failed to lift the yen; funds lean long yen (85th pct); PCE and Ueda due.",
+   "risk": "Intervention or a hawkish Ueda would lift 6J sharply."
   },
   "6B": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Pound near an 18-month low; BoE held at 4.00% while the Fed hikes, and the dollar is on 8 straight weekly gains.",
-   "risk": "A dovish US PCE or hawkish BoE comments."
+   "why": "Dollar strength vs a BoE on hold leans against sterling, but no COT read and PCE is due within 24h.",
+   "risk": "PCE surprise moves the dollar."
   },
   "6A": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Firm stocks help the Aussie but a strong dollar and rising US yields hurt; RBA minutes today, no clear edge.",
-   "risk": "Hawkish RBA minutes, or a big risk-off swing."
+   "why": "Risk tone mixed (chips down, oil up) and the dollar is strong; no COT read and US PCE is due within 24h.",
+   "risk": "A risk-off chip/China escalation would weigh on the Aussie."
   },
   "ZN": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "10-year yield rose to 5.01% (bond prices down) with the Fed hiking and a January hike priced; oil up adds inflation worry.",
-   "risk": "A soft PCE Wednesday would rally bonds."
+   "why": "10y yield at 5.02% unchanged with the Fed priced ~85% for a January hike; PCE inflation within 24h decides the next move.",
+   "risk": "Hot PCE pushes yields up (ZN down); cool PCE the opposite."
   },
   "GC": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Gold fell ~1% Monday into PCE as 5% yields and a strong dollar bite; funds already lean short (17th pct), so a lean only.",
-   "risk": "Soft PCE or a Middle East flare-up driving safe-haven buying."
+   "why": "Gold slipped to ~$3,610 on a strong dollar and Fed-hike pricing; funds lean short (17th pct) and PCE is due within 24h.",
+   "risk": "A cool PCE or dollar drop would lift gold."
   },
   "CL": {
    "bias": "bullish",
    "conviction": 1,
-   "why": "Brent up to $90.6 on attacks on Gulf shipping and ports; funds crowded short (5th pct) is squeeze fuel, but surplus outlook caps it.",
-   "risk": "An Iran deal (Trump says Iran wants one) or Gulf flows normalising."
+   "why": "Tanker attacks near Hormuz lifted WTI 3.3% to ~$84 and funds are crowded short (5th pct), squeeze fuel; a 2027 glut outlook keeps it a lean.",
+   "risk": "Calm in Hormuz or glut headlines would cap it."
   }
  },
  "sources": [
-  "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
-  "https://stocksandnews.com/market-update/2026/12/21/mon-dec-21-2026/",
-  "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
-  "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
-  "https://fxnx.com/en/blog/boj-december-decision-recap-what-announced-how-yen-moved",
-  "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention",
-  "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2",
-  "https://goldstockcanada.com/news/post-market-summary-for-precious-metals-december-21-2026-3506",
-  "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks",
-  "https://www.kadoa.com/potus/truth",
+  "https://stocktitan.net/articles/stock-market-today-live-december-22-2026",
+  "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+  "https://pro.thestreet.com/stock-market-today/2026-12-22",
+  "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226",
+  "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+  "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china",
+  "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods",
+  "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
+  "https://www.fxstreet.com/news/japans-katayama-vows-action-against-excessive-yen-moves-after-us-talks-202612040139",
+  "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks/",
+  "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u",
+  "https://gsiexchange.com/a-strong-dollar-keeps-gold-under-pressure-even-with-a-chip/",
+  "https://gsmglobalnews.com/article/d20261209-trumpwatch-fedresp1.html",
   "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
  ]
 }
