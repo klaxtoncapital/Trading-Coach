@@ -3297,5 +3297,66 @@
    }
   ],
   "created_at": "2026-12-21T23:26:36.937364+00:00"
+ },
+ {
+  "id": "2026-12-23-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Wed 23 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Overnight the US stock market was split: computer-chip stocks were hammered after Congress sent Trump a bill banning sales of the most powerful AI chips to China, but most other stocks actually rose. Oil jumped on new tanker attacks near the Strait of Hormuz. \"Risk-on\" means investors are happy to buy riskier things like stocks; \"risk-off\" means they hide in safe things like bonds, the dollar or gold. Today is 🟡 mixed: chips are risk-off, the rest is calm, and everyone is waiting for tonight's US inflation report (PCE, Thu 00:30 Sydney).",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Chip stocks crushed: the Philly Semiconductor index (SOX, a basket of chip makers) fell 4.6%; Nvidia -4.6%, Cadence -13.9%, Synopsys -10.7%.\n🔴 Nasdaq -1.1%, S&P 500 -0.4%, Russell 2000 -0.7%; Dow flat (-0.04%).\n🔴 China's Commerce Ministry promised \"countermeasures\" if the US goes ahead with the chip bill.\n🔴 US consumer confidence slumped to 92.2 (expected 101.5).\n⚪ Oil +3.3% (WTI ~$84) on Hormuz tanker attacks.\n⚪ Asia Tue: Nikkei -0.7%, Korea's Kospi -2.2%.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The US is in a rate-HIKING cycle: the Fed (US central bank) raised rates on 9 Dec to 4.00-4.25%, and markets price ~85% odds of another hike in January. The 10-year Treasury yield (the interest rate on 10-year US government loans, which sets borrowing costs everywhere) sits near 5.02%. Higher rates hurt richly valued tech stocks most. Tonight's PCE is the Fed's favourite inflation gauge: forecast core +0.2% m/m, 3.3% y/y. Hotter = more hikes (bad for stocks); cooler = relief.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "NQ took the hit because chip and chip-design companies are a big slice of the Nasdaq-100. The bill has passed Congress but isn't law until Trump signs it; the White House hasn't said what he'll do, and it could even die unsigned (a \"pocket veto\") because Congress ends 3 Jan. The S&P held up better because 8 of 11 sectors rose. Funds are crowded long both (lots of money already bet on up), so bad news can trigger extra selling. Thin holiday trading: US stocks close early Thu (1pm NY = 5am Fri Sydney), shut Fri.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Japan's chip-equipment giants Tokyo Electron and Advantest fell 3%+ on Tuesday on the China chip news, and US chips fell again overnight, so NKD has the same headwind. 6J: USD/JPY is ~161.6 (one dollar buys 161.6 yen, a very weak yen). Japan's finance minister Katayama has warned of \"decisive action\", meaning Tokyo could step in and buy yen (\"intervention\"), which makes 6J jump fast. The BOJ (Japan's central bank) hiked to 1.5% last week; Ueda speaks Thursday.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: WTI +3.3% to ~$84.3, Brent ~$91, on ship attacks near Hormuz (the narrow channel ~20% of world oil passes through). Banks and the IEA still expect a supply glut (too much oil) in 2027, which caps rallies. Gold -0.6% to ~$3,610 and silver ~$41.9: a strong dollar and rising rates make metals (which pay no interest) less attractive. Copper: no fresh news found.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "• Wed (time tbc) BOJ minutes from the October meeting: notes of the bank's debate; hints on more hikes move the yen.\n• Thu 00:30 US PCE inflation, Q3 GDP (economic growth, 3rd estimate, ~4.3% expected), durable goods (orders for long-lasting goods) and jobless claims: the big one tonight, moves everything.\n• Thu 02:00 US new home sales.\n• Thu (time tbc) BOJ Governor Ueda speaks: any hike hint lifts the yen.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "None in the next two weeks. The next ones: Nikkei January SQ (settlement) Fri 8 Jan (last trading day Thu 7 Jan), and US January monthly index options Fri 15 Jan (Sat 16 Jan Sydney).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 2026-12-08 (CFTC COT report; the holiday delays newer ones). \"pct\" = where funds' bet sits vs the last 3 years; 90+ = very crowded long, 10 or less = very crowded short. A crowded side is fuel for a sharp move the other way.\n\n**NKD** · Crowded short (8th pct) · Chip-export news pushes with the crowd (down), but with so many shorts any good news could spark a squeeze higher.\n**NQ** · Crowded long (91th pct) · Today's chip news pushes against the crowd, so longs may keep bailing; a squeeze lower is the bigger risk.\n**ES** · Crowded long (95th pct) · Mild pressure against the crowd; a hot PCE tonight could make crowded longs sell.\n**6J** · Leaning long (85th pct) · News is mixed: the yen is still weak, but intervention talk supports the crowd; a sudden jump up is possible.\n**CL** · Crowded short (5th pct) · Hormuz attacks push against the crowd, so a short squeeze higher is likely if attacks continue.\n**GC** · Leaning short (17th pct) · Strong dollar pushes with the crowd; a cool PCE could squeeze it higher.\n**SI** · Crowded short (2th pct) · Same as gold; very crowded, so a squeeze higher on any dollar drop is likely.\n**HE** · Crowded short (1th pct) · No hog news overnight; extreme shorts mean squeeze risk higher.\n**NG** · Crowded short (0th pct) · No news found; record-crowded shorts, squeeze risk higher.\n**LE** · Crowded short (5th pct) · No news found; squeeze risk higher.\n\n**Best setup to watch:** CL: funds are near-record short (5th pct) while Hormuz tanker attacks keep hitting, the classic recipe for a short squeeze higher."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ **NKD** · conviction ●○○ · Chip curbs hurt Japan's chip names, but funds are already crowded short and PCE/Ueda are close; neutral.\n⚪ **NQ** · conviction ●○○ · Leans bearish (chip bill, crowded longs at 91st pct) but tonight's PCE could flip it; neutral.\n⚪ **ES** · conviction ●○○ · Most stocks rose, chips fell, funds crowded long; wait for PCE; neutral.\n⚪ **6J** · conviction ●○○ · Yen weak near intervention zone, funds lean long; PCE and Ueda due; neutral.\n⚪ **GC** · conviction ●○○ · Strong dollar and Fed-hike pricing weigh, funds lean short; PCE due; neutral.\n🟢 **CL** · conviction ●○○ · Hormuz attacks plus near-record fund shorts (5th pct) = squeeze fuel; glut outlook keeps it a lean.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call and be pickier against it. Today almost everything is neutral because tonight's PCE inflation report could flip the picture, so let your own levels and price action lead.",
+    "footer": {
+     "text": "Sources: StockTitan, Company Chronicle, TheStreet, AP, Quartz, TechTimes, ZeroHedge/Goldman, Babypips, FXStreet, Bloomberg/Energy Connects, GSI, CFTC COT. Trump Truth Social and Forex Factory feeds were unreadable this run. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-22T23:42:57.272213+00:00"
  }
 ]
