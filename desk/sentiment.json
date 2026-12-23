@@ -3358,5 +3358,92 @@
    }
   ],
   "created_at": "2026-12-22T23:42:57.272213+00:00"
+ },
+ {
+  "id": "2026-12-24-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Thu 24 Dec · 🟢 Risk-on",
+    "color": 2059090,
+    "description": "Wall Street rallied into Christmas: the Dow closed above 50,000 for the first time and the Nasdaq led (+1.1%), even though inflation came in hotter than expected. \"Risk-on\" means investors are happy to buy riskier things (stocks, tech, the Aussie) and less keen on safe havens (bonds, gold, yen). Today that mood is real but fragile: the Fed is still raising rates, and trading is holiday-thin (US closes early today, shut Friday), so moves can be jumpy and follow-through weak.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 S&P +0.8%, Dow 50,106 (record first close above 50k), Nasdaq +1.1%; Nvidia +4%, Anthropic +11%\n🔴 Core PCE (the Fed's favourite inflation gauge, excluding food & energy) rose to 3.4% y/y, above 3.3% forecast, highest since 2023\n🟢 Oil −3.6% after Trump said no immediate new military action against Iran\n🟢 US–China trade truce extended six months to 10 July\n⚪ Trump pushed back on a chip export-control bill, warning it could start a trade war\n🔴 New home sales fell 11% to the lowest since 2022",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "Growth is strong (Q3 GDP 4.3% annualised) but inflation is sticky and creeping up, so the Fed is in a hiking cycle: it raised rates to 4.00–4.25% on 9 Dec and futures price ~83% odds of another hike on 27 Jan. Higher rates make borrowing dearer, which slows housing (hence weak home sales) and pushes bond yields up. The 10-year Treasury yield (what the US government pays to borrow for 10 years) is 5.03%, a level that tends to pressure stock valuations over time.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Tech bounced hard again (chips and AI names led), extending last week's rebound; the market shrugged off hot inflation. But two things argue for caution: hedge funds are already crowded long (lots of buyers already in, fewer left to push prices up), and a Fed still hiking with 5% yields is a headwind. Watch the chip export bill: a Trump veto would help Nvidia and chip stocks, signing it could hurt. Thin holiday volume means rallies can fade.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "The yen is weak near 161 per dollar (6J down) because US rates (~4.1%) are far above Japan's (BOJ raised to 1.5% on 18 Dec, a 31-year high). A weak yen boosts Japanese exporters' profits, which helps the Nikkei, and Wall Street's tech rally is a good lead for Tokyo chip stocks. Risk: Finance Minister Katayama has vowed \"decisive action\" against excessive yen moves; if Japan intervenes (sells dollars to buy yen), the yen would jump (6J up) and the Nikkei could drop quickly.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude fell ~3.6% to ~$81 WTI as Trump played down new military action on Iran, but Iranian/Houthi attacks on tankers in the Gulf and Red Sea are still happening, so supply risk hasn't gone away (Brent is up ~49% this year). Gold bounced ~0.8% to ~$3,638 but sits near a 15-month low: rising rates and a strong dollar make a non-yielding metal less attractive. Silver and hogs: hedge funds are heavily short both (see below); no fresh news found.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Fri 05:00 Sydney: US stock and CME equity sessions close early (1pm New York, Christmas Eve); US markets are shut all day Friday. Thin trading means fewer buyers and sellers, so prices can jump on small orders and then reverse. No tier-1 data (Fed, CPI, jobs, BOJ) today or in the next two weeks per our checks. Note: the Forex Factory calendar couldn't be read this run, so check it for any smaller releases.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "Thu 7 Jan: Nikkei January options last trading day (settlement \"SQ\" at the open Fri 8 Jan, Japan time). US January monthly options expire Fri 15 Jan, just outside two weeks. Nothing expires today or tomorrow.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 2059090,
+    "fields": [
+     {
+      "name": "Trump · no immediate new military action against Iran",
+      "value": "Lowers the chance of a wider war that could block Gulf oil shipping. 🔴 for crude (CL) prices, since less supply risk means less need for a 'war premium'; 🟢 for stocks and for airlines/consumers via cheaper fuel. Tanker attacks are still ongoing, so this can reverse with one headline.",
+      "inline": false
+     },
+     {
+      "name": "Trump · resists chip export-control bill, warns of trade war",
+      "value": "The bill would tighten limits on selling advanced chips abroad (notably to China). Trump's pushback is 🟢 for Nvidia and chip stocks (NQ), which want to keep selling to China. If he signs it anyway, chip names could fall and China might retaliate (it is already reported to be weighing rare-earth export limits).",
+      "inline": false
+     },
+     {
+      "name": "Bessent & Greer · US–China trade truce extended to 10 July",
+      "value": "A truce means current tariffs stay frozen instead of rising. 🟢 for stocks and for China-sensitive markets like the Aussie dollar (6A) and copper, because it removes a near-term risk of a tariff escalation.",
+      "inline": false
+     },
+     {
+      "name": "Fed Chair Warsh · inflation \"elevated but not deteriorating\"",
+      "value": "Signals the Fed sees inflation as sticky but not running away. Markets still price a January hike (~83%), so this was mildly reassuring rather than a change of course: ⚪ for stocks and bonds.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 8 Dec 2026 (CFTC report; the next one slips to Mon 28 Dec for the holiday). \"pct\" is where today's position sits versus the last 3 years: near 100 means unusually long (bullish bets), near 0 unusually short. When a side is crowded, it can unwind fast if news goes the other way (a \"squeeze\").\n\n**NKD** · Crowded short (8th pct) · US tech rally and a weak yen push against the crowd; a short squeeze higher is plausible if Tokyo follows Wall Street.\n**NQ** · Crowded long (91th pct) · Today's tech rally is with the crowd, which means fewer fresh buyers; a shakeout lower is the bigger risk if news turns.\n**ES** · Crowded long (95th pct) · Stocks rose with the crowd, but positioning is near a 3-year extreme, so upside may be harder from here.\n**6J** · Leaning long (85th pct) · Funds lean toward a stronger yen while news (Fed hikes, 5% yields) keeps it weak, so they're under pressure unless Japan intervenes.\n**CL** · Crowded short (5th pct) · Trump's Iran comments pushed oil down with the crowd, but with funds this short, any new tanker attack could spark a sharp squeeze up.\n**GC** · Leaning short (17th pct) · Rate-hike news is with the sellers, but funds are already light, so further downside may slow; a dollar dip could trigger a bounce.\n**SI** · Crowded short (2th pct) · Funds are near maximum short; no fresh news, but that crowding makes a sharp short-covering rally a real risk.\n**HE** · Crowded short (1th pct) · Lean hogs: funds are about as short as they've been in 3 years; no new news found, squeeze risk is high.\n**NG** · Crowded short (0th pct) · Natural gas: record 3-year short; any cold weather or supply news could force a fast squeeze up.\n**LE** · Crowded short (5th pct) · Live cattle: funds unusually light; no fresh news, watch for a short-covering bounce.\n\n**Best setup to watch:** Nikkei (NKD), where funds are crowded short while a weak yen and Wall Street's tech rally push the other way, the classic recipe for a squeeze higher."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 2059090,
+    "description": "🟢 **NKD** · conviction ●○○ · Weak yen and the US tech rally help Japanese stocks, and crowded hedge-fund shorts could add fuel; intervention risk keeps it a lean.\n⚪ **NQ** · conviction ●○○ · Strong tech rally, but funds are crowded long and the Fed is hiking; no edge in thin holiday trade.\n⚪ **ES** · conviction ●○○ · Record Dow and a rising S&P versus 5% yields and crowded longs (95th pct); mixed.\n⚪ **6J** · conviction ●○○ · Rate gap keeps the yen weak, but intervention threats and funds leaning long yen make it two-sided.\n⚪ **GC** · conviction ●○○ · Near a 15-month low on rate hikes, but it bounced and funds are already light.\n⚪ **CL** · conviction ●○○ · Fell on Trump's Iran comments, yet attacks continue and funds are crowded short, so squeeze risk is high.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call and be pickier with ones that fight it. Today almost everything is neutral (holiday-thin, mixed signals), so be selective and size small.",
+    "footer": {
+     "text": "Sources: Vista Global, StockAnalysis, Yahoo Finance, Political.org, Stocktwits, BabyPips, FXStreet, Nation Thailand, Trading Economics, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-23T22:47:01.594269+00:00"
  }
 ]
