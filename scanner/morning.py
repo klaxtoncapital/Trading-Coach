@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 
 import aiohttp
 
-from . import config, daily_setups as ds, four_charts as fc, gates, heavyweights, macro, sessions
+from . import config, daily_setups as ds, four_charts as fc, gates, heavyweights, macro, sessions, weekday_stats
 from .metrics import Day, week_key
 
 log = logging.getLogger("scanner.morning")
@@ -236,6 +236,8 @@ async def card(http, m, sts: list[dict], call, leans: dict, now: datetime) -> di
                  else f"closed, opens {sessions._t(st['opens'], SYD, True)}" if st.get("opens") else "closed")
         lines.append(f"⏰ **Short hours** · {state} Sydney · trades {syd}")
     lines += warn
+    if root == "NKD":
+        lines += weekday_stats.lines(now)
     direction = direction or {"bullish": 1, "bearish": -1}.get((mc or {}).get("bias"), 0)
     colour = GREEN if direction == 1 else RED if direction == -1 else GREY
     if warn:

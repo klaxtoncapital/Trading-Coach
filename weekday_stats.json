@@ -1,0 +1,13 @@
+{
+  "source": "Tokyo Weekday Stats [Klaxton] on TradingView, OSE:NK225M1! hourly bars",
+  "asof": "2026-12-23",
+  "since": "Dec 2024",
+  "note": "Ranges in ticks (5 points). Day = 8:45am Tokyo open to the end of New York. *_up = % of days closing above the 8:45 open. lean = full-day split bigger than luck would normally give.",
+  "days": {
+    "0": {"n": 101, "range_2y": 231, "range_3m": 304, "tokyo": 166, "london": 94, "ny": 122, "tokyo_up": 56, "day_up": 65, "lean": true, "both25": 58, "followed": 45},
+    "1": {"n": 103, "range_2y": 245, "range_3m": 287, "tokyo": 170, "london": 96, "ny": 132, "tokyo_up": 44, "day_up": 48, "lean": false, "both25": 48, "followed": 38},
+    "2": {"n": 100, "range_2y": 249, "range_3m": 366, "tokyo": 170, "london": 101, "ny": 145, "tokyo_up": 51, "day_up": 57, "lean": false, "both25": 47, "followed": 44},
+    "3": {"n": 102, "range_2y": 253, "range_3m": 434, "tokyo": 168, "london": 95, "ny": 155, "tokyo_up": 50, "day_up": 48, "lean": false, "both25": 50, "followed": 50},
+    "4": {"n": 103, "range_2y": 261, "range_3m": 381, "tokyo": 170, "london": 106, "ny": 140, "tokyo_up": 52, "day_up": 55, "lean": false, "both25": 51, "followed": 38}
+  }
+}

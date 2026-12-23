@@ -189,6 +189,10 @@ A Python copy of the Pine "6PM Retrace Rule Study". Bull day = yesterday closed 
 
 Prints, per market and setup: trades, % that hit target, average and total R, $ per trade on one contract, worst losing streak, deepest drawdown in R, total R per year, and whether every year with 10+ trades was positive. The first line for each market says how far back ProjectX history actually went. Saves `retrace_trades_<date>.csv` and `retrace_summary_<date>.csv`. No costs or slippage.
 
+## Weekday stats (NKD card, #general morning post)
+
+The Nikkei card ends with what today's weekday typically does: range, how it closes, how often it trades both sides of the 8:45am Tokyo open and how often it followed Nasdaq. Numbers live in `weekday_stats.json`, a snapshot of the TradingView dashboard "Tokyo Weekday Stats [Klaxton]" (set Columns to "Mon to Fri + All days" to read every weekday). After 45 days the card says it's due a refresh.
+
 ## #general: one morning message
 
 Weekdays 9:50am Sydney (after the daily close, before the 10am reopen) the desk posts **one** message to
