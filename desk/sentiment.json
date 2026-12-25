@@ -3445,5 +3445,87 @@
    }
   ],
   "created_at": "2026-12-23T22:47:01.594269+00:00"
+ },
+ {
+  "id": "2026-12-25-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Fri 25 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "Merry Christmas, Dave. Wall Street rose again in Thursday's short Christmas Eve session, helped by the US and China extending their trade truce. But borrowing costs stay high: the 10-year Treasury yield (what the US government pays to borrow for 10 years, a benchmark for all loans) is about 5.03%, and traders see ~85% odds the Fed RAISES rates in January. \"Risk-on\" means investors are buying riskier things like stocks; \"risk-off\" means they run to safety. Today is 🟡 Mixed: stocks are risk-on, but high rates and a holiday-thin market (US and CME closed today) mean moves are less reliable.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 US & China extended their trade truce six months to 10 Jul 2027 (less tariff risk).\n🟢 Christmas Eve close: Dow +0.86% (50,539), S&P +0.71%, Nasdaq +0.63%, Russell +0.47%. VIX (the \"fear gauge\") 14.8.\n🔴 Trump told NBC he'll sign a bill banning top AI-chip sales to China; China threatens \"resolute countermeasures\". Chips lagged.\n⚪ BoJ's Ueda said AI is now a factor in how fast Japan raises rates; no date given.\n⚪ Tokyo core CPI 3.1% vs 3.2% forecast.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "US growth is strong (Q3 GDP 4.3%) and inflation is sticky: core PCE, the Fed's favourite inflation gauge (excludes food & energy), was 3.4% y/y on Wednesday, a touch above forecast. With jobless claims low (181k), the Fed is in hiking mode to cool prices. Higher rates make borrowing dearer and usually weigh on stocks and bonds over time; for now, the trade-truce relief is winning.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Both rose, but under the surface chip stocks are weak: the SOX semiconductor index fell 0.9% Thursday and 4.4% on the week, and Nvidia slipped ~0.7% after hours on the China chip-ban news. Hedge funds are already crowded long both (91st/95th percentile), so there are fewer new buyers left. A rally in thin holiday volume is a weaker signal than usual.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei opened -0.3% today (~60,435) after falling 1.3% Wednesday. USD/JPY is ~161.9 (6J down = weaker yen). Why weak? US rates (4.00-4.25% and rising) dwarf Japan's 1.5%, so money flows to the dollar. Japan spent a record sum buying yen in July and officials warn they could act again; holiday markets are a classic time for that surprise. Softer Tokyo CPI makes a quick BoJ hike less likely.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude (WTI) ~$80.9 Thursday after a 3.6% drop Wednesday, when Trump said no immediate action on Iran and Saudi exports rose. Middle East tanker attacks are the upside risk. Gold +0.8% to ~$3,647, recovering from a 3-week low; a strong dollar and 5% yields are its headwind (gold pays no interest). Silver, copper and hogs: no fresh news found.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "• US, UK, Europe and Australia closed for Christmas; CME futures (ES, NQ, GC, CL etc.) shut until Mon ~10:00 Sydney, so expect very little until then.\n• Tokyo session is open: watch USD/JPY near 162 for any sign of Japan intervening (sudden yen jump).\n• Red folder this week: US PCE & GDP (Wed) and Tokyo CPI (today) are out. Forex Factory feed was unavailable this run.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "• Thu 7 Jan: last trading day for Osaka Nikkei Jan options & futures.\n• Fri 8 Jan: Nikkei Jan SQ (settlement at the Tokyo open).\nNo US monthly expiry in the next two weeks (next is Fri 15 Jan NY). Nothing today or tomorrow.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Bessent/Greer + China: trade truce extended to 10 Jul 2027",
+      "value": "The US-China tariff ceasefire gets six more months, and China pledged not to restrict rare-earth exports. Positive for stocks (ES, YM, NQ) and risk currencies like 6A, because companies face less tariff uncertainty.",
+      "inline": false
+     },
+     {
+      "name": "Trump: \"I'm going to sign\" the China AI-chip sales ban",
+      "value": "Congress passed a ban on selling the most powerful AI chips to China, and Trump says he won't veto. Negative for chip stocks (Nvidia is a big NQ weight, chip makers matter for Nikkei) because China is a big customer, and China has threatened to retaliate.",
+      "inline": false
+     },
+     {
+      "name": "BoJ Governor Ueda (Thu, Keidanren speech): AI now shapes the pace of hikes",
+      "value": "He said AI-driven demand (e.g. pricier memory chips) is one of the key factors for when Japan raises rates, but gave no timing. Neutral to slightly yen-negative: no hurry to hike means the rate gap with the US stays wide.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 8 Dec 2026 (CFTC COT, stale: the next report slips to Mon 28 Dec). Percentile = where funds' net position sits vs the last 3 years (90+ = very crowded long, 10 or less = very crowded short). A crowded side can 'squeeze': if news goes against it, everyone exits at once.\n\n• NKD · Crowded short (8th pct) · Weak yen helps exporters while chips drag; a yen-weak, chip-rally day could squeeze shorts higher.\n• NQ · Crowded long (91st pct) · Chip-ban news cuts against the crowd; a downside shakeout is more likely than a squeeze up.\n• ES · Crowded long (95th pct) · Truce news pushes with the crowd, but few buyers left; vulnerable to a yield spike.\n• 6J · Leaning long yen (85th pct) · News (wide rate gap, soft CPI) pushes against them; more yen weakness unless Japan intervenes.\n• CL · Crowded short (5th pct) · Iran de-escalation and Saudi supply push with the crowd, but any tanker attack could spark a sharp squeeze up.\n• GC · Leaning short (17th pct) · Strong dollar and 5% yields push with the crowd; a dollar dip could squeeze gold up.\n• SI · Crowded short (2nd pct) · No fresh silver news; extreme crowding means squeeze risk on any metals bounce.\n• HE · Crowded short (1st pct) · No fresh hog news; very one-sided, squeeze risk.\n• NG · Crowded short (0 pct) · Lowest in 3 years; any cold-weather headline can squeeze it.\n• LE · Crowded short (5th pct) · No fresh news; squeeze risk.\n\nBest setup to watch: 6J, where funds lean long yen while the news keeps pushing the yen weaker, though a Japan intervention would flip it violently."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · conviction ●○○ · Weak yen helps but chips drag; funds crowded short = squeeze fuel. Neutral.\n⚪ NQ · conviction ●○○ · Nasdaq up, but chip-ban risk and funds crowded long (91st pct). Neutral.\n⚪ ES · conviction ●○○ · Truce rally vs 5% yields, Fed hike odds and funds crowded long (95th pct). Neutral.\n🔴 6J · conviction ●○○ · Wide US-Japan rate gap, soft Tokyo CPI, funds long yen; lean weaker yen, intervention is the big risk.\n⚪ GC · conviction ●○○ · Up on Christmas Eve but dollar and yields cap it; funds lean short. Neutral.\n⚪ CL · conviction ●○○ · Oil fell on Iran de-escalation, but funds crowded short (5th pct). Neutral.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call and be pickier against it. Today nothing is above 1 and US/CME markets are shut, so let your own levels and price action lead.",
+    "footer": {
+     "text": "Sources: Motley Fool, Yahoo Finance, StockTitan, SpecMarkets, Admiral Markets, 1Trader, investingLive, FXStreet, BabyPips, Company Chronicle, TradingKey, Reuters/Tribune, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-25T01:42:01.854862+00:00"
  }
 ]
