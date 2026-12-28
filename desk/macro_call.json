@@ -1,14 +1,16 @@
 {
- "generated_at": "2026-12-25T12:41:21+11:00",
- "trading_day": "2026-12-25",
- "summary": "Wall St rose again in Thursday's short Christmas Eve session (S&P +0.7%, Dow +0.9%) on a six-month US-China trade truce extension, but the 10-year sits at 5.03% with ~85% odds of a January Fed hike. Christmas Day: US/CME shut; Tokyo core CPI 3.1% missed the 3.2% forecast; USD/JPY ~161.9 near intervention territory.",
+ "generated_at": "2026-12-28T12:20:00+11:00",
+ "trading_day": "2026-12-28",
+ "summary": "Quiet holiday start: US futures slightly lower and the Nikkei opened 0.3% down after a strong US week to 24 Dec. The dollar is firm on 2027 Fed hike bets, USD/JPY sits near Tokyo's intervention zone, and Gulf attacks keep oil jumpy.",
  "events_next_24h": [
-  "Fri US, UK, EU and AU markets closed for Christmas; CME Globex shut until Mon 28 Dec ~10:00 Sydney",
-  "Fri 10:30 JPY Tokyo core CPI (Dec) released: 3.1% vs 3.2% forecast, 2.9% prior",
-  "Calendar feed (Forex Factory) unavailable this run: no other high-impact events confirmed"
+  "Mon 10:50 JPY BoJ Summary of Opinions + Nov industrial production and retail sales (released)",
+  "Tue 00:30 USD Goods trade balance (Nov, prelim)",
+  "Tue 00:30 USD Wholesale inventories (Nov, prelim)",
+  "Mon UK and Australian markets on holiday: thin liquidity"
  ],
  "tier1_next_14d": [
-  "US NFP (Dec jobs report) · Sat 9 Jan, 00:30"
+  "FOMC minutes (8-9 Dec meeting) · Thu 31 Dec, 6:00am",
+  "US nonfarm payrolls (December) · Sat 9 Jan, 12:30am"
  ],
  "expiries_next_14d": [
   "Nikkei Jan options & futures last trading day (Osaka) · Thu 7 Jan",
@@ -16,92 +18,90 @@
  ],
  "markets": {
   "ES": {
-   "bias": "neutral",
+   "bias": "bullish",
    "conviction": 1,
-   "why": "S&P rose 0.7% on the trade-truce extension, but 10y at 5.03%, Fed hike odds ~85% and funds crowded long (95th pct) in thin holiday trade.",
-   "risk": "A volume breakout after the holiday, or a yield spike knocking stocks lower."
+   "why": "Lean only: S&P rose 1.8% last week into the holiday with low fear (VIX 18th pct) and funds not crowded (33rd pct), but Fed hike talk caps it.",
+   "risk": "A hawkish read of Thursday's FOMC minutes or a risk-off geopolitical headline."
   },
   "NQ": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Nasdaq +0.6% but chips lag (SOX -4.4% on week) as Trump says he'll sign the China AI-chip ban; funds crowded long (91st pct).",
-   "risk": "China's countermeasures to the chip bill, or a strong chip rebound."
+   "why": "Nasdaq futures led Sunday's dip (-0.45%), China chip-bill/Taiwan tension hits tech, and funds already lean long (83rd pct) - no clear edge.",
+   "risk": "A clean break higher as year-end flows return, or a fresh chip-curb headline."
   },
   "YM": {
    "bias": "bullish",
    "conviction": 1,
-   "why": "Dow +0.9% to a 50,539 close as the US-China truce extension eased tariff risk; a lean only given 5% yields and holiday-thin volume.",
-   "risk": "Yields pushing higher or the chip-bill spat reviving trade tension."
+   "why": "Lean only: Dow gained 1.9% last week, the strongest of the majors, in a quiet holiday tape; no fresh macro driver either way.",
+   "risk": "A hawkish FOMC minutes surprise or a weak Monday cash open."
   },
   "RTY": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Russell lagged (+0.5%); small caps are most exposed to a 5% 10-year and the Fed's January hike risk.",
-   "risk": "A drop in yields would favour small caps; a spike would hit them."
+   "why": "Small caps lagged last week (+0.5%) and are the most hurt by talk of more Fed hikes in 2027; mixed signals.",
+   "risk": "Falling yields would favour a catch-up rally; rising yields would sink it."
   },
   "NKD": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Nikkei opened -0.3% after a weak week for chips, weak yen helps exporters, and funds crowded short (8th pct) is squeeze fuel.",
-   "risk": "A yen intervention (stronger yen) would hit Nikkei; a chip rally would lift it."
+   "why": "Nikkei opened 0.3% lower after weak Japan factory and retail data; weak yen helps exporters but funds lean short (21st pct). Mixed.",
+   "risk": "A yen intervention spike would hit Nikkei; a firm Wall St open would lift it."
   },
   "6E": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Dollar index up eight weeks straight on Fed hikes, but the ECB has hiked three times in 2026; no fresh euro catalyst over the holiday.",
-   "risk": "A hot or soft US data surprise after Christmas."
+   "why": "Euro snapped a nine-week losing streak near 1.07 but the dollar stays near 21-month highs on Fed hike bets; thin holiday trade.",
+   "risk": "FOMC minutes: hawkish = euro lower, dovish = euro higher."
+  },
+  "6J": {
+   "bias": "neutral",
+   "conviction": 1,
+   "why": "Rate gap still favours the dollar with USD/JPY near 161.5-162, but that is Tokyo's intervention zone and the BoJ still leans to more hikes.",
+   "risk": "Intervention or hawkish BoJ talk = yen spike up; a break above 162 = yen weaker."
   },
   "6B": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "BoE on hold while the Fed hikes favours the dollar, but no new UK news and thin holiday markets.",
-   "risk": "US yields breaking sharply either way."
+   "why": "Pound near 1.28 with no UK data of note and London on holiday Monday; dollar strength is the only driver.",
+   "risk": "A broad dollar move after Thursday's FOMC minutes."
   },
   "6A": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "No fresh Australian catalyst found; risk-on stocks help the Aussie but a strong US dollar and 5% US yields offset it.",
-   "risk": "A broad risk-off move or a dollar reversal."
+   "why": "Aussie reclaimed 0.65 and China profits were firm, but the strong dollar and holiday-thin trade leave no edge.",
+   "risk": "China PMIs Thursday or a swing in risk appetite."
   },
   "ZN": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Core PCE 3.4% beat 3.3% forecast, 10y held 5.03% and markets price ~85% odds of a January Fed hike.",
-   "risk": "Weak data or a dovish Fed speaker cutting hike odds."
+   "why": "Lean only: yields rose across the curve last week as markets priced more Fed tightening in 2027, which pushes bond prices down.",
+   "risk": "Dovish FOMC minutes or a geopolitical flight to safety would lift bonds."
   },
   "GC": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Gold +0.8% on Christmas Eve to ~$3,647, but a strong dollar and 5% yields cap it; funds lean short (17th pct).",
-   "risk": "Dollar slide or a geopolitical flare-up would lift gold."
+   "why": "Gold faces Fed hike bets and a strong dollar, but Iran, Hormuz and Taiwan tension support it; funds lean short (25th pct).",
+   "risk": "A hawkish minutes surprise (down) or a Gulf escalation (up)."
   },
   "CL": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Oil fell 3.6% Wednesday after Trump played down Iran action and Saudi exports rose, but funds are crowded short (5th pct).",
-   "risk": "A new tanker attack or Iran escalation sparking a short squeeze."
-  },
-  "6J": {
-   "bias": "bearish",
-   "conviction": 1,
-   "why": "Yen near 161.9 per dollar as the Fed-BoJ rate gap widens and Tokyo CPI missed; funds lean long yen (85th pct), adding fuel for weakness.",
-   "risk": "Japan intervening to buy yen, most likely in thin holiday markets."
+   "why": "Tanker hit in Hormuz and Houthi strikes support oil, but Trump ruled out immediate Iran action and stocks rose; funds crowded short (9th pct) = squeeze risk.",
+   "risk": "A real Gulf supply disruption would squeeze shorts; calm and a stock build would extend the slide."
   }
  },
  "sources": [
-  "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
-  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
-  "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
-  "https://blog.specmarkets.com/insights/daily-insights/daily-market-wrap-dow-back-above-50-000-on-chip-rebound-us-china-extend-trade-truce-as-oil-slides-24-dec-2026/",
-  "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result",
-  "https://1trader.com/en/forex-news-2026-12-24/",
-  "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
-  "https://thecompanychronicle.com/story/boj-ueda-ai-rate-hike-pace-december-24-2026",
+  "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/",
+  "https://squawknews.com/brief/livecast/2026-12-27",
+  "https://www.chaincatcher.com/en/article/2315761",
   "https://www.fxstreet.com/news/the-japanese-yen-has-gone-quiet-just-short-of-where-tokyo-last-stepped-in-202612222315",
-  "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
-  "https://www.tradingkey.com/analysis/stocks/more/262360999-japan-south-korea-stocks-kospi-nikkei-softbank-kioxia-ai-softbank-tradingkey",
-  "https://tribune.com.pk/story/2646842/oil-prices-little-changed-as-rising-supply-offsets-shipping-risks",
-  "https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast",
-  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
+  "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-nothing-but-the-fomc-minutes-202612241458",
+  "https://www.actionforex.com/economic-calendar/665169-summary-12-28-1-1/",
+  "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+  "https://www.fxleaders.com/news/2026/12/25/usd-jpy-forecast-dollar-capped-at-161-98-as-record-budget-offsets-tokyo-cpi/",
+  "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain",
+  "https://www.thestar.com.my/business/business-news/2026/12/23/boj-board-agreed-to-keep-hiking-rates-october-minutes-show",
+  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json",
+  "https://claude.ai/artifact/UqfJKoKWqabXyY2EqUBmsJ"
  ]
 }
