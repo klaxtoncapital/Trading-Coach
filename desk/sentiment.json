@@ -3636,5 +3636,87 @@
    }
   ],
   "created_at": "2026-12-26T02:23:44.737896+00:00"
+ },
+ {
+  "id": "2026-12-28-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Mon 28 Dec · 🟡 Mixed",
+    "color": 12024095,
+    "description": "A quiet, holiday-thin start to the last trading week of 2026. US stock futures are slightly lower and the Nikkei opened 0.3% down, after Wall St rallied into Christmas. \"Risk-on\" means investors are happy to buy riskier things like stocks; \"risk-off\" means they hide in safe assets like bonds, gold or the yen. Today is neither: no big news, thin volume, and a few geopolitical headlines that could tip it either way. Thin markets can make moves look bigger than they mean.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🟢 Last US session (Thu 24 Dec): S&P +0.7%, Dow +0.9%, Nasdaq +0.6%; S&P +1.8% on the week.\n⚪ Sun evening: US futures dipped (Nasdaq -0.45%, S&P -0.26%) in thin trade.\n🔴 Nikkei opened -0.3% after weak Japan factory output (+0.2%) and retail sales.\n⚪ BoJ \"Summary of Opinions\" (notes from its Dec meeting): leans to more hikes, no timetable.\n🔴 Gulf: a tanker was hit in the Strait of Hormuz and Houthis claimed a Saudi power-station attack.\n⚪ Trump let a China AI-chip bill become law without signing it.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "The big theme is a Fed (US central bank) that markets think may RAISE rates again in 2027 because inflation is sticky. Higher rates make borrowing dearer, which supports the US dollar (near a 21-month high) and weighs on bond prices and gold. In Japan the BoJ raised its rate to 1.5% (highest since 1995) and hints at more, but Japan's data is soft, so it is in no hurry. No red-folder (high-impact) data came out over the weekend; this week's main event is the FOMC minutes (the detailed notes of the Fed's last meeting) on Thursday morning.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Stocks had a strong pre-Christmas week, and fear is low: the VIX (the S&P \"fear gauge\", based on option prices) is 15.7, cheaper than 82% of the past year. Late December often drifts higher (the \"Santa rally\"), but thin volume means moves can reverse fast. NQ is the weaker of the two this morning: chip names are sensitive to US-China tension and hedge funds already lean long Nasdaq. Watch Thursday's FOMC minutes as the next real test.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "USD/JPY has sat near 161.5-162 for two weeks (6J low = weak yen). That is close to where Japan's Finance Ministry spent a record amount buying yen in July (\"intervention\" = the government stepping into the market). A weak yen helps Japanese exporters and the Nikkei, but an intervention would spike the yen and usually knock NKD down. The BoJ summary did not give yen buyers a new reason. Japanese markets close for New Year after Wed 30 Dec, so liquidity is thinning.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: Brent ~$90.5, WTI ~$81 at the last trade (Thu); both fell 3%+ on Wed after Trump ruled out immediate action on Iran and US stocks rose. Weekend attacks in Hormuz and Saudi Arabia are supply risks that can lift prices quickly. Gold is on course for a third weekly loss as Fed hike talk and a strong dollar weigh, though geopolitics gives it support. Silver: funds are very short (4th pct), so sharp short-covering bounces are possible.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Tue 00:30 Sydney · US goods trade balance & wholesale inventories (Nov, early estimate): how much the US imports vs exports and how much stock firms hold. Minor; rarely moves markets.\nAll day · UK and Australia on holiday (Boxing Day substitute), so liquidity is low.\nThu 6:00am Sydney · FOMC minutes: the week's main event, could move the dollar, bonds, gold and stocks.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "Next 14 days:\n• Thu 7 Jan · Nikkei Jan options & futures last trading day (Osaka)\n• Fri 8 Jan · Nikkei Jan SQ settlement (at the Osaka open)\nUS monthly index options next expire Fri 15 Jan (outside the window). Nothing today or tomorrow.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 12024095,
+    "fields": [
+     {
+      "name": "Trump · lets China AI-chip bill become law",
+      "value": "He said he won't sign it but won't veto it, so it becomes law. Tighter US limits on chip sales to China can hurt US chipmakers' revenue (🔴 NQ) and raise US-China tension, which markets dislike. It is not a surprise to markets, so the impact may be modest, but headlines about China's response could add pressure to tech.",
+      "inline": false
+     },
+     {
+      "name": "Trump · warns Iran it is \"overdoing the pressure\"",
+      "value": "Comes after he ruled out immediate military action last week, which pulled oil down 3%. A tougher tone, plus Iranian talk of stepping up nuclear work, raises the risk of a Gulf flare-up: 🟢 for oil (CL) and gold (GC) as safe-haven demand, 🔴 for stocks if it escalates. Reports say the US also asked for direct talks, so this cuts both ways.",
+      "inline": false
+     },
+     {
+      "name": "BoJ · Summary of Opinions (Dec meeting)",
+      "value": "Board members said the weak yen was a key reason to hike in December and they lean to more hikes, but set no pace; one even allowed for cuts if the economy turns. Mildly ⚪ for the yen (6J): it rules nothing out but gives no new push. Next BoJ meeting is 21-22 Jan.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 2059090,
+    "description": "Positions as of 21 Dec 2026 (CFTC COT). The percentile shows how this compares with the last 3 years: 90th+ = unusually long (crowded), 10th or less = unusually short. A crowded side is fuel for a sharp move the other way.\n\n• NKD · Leaning short (21st pct) · Weak Japan data and a soft open push with the funds, but they are not crowded; squeeze risk is low.\n• NQ · Leaning long (83rd pct) · Today's chip/China headlines push against the funds; if tech slips, some may sell, but not yet crowded.\n• ES · Neutral (33rd pct) · Holiday calm doesn't challenge anyone; there is room for funds to buy if the rally resumes.\n• 6J · Neutral (73rd pct) · Funds are less short the yen than usual; an intervention would hurt the remaining yen shorts, but no squeeze signal.\n• CL · Crowded short (9th pct) · Weekend Hormuz and Saudi attacks push AGAINST the crowd; a short squeeze higher is a real risk if supply is hit.\n• GC · Leaning short (25th pct) · Fed hike talk pushes with the funds; geopolitics pushes against, so moderate squeeze risk.\n• SI · Crowded short (4th pct) · Same forces as gold; positioning is extreme, so a fast short-covering bounce is likely on any safe-haven bid.\n• HE · Crowded short (5th pct) · No fresh news; extreme positioning means bounces can be sharp.\n• NG · Crowded short (5th pct) · Funds covered 39k contracts in 4 weeks; any cold-weather news risks a squeeze.\n• LE · Crowded short (3rd pct) · No news; extreme positioning, squeeze risk on any bullish cattle data.\n\nBest setup to watch today: crude oil (CL), where funds are crowded short just as Gulf supply attacks pick up, the classic fuel for a squeeze higher."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 12024095,
+    "description": "⚪ NKD · conviction ●○○ · Opened lower on weak Japan data, but a weak yen helps exporters and funds are only mildly short; no edge.\n⚪ NQ · conviction ●○○ · China chip tension and funds already leaning long (83rd pct) offset a strong pre-Christmas week.\n🟢 ES · conviction ●○○ · Just a lean: strong week, low fear and funds not crowded (33rd pct), but Fed hike talk caps it.\n⚪ 6J · conviction ●○○ · Rate gap favours a weaker yen, but intervention risk near 162 can spike it the other way.\n⚪ GC · conviction ●○○ · Fed hike bets and strong dollar vs Gulf/Taiwan tension; funds lean short (25th pct).\n⚪ CL · conviction ●○○ · Gulf attacks vs Trump easing Iran fears and a stock build; funds crowded short (9th pct) = squeeze risk up.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call and be pickier when you trade against one. Today every call is low conviction in a thin holiday market, so size down and let your own levels lead.",
+    "footer": {
+     "text": "Sources: La Nacion/AP, Squawk News, ChainCatcher, FXStreet, ActionForex, investingLive, FX Leaders, Khaleej Times/Reuters, The Star/Reuters, CFTC COT, Klaxton Desk Brief. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-28T01:21:03.017611+00:00"
  }
 ]
