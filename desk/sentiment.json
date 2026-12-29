@@ -3718,5 +3718,92 @@
    }
   ],
   "created_at": "2026-12-28T01:21:03.017611+00:00"
+ },
+ {
+  "id": "2026-12-29-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Tue 29 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "A mild risk-off start to the year's final week. \"Risk-off\" means investors trim riskier bets (stocks, especially tech) and lean toward safety such as the US dollar; \"risk-on\" is the opposite. Two headlines drove it: a new US law banning advanced Nvidia chip sales to China, and a US military strike on Cuba. The moves were small (S&P -0.16%, Nasdaq -0.38%) because holiday trading is thin, but the backdrop stays tough: US 10-year bond yields sit near 5% and traders expect the Fed to RAISE rates in January.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Trump said he'll let the chip export bill become law without signing it: Nvidia's top chips banned from China; Nvidia ~-2%, Micron -3%.\n🔴 US strike on Cuba's drone/missile sites; Trump warned of a 'much more powerful' attack if Cuba hits back.\n⚪ US closes: S&P -0.16%, Dow -0.11%, Nasdaq -0.38%, Russell 2000 -0.34%.\n🔴 USD/JPY hit ~162.9, the yen's weakest in 4+ months.\n⚪ Oil -1% on hopes of US-Iran talks despite more tanker attacks.\n🔴 Gold -1% to ~$3,607.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "Inflation is stuck high: core PCE (the Fed's preferred inflation gauge, excluding food and energy) is 3.4% a year vs the Fed's 2% goal. So markets price ~85% odds of a Fed rate HIKE in January. Higher rates make borrowing dearer and push the 10-year Treasury yield (the interest rate on 10-year US government debt) to ~5.04%. High yields pull money out of stocks and gold and into the dollar. Trump also called the Fed America's 'most dangerous enemy' over rates, which adds noise but doesn't change the Fed's path.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Tech took the hit because the chip ban directly cuts Nvidia, AMD and Micron sales to China. Note the dip was partly bought: Nasdaq was -0.9% in the morning but closed -0.38%, so big buyers are still stepping in. Funds lean long the Nasdaq (83rd percentile, explained below), so there's some room for selling. Desk call: NQ bearish lean (conviction 1), ES neutral. Thursday's FOMC minutes are the next big test.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Nikkei fell 0.5% Monday as Asian chip stocks (Kioxia, SK hynix) sank on the US ban. The yen keeps weakening (6J down) because US rates are far above Japan's, so money earns more in dollars. A weak yen helps Japanese exporters, but 162-163 is where Japan's Finance Ministry 'intervened' (sold dollars to buy yen) in July, so a sudden yen spike is a live risk. The BoJ's Summary of Opinions showed a split board: some want more hikes, some want to wait.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: Brent ~$90, WTI ~$80, both ~-1%. US VP Vance proposed direct talks with Iran (no reply yet), but tankers keep getting hit near the Strait of Hormuz, a chokepoint for ~a fifth of world oil. Gold -1% to ~$3,607 and silver ~-0.6% to ~$41.8: a strong dollar and hike bets beat safe-haven buying even on the Cuba strike. Gold is heading for its worst year since 2013. No major copper, hog or grain news.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Wed 1:00am: US house prices (Case-Shiller): minor.\nWed 5:00am: US 7-year bond auction. Weak demand would push yields up and pressure stocks and gold.\nWed 8:30am: API oil inventories, an early read on US crude stocks; can move CL.\nWed: Tokyo's last trading day of 2026, so thin Nikkei liquidity.\nThu 6:00am: FOMC minutes, the detailed notes of the Fed's December meeting. The big one this week.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "Next two weeks: Nikkei Jan options & futures last trading day (Osaka) Thu 7 Jan; Nikkei Jan SQ settlement Fri 8 Jan at the Osaka open. Nothing today or tomorrow. The next US monthly expiry is Fri 15 Jan (outside the window).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 2059090,
+    "fields": [
+     {
+      "name": "Trump · lets the China chip-export ban become law",
+      "value": "He said he won't sign the Export Controls Modernization Act but won't veto it, so it becomes law. It bans selling Nvidia's Blackwell AI chips to China. 🔴 Negative for NQ (chipmakers lose a big customer) and for Asian chip stocks in the Nikkei. China has protested, so watch for retaliation headlines.",
+      "inline": false
+     },
+     {
+      "name": "Trump · confirms US strike on Cuba",
+      "value": "Strikes hit what Trump called Cuba's drone and missile stockpile; the White House says no more are planned, but he threatened a bigger attack if Cuba retaliates. 🔴 Mildly negative for stocks (uncertainty), mildly supportive of the dollar. Oddly, gold and oil both fell, so markets see it as contained for now.",
+      "inline": false
+     },
+     {
+      "name": "Trump · calls the Fed America's 'most dangerous enemy'",
+      "value": "He wants lower rates, but the Fed is independent and data-driven, with inflation at 3.4%. ⚪ Little direct market effect; if markets ever doubt Fed independence, that would hurt the dollar and bonds.",
+      "inline": false
+     },
+     {
+      "name": "BoJ · December Summary of Opinions",
+      "value": "These are anonymous notes from the Bank of Japan's board after it raised rates on 19 Dec. One member said the risk of waiting to hike is big; another said hold off until spending recovers. 🔴 For the yen: no clear signal of a quick next hike, so 6J slid further.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 2026-12-21 (CFTC Commitments of Traders: a weekly report of who holds what in futures). 'pct' = where funds' net position sits vs the last 3 years: 90+ = crowded long, 10 or under = crowded short. A crowded side is fuel for a sharp move the other way (a 'squeeze') when news turns.\n\n**NKD** · Leaning short (21th pct) · chip-ban news hurts the Nikkei, which is with the crowd; with funds only mildly short a squeeze up needs a positive surprise.\n**NQ** · Leaning long (83th pct) · the chip ban pushes against the crowd; if tech keeps slipping, longs may sell, but it's not crowded enough for a forced flush.\n**ES** · Neutral (33th pct) · funds are mid-range, so positioning neither helps nor hurts; news is mildly negative.\n**6J** · Neutral (73th pct) · funds are less short the yen than usual; a Tokyo intervention would squeeze remaining shorts and spike the yen.\n**CL** · Crowded short (9th pct) · talk hopes push with the crowd, but crowded shorts plus Hormuz attacks make a sharp squeeze UP likely on any bad headline.\n**GC** · Leaning short (25th pct) · hike bets push with the crowd; not crowded, so further dips can run without a squeeze.\n**SI** · Crowded short (4th pct) · a strong dollar pushes with the crowd, but shorts are near a 3-year extreme, so a squeeze up on any dollar dip is likely.\n**HE** · Crowded short (5th pct) · no fresh hog news; shorts are extreme, so squeeze risk up is high.\n**NG** · Crowded short (5th pct) · no fresh gas news today; extreme shorts mean a cold-weather headline could squeeze it higher.\n**LE** · Crowded short (3th pct) · no fresh cattle news; extreme shorts leave room for a squeeze up.\n\n**Best setup to watch:** crude (CL). Funds are crowded short at the 9th percentile while tankers are still being hit near Hormuz, so one bad headline could force fast short-covering."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "🔴 NKD · conviction ●○○ · Lean lower: the US chip ban hits Japan's chip names; funds already lean short, so keep it a light lean.\n🔴 NQ · conviction ●○○ · Lean lower: chip ban plus 5% yields weigh on tech; funds lean long (83rd pct), but the dip was partly bought.\n⚪ ES · conviction ●○○ · Neutral: only a tiny dip, funds mid-range, FOMC minutes Thursday.\n⚪ 6J · conviction ●○○ · Neutral: rate gap weakens the yen, but intervention risk at 162-163 cuts both ways.\n🔴 GC · conviction ●●○ · Lower: gold fell even on a war headline; hike bets and a strong dollar dominate, funds not crowded.\n⚪ CL · conviction ●○○ · Neutral: talk hopes vs tanker attacks, and crowded shorts (9th pct) raise squeeze risk.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call (today, gold) and be pickier with setups that fight it. Conviction 1 is just a lean, so let your own chart decide.",
+    "footer": {
+     "text": "Sources: AFP/Yahoo, TipRanks, JournalArta, Fox Business, FXStreet, Reuters/Arab News, AP, Stocktwits, USAGOLD, Asian Market Sense, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-29T00:01:43.688890+00:00"
  }
 ]
