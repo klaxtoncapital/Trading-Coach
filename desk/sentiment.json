@@ -3805,5 +3805,142 @@
    }
   ],
   "created_at": "2026-12-29T00:01:43.688890+00:00"
+ },
+ {
+  "id": "2026-12-29-conviction-example",
+  "embeds": [
+   {
+    "title": "🎯 Conviction board (first example) · Tue 29 Dec · 12:30pm Sydney",
+    "color": 2311531,
+    "description": "**One trade a day. Take the first plan that triggers, not all of them.**\n\n**1. Gold short** · 7/10 · best fit\n**2. Crude long** · 6/10 · squeeze trade, against the daily trend\n**3. Wheat short** · 6/10 · backup\n**Stand aside:** nat gas, soybeans, silver, copper, platinum (blocked on Topstep)\n**NKD:** no plan, stuck mid-range",
+    "fields": [
+     {
+      "name": "🌍 The big picture",
+      "value": "• US 10-year yield about 5.04%, dollar index 106.4: pushes gold **down**\n• About 85% odds of a Fed rate rise in January: pushes metals **down**\n• Tankers hit near Hormuz: pushes crude **up**. US-Iran talk hopes: push it **down**\n• China may retaliate over the US chip law: pushes grains **down**",
+      "inline": false
+     },
+     {
+      "name": "⏰ Times to know (Sydney)",
+      "value": "• **12pm daily:** Shanghai opens and volume jumps in metals and crude\n• **Wed 8:30am:** private US oil stocks (API)\n• **Thu 2:30am:** official US oil stocks (EIA)\n• **Thu 6am:** Fed minutes, the week's big one",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🥇 METALS · Gold short · 7/10",
+    "color": 11549230,
+    "description": "Sell a bounce, don't chase it. Price is about 3,622 and the plan needs about 3,629.",
+    "fields": [
+     {
+      "name": "📋 The plan (micro gold, MGC)",
+      "value": "**Entry:** 3,629.5, yesterday's midpoint, once a 15m candle turns down there (bearish order block)\n**Stop:** 3,643.1 · 136 ticks\n**Target 1:** 3,594.1, yesterday's low · 354 ticks · 2.6R\n**Target 2:** 3,581.7, one-month low · 478 ticks · 3.5R\n**Size:** 1 micro",
+      "inline": false
+     },
+     {
+      "name": "✅ Why take it",
+      "value": "• Below its 20, 50 and 200-day averages\n• Closed near yesterday's low. After closes like that in a downtrend, gold broke that low next day 66% of the time (264 cases, 10 years)\n• High yields and a firm dollar make gold less attractive to hold",
+      "inline": false
+     },
+     {
+      "name": "⚠️ Why it could fail",
+      "value": "• The 12pm Shanghai candle was a strong buyer\n• Central banks keep buying, and gold funds took in money in December\n• The day still closed red only 45% of the time after that setup, so **bank Target 1**",
+      "inline": false
+     },
+     {
+      "name": "❌ Cancel if",
+      "value": "A 15m candle closes above 3,643, or it hasn't triggered before Thursday's Fed minutes.",
+      "inline": false
+     },
+     {
+      "name": "🧮 Score",
+      "value": "Trend 2/2 · Macro 2/2 · Positioning 1/2 · Supply 0/1 · Price action 1/2 · Risk and events 1/1",
+      "inline": false
+     },
+     {
+      "name": "Other metals",
+      "value": "**Silver:** same idea as gold, but the stop is about $310, over budget\n**Copper:** heavy US stockpiles vs Chile supply cuts, no clean read\n**Platinum:** strongest metal, but Topstep's limit is zero",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🛢️ CRUDE & GAS · Crude long · 6/10",
+    "color": 1999945,
+    "description": "A squeeze trade against the daily trend. Wait for the pullback. Price is about 80.83.",
+    "fields": [
+     {
+      "name": "📋 The plan (micro crude, MCL)",
+      "value": "**Entry:** 80.30, a retest of the 12pm candle, with a 15m close back up\n**Stop:** 79.86, under today's low · 44 ticks\n**Target 1:** 81.30, where Monday's sell-off began · 100 ticks · 2.3R\n**Target 2:** 82.19, yesterday's high · 189 ticks · 4.3R\n**Size:** 1 micro",
+      "inline": false
+     },
+     {
+      "name": "✅ Why take it",
+      "value": "• Hedge funds are near their most bearish in 3 years (9th percentile), so bad news for shorts can force buying\n• More tankers were hit near Hormuz\n• The 12pm 15m candle broke above the whole morning range on about 15x this morning's typical volume\n• Oil for delivery now costs more than later delivery, a sign of tight supply today",
+      "inline": false
+     },
+     {
+      "name": "⚠️ Why it could fail",
+      "value": "• Daily trend is still down and 2027 forecasts point to oversupply\n• Any US-Iran deal headline would hit it hard\n• The entry is above the 10am open, which breaks your OTE rule",
+      "inline": false
+     },
+     {
+      "name": "❌ Cancel if",
+      "value": "It trades under 79.86, or runs to 81.30 without pulling back.",
+      "inline": false
+     },
+     {
+      "name": "🧮 Score",
+      "value": "Trend 0/2 · Macro 1/2 · Positioning 2/2 · Supply 1/1 · Price action 1/2 · Risk and events 1/1",
+      "inline": false
+     },
+     {
+      "name": "Nat gas · stand aside",
+      "value": "The downtrend is real (warm forecasts, full storage), but it fell about 11% yesterday and funds are already crowded short. After drops of 8% or more, the next day was a coin flip (49% red, 59 cases).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🌾 GRAINS · Wheat short · 6/10",
+    "color": 12154638,
+    "description": "Backup only. Price is about 539 and trading is very thin until the US session.",
+    "fields": [
+     {
+      "name": "📋 The plan (wheat, ZW, full size)",
+      "value": "**Entry:** 543.25, yesterday's midpoint, once a 15m candle turns down\n**Stop:** 545.25 · 8 ticks\n**Target 1:** 536.75, yesterday's low and the contract low · 26 ticks · 3.2R\n**Size:** 1 contract, practice only",
+      "inline": false
+     },
+     {
+      "name": "✅ Why take it",
+      "value": "• Below its 20, 50 and 200-day averages, at new contract lows\n• Traders expect more Black Sea exports\n• After weak closes in a downtrend, it broke the prior low next day 73% of the time (395 cases)",
+      "inline": false
+     },
+     {
+      "name": "⚠️ Why it could fail",
+      "value": "• An 8-tick stop is tight and easily clipped in thin trade\n• Already stretched after a long fall, so bounces can be sharp",
+      "inline": false
+     },
+     {
+      "name": "❌ Cancel if",
+      "value": "A 15m candle closes above 545.25, or good US-China trade news lands.",
+      "inline": false
+     },
+     {
+      "name": "🧮 Score",
+      "value": "Trend 2/2 · Macro 1/2 · Positioning 1/2 · Supply 1/1 · Price action 0/2 · Risk and events 1/1",
+      "inline": false
+     },
+     {
+      "name": "Soybeans · stand aside",
+      "value": "Trading on China headlines. No retaliation is confirmed, so one post could move it either way.",
+      "inline": false
+     }
+    ],
+    "footer": {
+     "text": "Fit score = how well it matches the checklist, not the odds of winning. Untested rules. Practice account until 20 trades are logged. Not financial advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-29T01:33:43.237888+00:00"
  }
 ]
