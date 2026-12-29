@@ -4126,5 +4126,41 @@
    }
   ],
   "created_at": "2026-12-29T01:38:01.282137+00:00"
+ },
+ {
+  "id": "2026-12-29-conviction-auction",
+  "embeds": [
+   {
+    "title": "🎯 Conviction board · corrected · Tue 29 Dec, 12:47pm Sydney",
+    "color": 2311531,
+    "description": "**No high-conviction trade right now. The earlier gold, wheat, meal and hogs shorts are withdrawn.**\nThey used a \"sell the bounce\" plan the Lab hasn't tested, and history argues against shorting gold here.\n\n**Watch only**\n**Lean hogs short** · 6/10 · trades 1:30am Sydney, no plan\n**Gold long** · 5/10\n**Crude long** · 5/10\n\n**Stand aside:** everything else, mostly inside yesterday's value with no fresh news",
+    "fields": [
+     {
+      "name": "🥇 Why the gold short is off",
+      "value": "• Price is about 3,625, **above** yesterday's value area (3,597.6 to 3,616.6): buyers are being accepted higher\n• From 28 Dec to 31 Jan gold rose in 12 of 16 years, and 7 of 7 when it started below its 50-day average. Small sample, but it argues against leaning short",
+      "inline": false
+     },
+     {
+      "name": "👀 Gold long, watch",
+      "value": "**If** it pulls back to 3,616.6 (top of value) and a 15m candle closes back up\n**Stop** 3,603.0, under yesterday's POC · 136 ticks\n**Target** 3,664.8, yesterday's high · 482 ticks · 3.5R\n**Against it:** high yields, firm dollar, daily trend down",
+      "inline": false
+     },
+     {
+      "name": "👀 Crude long, watch",
+      "value": "Price is about 80.69, **inside** yesterday's value (79.41 to 80.95), so no trade yet\n**If** two 15m candles close above 80.95\n**Stop** 80.51 · 44 ticks\n**Target** 82.19, yesterday's high · 124 ticks · 2.8R\n**Against it:** daily trend down, any US-Iran deal headline",
+      "inline": false
+     },
+     {
+      "name": "📖 Terms",
+      "value": "**Value area:** where 70% of yesterday's volume traded. **POC:** the single busiest price. **Accepted:** price stays outside value instead of snapping back.",
+      "inline": false
+     }
+    ],
+    "footer": {
+     "text": "Fit score = how well it matches the checklist, not the odds of winning. Untested rules. Practice account until 20 trades are logged. Not financial advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-29T01:49:11.001996+00:00"
  }
 ]
