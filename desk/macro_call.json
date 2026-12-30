@@ -1,17 +1,16 @@
 {
- "generated_at": "2026-12-29T11:00:59+11:00",
- "trading_day": "2026-12-29",
- "summary": "Mild risk-off Monday: Trump let a China chip-export ban become law and the US struck Cuba, so chip stocks led a small Wall St dip (Nasdaq -0.4%). Dollar and 5% Treasury yields stay firm on January Fed hike bets, gold fell 1% and USD/JPY hit 162.7, near Tokyo's intervention zone.",
+ "generated_at": "2026-12-30T11:03:49+11:00",
+ "trading_day": "2026-12-30",
+ "summary": "Mild risk-off Tuesday: the US 10-year yield hit 5.1% after weak Treasury auctions and ~82% odds of a January Fed hike, so Nasdaq led a small dip (-0.6%) and gold fell 1.4%. Dollar firm, USD/JPY 162.75 near Tokyo's intervention zone; oil down a 4th day.",
  "events_next_24h": [
-  "Wed 01:00 USD Case-Shiller and FHFA house prices (Oct)",
-  "Wed 02:30 USD Dallas Fed services survey",
-  "Wed 05:00 USD 7-year Treasury note auction",
-  "Wed 08:30 USD API weekly crude stocks",
-  "Wed Japan cash market's last trading day of 2026 (Tokyo shut 31 Dec-3 Jan): thin Nikkei liquidity"
+  "Thu 06:00 USD FOMC minutes (8-9 Dec meeting)",
+  "Wed Tokyo cash market's last trading day of 2026 (shut 31 Dec-3 Jan): thin Nikkei liquidity",
+  "Thu US/Europe last full session of 2026; US closed Fri 1 Jan (Sydney Fri-Sat)"
  ],
  "tier1_next_14d": [
   "FOMC minutes (8-9 Dec meeting) · Thu 31 Dec, 6:00am",
-  "US nonfarm payrolls (December) · Sat 9 Jan, 12:30am"
+  "US nonfarm payrolls (December) · Sat 9 Jan, 12:30am",
+  "US CPI (December) · Thu 14 Jan, 12:30am"
  ],
  "expiries_next_14d": [
   "Nikkei Jan options & futures last trading day (Osaka) · Thu 7 Jan",
@@ -19,90 +18,84 @@
  ],
  "markets": {
   "ES": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "S&P slipped only 0.16% despite chip curbs and the Cuba strike; 5% yields and hike bets weigh but dips were bought and funds sit mid-range (33rd pct).",
-   "risk": "A hawkish FOMC minutes read Thursday (down) or a year-end rally on calm headlines (up)."
+   "why": "Second small down day (S&P -0.3%) as the 10-year yield hit 5.1% after weak bond auctions and Jan hike odds ~82%; funds mid-range (33rd pct), so it's only a lean.",
+   "risk": "Dovish-sounding Fed minutes or yields slipping back under 5%."
   },
   "NQ": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Lean: the China chip ban becomes law, hitting Nvidia/Micron, and 5% yields hurt tech; funds lean long (83rd pct) so there's room to sell, but the dip was partly bought.",
-   "risk": "A recovery back above Monday's high or softer Fed hike pricing."
+   "why": "Lean: Nasdaq-100 led losses (-0.6%) on 5% yields, AI-trade doubts and the China chip-export law from 1 Jan; funds lean long (83rd pct), so there's room to sell.",
+   "risk": "Yields falling after the minutes, or a chip/AI rebound in thin trade."
   },
   "YM": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Dow barely moved (-0.11%): less exposed to chips, but rate-hike bets cap it; no clear edge in thin holiday trade.",
-   "risk": "FOMC minutes Thursday or another military escalation headline."
+   "why": "Dow flat (-0.05%): less exposed to chips and energy helped, but rate-hike bets cap it; no edge in thin year-end trade.",
+   "risk": "A clear break in yields either way."
   },
   "RTY": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Lean: small caps (-0.34%) are the most sensitive to a 5% 10-year yield and January Fed hike bets; no COT read for RTY.",
-   "risk": "A drop in yields after FOMC minutes would spark a small-cap bounce."
+   "why": "Lean: small caps (-0.2%) are the most hurt by a 5%+ 10-year yield and January Fed hike bets; no COT read for RTY.",
+   "risk": "Yields dropping back below 5% after the minutes."
   },
   "NKD": {
-   "bias": "bearish",
+   "bias": "neutral",
    "conviction": 1,
-   "why": "Lean: Nikkei fell 0.5% as the US chip ban hit Asian chip names; weak yen helps exporters and funds lean short (21st pct), so keep it small.",
-   "risk": "Yen intervention would hit it harder; a firm Wall St rebound would lift it."
+   "why": "Weak yen (162.75) helps exporters and funds lean short (21st pct), but US tech is soft and Tokyo shuts 31 Dec-3 Jan, so liquidity is thin.",
+   "risk": "A yen intervention (yen surges, Nikkei drops) or a US tech bounce."
   },
   "6E": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Lean: euro slipped to about 1.067 from 1.071 as Fed hike bets and Cuba risk-off kept the dollar bid; no euro news to offset it.",
-   "risk": "Dovish-sounding FOMC minutes Thursday would weaken the dollar."
+   "why": "Lean: euro fell 0.4% to about 1.062 as 5% US yields and Fed hike bets kept the dollar bid; no euro news to offset it.",
+   "risk": "Dovish Fed minutes or a fall in US yields."
   },
   "6J": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Rate gap pushes the yen weaker (USD/JPY 162.7, 4-month low for yen) but that is where Tokyo intervened in July; funds only mildly short (73rd pct). Two-way risk.",
-   "risk": "Intervention = yen spikes higher; no action and a break of 163 = yen weaker."
+   "why": "The US-Japan rate gap pushes the yen weaker (USD/JPY 162.75) but Tokyo intervened near here before; funds only mildly short (73rd pct). Two-way risk.",
+   "risk": "Intervention or BoJ hike talk would send the yen sharply higher."
   },
   "6B": {
-   "bias": "neutral",
+   "bias": "bearish",
    "conviction": 1,
-   "why": "No UK news of note with London just back from holiday; the strong dollar is the only driver and it is already priced.",
-   "risk": "A broad dollar move after Thursday's FOMC minutes."
+   "why": "Lean: pound slipped 0.35% to about 1.273 on broad dollar strength from rising US yields; no UK driver.",
+   "risk": "Dollar reversal on dovish Fed minutes."
   },
   "6A": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Risk-off in Asia (Kospi -2%) and a firm dollar weigh, but Australia was on holiday and there's no local driver; no clear edge.",
-   "risk": "China PMIs Thursday or a swing in risk appetite."
+   "why": "Aussie dipped 0.25% with the firm dollar and softer stocks, but no local driver and thin holiday trade; no clear edge.",
+   "risk": "A clear risk-off slide in stocks would tip it bearish."
   },
   "ZN": {
    "bias": "bearish",
    "conviction": 1,
-   "why": "Lean: 10-year yield 5.04% near highs with core PCE 3.4% and markets pricing ~85% odds of a January Fed hike; bond prices stay heavy.",
-   "risk": "Dovish FOMC minutes or a big flight-to-safety rally into bonds."
+   "why": "Lean: 10-year yield reached 5.1% after weak 2-, 5- and 7-year auctions, with ~82% odds of a January hike; bond prices stay heavy.",
+   "risk": "Dovish minutes or a safe-haven bid would lift bonds."
   },
   "GC": {
    "bias": "bearish",
    "conviction": 2,
-   "why": "Gold fell ~1% to about $3,607 even on a US strike on Cuba: hike bets and a strong dollar beat safe-haven demand; funds lean short (25th pct) but aren't crowded.",
-   "risk": "A sharp dollar drop or a much bigger geopolitical shock."
+   "why": "Gold fell another 1.4% to about $3,543 as 5% yields and a firm dollar beat safe-haven demand from Cuba/Iran; funds lean short (25th pct) but aren't crowded.",
+   "risk": "A geopolitical shock or yields falling after the minutes."
   },
   "CL": {
    "bias": "neutral",
    "conviction": 1,
-   "why": "Crude fell ~1% on US-Iran talk hopes, but tanker attacks and Hormuz mines continue and funds are crowded short (9th pct), so squeeze risk is high.",
-   "risk": "Talks confirmed = lower; a new Hormuz attack = sharp short-covering spike."
+   "why": "WTI fell a 4th day to $78.93, but Iran rejected direct talks, Hormuz shipping risk persists and funds are crowded short (9th pct), so squeeze risk is high.",
+   "risk": "A new tanker attack or Hormuz disruption would spike it."
   }
  },
  "sources": [
-  "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
-  "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
-  "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
-  "https://www.foxbusiness.com/markets/stocks-12-28-2026",
-  "https://www.fxstreet.com/news/usd-jpy-price-forecast-rally-extends-to-near-16250-as-yen-underperforms-202612280650",
-  "https://www.fxstreet.com/news/the-japanese-yen-has-gone-quiet-just-short-of-where-tokyo-last-stepped-in-202612222315",
-  "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
-  "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
-  "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv",
-  "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/",
-  "https://asianmarketsense.substack.com/p/asian-market-sense-data-impacting-fa0",
-  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json"
+  "https://raw.githubusercontent.com/klaxtoncapital/trading-coach/desk-data/desk/cot.json",
+  "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+  "https://kalkine.com/news/economic-news/why-are-stocks-stuck-near-flat-on-tuesday-after-the-10-year-yield-topped-51-overnight-and-the-sp-500-heads-for-a-death-cross-nysearcaspy",
+  "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/",
+  "https://whtc.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/",
+  "https://www.bls.gov/schedule/2027/01_sched_list.htm"
  ]
 }
