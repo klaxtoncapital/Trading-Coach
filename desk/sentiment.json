@@ -4162,5 +4162,82 @@
    }
   ],
   "created_at": "2026-12-29T01:49:11.001996+00:00"
+ },
+ {
+  "id": "2026-12-30-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Wed 30 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "A quiet but mildly risk-off night. \"Risk-off\" means investors are trimming riskier bets (stocks, especially tech) and the main driver tonight was interest rates: the US 10-year Treasury yield (what the US government pays to borrow for 10 years, the benchmark for all borrowing costs) touched 5.1%, its highest since mid-November. Higher yields make future tech profits worth less today and make the dollar more attractive, so Nasdaq slipped, the dollar firmed and gold fell. Volumes are thin because of the holidays, which can exaggerate small moves.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Weak US bond auctions (2-, 5-, 7-year) pushed the 10-year yield to 5.1% (closed ~5.07%).\n🔴 Markets price ~82% odds the Fed RAISES rates again in January (it already hiked to 4.00-4.25% on 9 Dec).\n🔴 Nasdaq-100 -0.6%, S&P 500 -0.3%, Dow flat; chip stocks (Micron, AMD, Intel) led losses.\n🔴 Gold -1.4% to ~$3,543, silver -1.7%.\n⚪ Oil fell a 4th day (WTI $78.93) despite Iran rejecting US talks.\n⚪ USD/JPY flat at 162.75, near where Tokyo intervened before.",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "US inflation is sticky (core PCE, the Fed's favourite inflation gauge, is 3.4% vs a 2% target), so the Fed is in hiking mode, not cutting. Higher rates slow borrowing and spending, which is a headwind for stocks and gold. When bond auctions see weak demand, investors are asking for more yield to lend to the US, which pushes all borrowing costs up. No red-folder data came out overnight; today's key release is the Fed minutes.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "Second small down day. Tech is the most sensitive to yields, plus a new law restricting chip exports to China takes effect 1 Jan, hurting chip makers. Analysts note the S&P's 50-day average is slipping toward its 200-day (a \"death cross\", a chart signal some traders watch for a weakening trend). Moves are small and holiday-thin, so treat the bearish lean as mild.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Today is Tokyo's last trading day of 2026; it reopens 4 Jan, so liquidity is thin (CME NKD keeps trading). A weak yen (USD/JPY 162.75) helps Japanese exporters' profits, which supports the Nikkei, but soft US tech weighs. Watch for intervention: if Japan's Finance Ministry buys yen, 6J would jump and the Nikkei would likely drop fast.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: down 4 days on supply hopes, but Middle East tanker attacks and Hormuz risk keep upside spikes possible. Gold: falling because higher yields and a stronger dollar make a no-interest metal less attractive; on track for its worst year since 2013. Silver followed gold lower (~$41.14). Copper barely moved (-0.3%).",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Thu 6:00am Sydney · FOMC minutes: the detailed notes from the Fed's 8-9 Dec meeting. If they hint at more hikes, yields and the dollar can rise further (bad for NQ/gold); if they sound cautious, expect a relief bounce.\nThu night: last full US session of 2026; US markets shut Fri 1 Jan. Thin holiday trade can make moves jumpy.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "No expiry today or tomorrow.\n· Nikkei Jan options & futures last trading day (Osaka) · Thu 7 Jan\n· Nikkei Jan SQ settlement (at the open) · Fri 8 Jan\nUS monthly options next expire Fri 15 Jan (outside two weeks).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 2059090,
+    "fields": [
+     {
+      "name": "Trump · lets China chip-export bill become law (from 1 Jan)",
+      "value": "He let the bill pass without signing it. It limits US chip sales to China, so Nvidia, AMD, Micron and other chip makers lose some future sales. 🔴 Negative for NQ (chips are a big part of the Nasdaq) and for Asian chip suppliers in the Nikkei.",
+      "inline": false
+     },
+     {
+      "name": "Trump · on Cuba strikes and Iran",
+      "value": "After US strikes on military sites in Havana (Cuba has cut ties), Trump said he doesn't expect more strikes but warned Cuba not to retaliate; he also said Iran \"wants a deal\", though Iran rejected direct talks. ⚪ So far markets treat Cuba as contained; Iran/Hormuz is the bigger risk for oil (🟢 for CL if it escalates).",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "Positions as of 21 Dec 2026 (CFTC report). \"pct\" = where funds' net position sits versus the last 3 years (90+ = very crowded long, 10 or less = very crowded short; crowded trades can reverse sharply).\n\n**NKD** · Leaning short (21th pct) · A weak yen supports exporters, so news leans against the shorts; a squeeze higher is possible if US tech steadies.\n**NQ** · Leaning long (83th pct) · News (5% yields, chip law) pushes against the longs, so there is room for more selling if yields keep rising.\n**ES** · Neutral (33th pct) · Funds are mid-range, so positioning adds little fuel either way; rates drive it.\n**6J** · Neutral (73th pct) · Funds are mildly short the yen and rate gaps agree, but an intervention could force a sharp short squeeze up in 6J.\n**CL** · Crowded short (9th pct) · Falling prices agree with the crowd, but any Hormuz or tanker shock could trigger a sharp squeeze higher.\n**GC** · Leaning short (25th pct) · High yields push with the shorts; not crowded yet, so the selling can continue, though squeeze risk grows.\n**SI** · Crowded short (4th pct) · News (yields, dollar) agrees with the crowd, but positioning is extreme, so short-covering rallies are likely to be sharp.\n**HE** · Crowded short (5th pct) · No hog news overnight; extreme shorts mean any good demand news could spark a squeeze.\n**NG** · Crowded short (5th pct) · No gas news here; extreme shorts make it squeeze-prone on a cold-weather forecast.\n**LE** · Crowded short (3th pct) · No cattle news; extreme short positioning means squeeze risk is high on any supportive data.\n\n**Best setup to watch:** CL, because funds are crowded short (9th pct) while Iran/Hormuz shipping risk is unresolved, so a headline could force a fast short squeeze."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "🔴 **NQ** · conviction ●○○ · Lean lower: 5% yields, AI doubts and the chip law hit tech; funds lean long (83rd pct), so there's room to sell.\n🔴 **ES** · conviction ●○○ · Lean lower: second small dip on rising yields and hike bets; funds mid-range (33rd pct).\n⚪ **NKD** · conviction ●○○ · No edge: weak yen helps but US tech is soft, Tokyo is closing for the holidays and funds lean short (21st pct).\n⚪ **6J** · conviction ●○○ · Two-way: rate gap weakens the yen, but USD/JPY 162.75 is in Tokyo's intervention zone; funds only mildly short.\n🔴 **GC** · conviction ●●○ · Lower: 5% yields and a firm dollar keep beating safe-haven buying; funds lean short (25th pct) but aren't crowded.\n⚪ **CL** · conviction ●○○ · No edge: price is falling, but funds are crowded short (9th pct) and Hormuz risk could spark a squeeze.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call and be pickier with trades against it. Conviction 1 is only a lean, and with Fed minutes at 6am and thin holiday trade, size down and expect choppy moves.",
+    "footer": {
+     "text": "Sources: investingLive, Kalkine, Reuters (WHTC), Eurasia Business News, CFTC COT, BLS. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-30T00:04:42.787697+00:00"
  }
 ]
