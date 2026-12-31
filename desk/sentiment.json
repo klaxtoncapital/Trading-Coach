@@ -4239,5 +4239,87 @@
    }
   ],
   "created_at": "2026-12-30T00:04:42.787697+00:00"
+ },
+ {
+  "id": "2026-12-31-morning-wrap",
+  "embeds": [
+   {
+    "title": "🌅 Morning macro wrap · Thu 31 Dec · 🔴 Risk-off",
+    "color": 10697258,
+    "description": "Overnight the US Federal Reserve (the Fed, America's central bank) released minutes (the written record) of its December meeting, and they read hawkish: almost all officials expect to keep RAISING interest rates in 2027. Higher rates make borrowing dearer and cash more attractive, so investors sold shares and bought dollars. That's 'risk-off': money leaves riskier things (stocks, small caps, commodity currencies) for safety (the US dollar). Volume is thin: it's the last US session of 2026, and Tokyo is shut until Mon 4 Jan.",
+    "fields": [
+     {
+      "name": "📰 What happened overnight",
+      "value": "🔴 Fed minutes: almost all officials see more hikes 'likely appropriate'; odds of a Jan hike ~85%\n🔴 US stocks down a 3rd day: S&P 500 -0.8%, Nasdaq -0.8%, Dow -1% (below 50,000), Russell 2000 -1.6%\n🔴 Dollar index (the dollar vs 6 big currencies) hit a 22-month high near 107\n⚪ Oil -3%: US crude stocks rose 5M barrels when a fall was expected\n🔴 Chicago PMI (a factory survey; above 50 = growth) slowed to 53.9 vs ~56 expected\n🟢 Nikkei closed 2026 at a record 61,060 (+0.5% Wed, +21% for the year)",
+      "inline": false
+     },
+     {
+      "name": "🏛️ What it means for the economy",
+      "value": "US inflation is still too high (core PCE, the Fed's preferred inflation gauge, is 3.4% vs a 2% target), helped by tariffs and energy costs. So the Fed, which already raised rates to 4.00-4.25% on 9 Dec, is signalling more hikes. The 10-year Treasury yield (the interest rate on 10-year US government debt, which sets borrowing costs everywhere) is ~5.06%, near multi-week highs. Slower factory data plus higher rates is a squeeze on growth: that's why stocks are struggling.",
+      "inline": false
+     },
+     {
+      "name": "📈 Nasdaq (NQ) & S&P (ES)",
+      "value": "High yields hurt tech most, because tech valuations depend on profits far in the future, which are worth less when rates are high. Chips led the drop (Nvidia -2.5%, Meta -2.3%, Micron -2%); a US law limiting chip exports to China takes effect 1 Jan. Cybersecurity stocks rose after Google said code from two Gemini models was stolen. S&P is at its lowest since 22 Dec. Thin year-end trade can mean jumpy moves either way today.",
+      "inline": false
+     },
+     {
+      "name": "🇯🇵 Nikkei (NKD) & yen (6J)",
+      "value": "Tokyo finished 2026 on Wed at a record, helped by a weak yen (good for exporters' profits). Cash market is shut till Mon 4 Jan; CME NKD futures still trade in US hours, so they will follow US tech. USD/JPY is ~162-163 (1 dollar buys 162 yen; higher = weaker yen = 6J down). The Fed hiking widens the rate gap vs Japan (BoJ is at 1.5% after a hike on 18 Dec), pushing the yen weaker. But on Wed the yen briefly jumped 0.4% to 162.05, sparking talk that Tokyo stepped in to buy yen (intervention); nothing was confirmed.",
+      "inline": false
+     },
+     {
+      "name": "🛢️ Commodities & metals",
+      "value": "Crude: WTI -3.3% to ~$76.36, Brent ~$87 after a surprise US stock build. Yet tanker mine strikes near the Strait of Hormuz (where ~20% of world oil sails) and stalled US-Iran talks keep supply risk alive. Gold -0.6% to ~$3,522, near a 5-week low: a strong dollar and higher rates make non-yielding gold less attractive. Silver -1.8% to ~$40.32.",
+      "inline": false
+     },
+     {
+      "name": "⏱️ Today's events to watch",
+      "value": "Fri 00:30 Sydney: US weekly jobless claims (how many people filed for unemployment; ~188k expected). A big rise = cooling job market = fewer hikes, which would help stocks and bonds. Fri 1 Jan: US and Japan markets closed. Thin holiday liquidity all session. (Forex Factory's feed couldn't be read this run, so check it for any late additions.)\nRed-folder results overnight: no tier-1 data; the Fed minutes were the main release.",
+      "inline": false
+     },
+     {
+      "name": "📅 Options expiry",
+      "value": "Nikkei January options & futures: last trading day Thu 7 Jan, SQ settlement (the official expiry price, set at the Osaka open) Fri 8 Jan. No US monthly expiry in the next two weeks (next is 15 Jan NY time). Nothing today or tomorrow.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🎙️ Announcements explained",
+    "color": 10697258,
+    "fields": [
+     {
+      "name": "Fed minutes: 'further increases likely appropriate'",
+      "value": "Almost all Fed officials think more rate hikes are needed, and a couple even wanted a bigger half-point hike in December. Negative for stocks (especially Nasdaq and small caps), negative for bonds (ZN, yields up) and gold; positive for the US dollar (so 6E, 6B, 6A, 6J lean lower).",
+      "inline": false
+     },
+     {
+      "name": "Trump: 'THE CUBA RALLY?' (Truth Social, 29 Dec)",
+      "value": "Trump posted a chart claiming geopolitical shocks (Venezuela, Iran, now Cuba after US strikes near Havana) are buying opportunities for stocks, with a '+15% projection'. It's a claim, not policy, and markets ignored it Wednesday. Worth knowing because Trump posts can trigger short bursts of buying, but don't trade on it.",
+      "inline": false
+     },
+     {
+      "name": "Chip export law takes effect 1 Jan",
+      "value": "Trump let a bill limiting chip exports to China become law without his signature. Negative for chip stocks (NQ) and Japanese chip-equipment names in the Nikkei (Advantest, Tokyo Electron), as it can cut their China sales.",
+      "inline": false
+     }
+    ]
+   },
+   {
+    "title": "🏦 Hedge funds vs today's news",
+    "color": 12024095,
+    "description": "🏦 Positions as of 21 Dec 2026 (CFTC COT). 'pct' = where funds sit vs the last 3 years: 90+ crowded long, 10 or below crowded short. A crowded side can 'squeeze': a rush to exit drives price the other way.\nNKD · Leaning short (21st pct) · News is mixed (record Nikkei, but US chips sold off); a short squeeze is possible if US tech bounces.\nNQ · Leaning long (83rd pct) · Hawkish Fed and chip-law news push AGAINST the longs, so there's fuel for more selling; no squeeze up likely.\nES · Neutral (33rd pct) · News pushes lower; positioning adds no fuel either way.\n6J · Neutral (73rd pct) · Fed news pushes the yen weaker; funds aren't crowded, but intervention could spike 6J up suddenly.\nCL · Crowded short (9th pct) · The inventory build pushes WITH the crowd, but with this many shorts, any Hormuz headline could cause a sharp squeeze higher.\nGC · Leaning short (25th pct) · Strong dollar pushes with the shorts; not crowded, so less squeeze risk.\nSI · Crowded short (4th pct) · News (strong dollar) pushes with the crowd, but positioning is extreme: a squeeze up is likely on any dollar dip.\nHE · Crowded short (5th pct) · No big news today; extreme shorts mean bounces can be sharp.\nNG · Crowded short (5th pct) · Shorts already covering (+39k in 4 weeks); squeeze risk up.\nLE · Crowded short (3rd pct) · Unusual for cattle; watch for a squeeze.\nBest setup to watch: crude (CL). Funds are crowded short while Hormuz risk is live, so a supply headline could spark an outsized squeeze higher."
+   },
+   {
+    "title": "🧭 Today's bias in one place",
+    "color": 10697258,
+    "description": "⚪ NKD · conviction ●○○ · Neutral: record Nikkei close vs US chip selling; funds lean short (21st pct); Tokyo shut.\n🔴 NQ · conviction ●●○ · Bearish: hawkish Fed, 5% yields and the chip law; funds lean long (83rd pct) so there's room to sell.\n🔴 ES · conviction ●○○ · Bearish lean: 3rd down day on Fed hike talk; funds neutral (33rd pct); thin trade.\n⚪ 6J · conviction ●○○ · Neutral: Fed pushes yen weaker, but intervention risk is high; funds not crowded (73rd pct).\n🔴 GC · conviction ●○○ · Bearish lean: strong dollar, higher rates; funds lean short (25th pct); geopolitics limits downside.\n⚪ CL · conviction ●○○ · Neutral: crude build is bearish, but funds crowded short (9th pct) plus Hormuz = squeeze risk.\n\nUse this as a filter for your own setups, not as entries: favour setups that agree with a conviction 2-3 call (today only NQ short side), and be pickier with setups that fight it. Neutral or conviction 1 means trade your plan on its own merits, with smaller expectations in thin holiday trade.",
+    "footer": {
+     "text": "Sources: Yahoo Finance, Eurasia Business News, StockTitan, political.org, Startup Fortune, The Private Banker, FinanceFeeds, InvestingLive, BLS, Trump's Truth, CFTC COT. Context, not signals. Not advice."
+    }
+   }
+  ],
+  "created_at": "2026-12-31T00:27:59.846057+00:00"
  }
 ]
